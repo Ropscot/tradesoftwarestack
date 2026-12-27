@@ -9,6 +9,7 @@
   <url><loc>https://ropscot.github.io/tradesoftwarestack/best/cleaning.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/best/pest-control.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/best/fire-protection.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/best/remodeling.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/jobber.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/housecall-pro.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/servicetitan.html</loc></url>
@@ -22,23 +23,32 @@
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/simpro.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/servicem8.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/zuper.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/acculynx.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/jobnimbus.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/servicetrade.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/fieldpulse.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/dripjobs.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/buildertrend.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vendors/index.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/dripjobs-vs-jobber.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-jobber.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-workiz.html</loc></url>
-  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-servicetitan.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-workiz.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldpulse-vs-housecall-pro.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-servicetitan.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-servicetitan.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/servicetitan-vs-workiz.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldeedge-vs-jobber.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldeedge-vs-housecall-pro.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldeedge-vs-servicetitan.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldpulse-vs-workiz.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/buildops-vs-service-fusion.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/service-fusion-vs-zuper.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-service-fusion.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldroutes-vs-service-autopilot.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-service-autopilot.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/dripjobs-vs-service-autopilot.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-service-autopilot.html</loc></url>
-  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/service-autopilot-vs-workiz.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-launch27.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-launch27.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/launch27-vs-workiz.html</loc></url>
@@ -48,10 +58,20 @@
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-simpro.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/servicetitan-vs-simpro.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-servicem8.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/dripjobs-vs-servicem8.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-servicem8.html</loc></url>
-  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/servicem8-vs-servicetitan.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-zuper.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/housecall-pro-vs-zuper.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/acculynx-vs-jobber.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/acculynx-vs-jobnimbus.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-jobnimbus.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/buildertrend-vs-jobnimbus.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/buildops-vs-servicetrade.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/service-fusion-vs-servicetrade.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/jobber-vs-servicetrade.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/fieldpulse-vs-jobber.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/dripjobs-vs-housecall-pro.html</loc></url>
+  <url><loc>https://ropscot.github.io/tradesoftwarestack/vs/dripjobs-vs-workiz.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/calculator.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/about.html</loc></url>
   <url><loc>https://ropscot.github.io/tradesoftwarestack/disclosure.html</loc></url>

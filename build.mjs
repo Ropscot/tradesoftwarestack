@@ -155,7 +155,7 @@ function vendorCard(v, { trade } = {}) {
   const top = [...vendors].sort((a, b) => b.rating - a.rating).slice(0, 6);
   const body = `
 <div class="hero"><div class="wrap">
-<span class="badge">13 platforms compared · updated Dec 2026</span>
+<span class="badge">${vendors.length} platforms compared · updated Dec 2026</span>
 <h1>Field Service Software for Trades,<br>Compared Without the Sales Pitch</h1>
 <p class="sub">Jobber vs Housecall Pro vs ServiceTitan vs everyone else. Real pricing, real trade-offs, and a cost calculator that tells you what you'll actually pay — for HVAC, plumbing, electrical, roofing, lawn care, cleaning, and pest control.</p>
 <p style="margin-top:22px"><a class="btn" href="${SITE}/calculator.html">Find Your Fit in 60 Seconds</a> &nbsp; <a class="btn ghost" href="${SITE}/best/">Browse by Trade</a></p>
@@ -186,7 +186,7 @@ ${top.slice(0, 4).map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.s
 </div></section>`;
   emit("index.html", page({
     title: "TradeSoftwareStack — Field Service Software Compared for Trades",
-    desc: "Independent comparisons of Jobber, Housecall Pro, ServiceTitan, Workiz and 9 more field service platforms. Real pricing, trade-by-trade picks, and a cost calculator.",
+    desc: `Independent comparisons of Jobber, Housecall Pro, ServiceTitan, Workiz and ${vendors.length - 4} more field service platforms. Real pricing, trade-by-trade picks, and a cost calculator.`,
     body, path: "/index.html",
     jsonld: { "@context": "https://schema.org", "@type": "WebSite", name: "TradeSoftwareStack", url: SITE, description: "Field service software comparisons for trades" }
   }));
@@ -278,7 +278,7 @@ ${[...vendors].sort((a, b) => b.rating - a.rating).map(v => vendorCard(v)).join(
 </div>
 </div></section>`;
   emit("vendors/index.html", page({
-    title: "All Field Service Software for Trades (13 Compared)",
+    title: `All Field Service Software for Trades (${vendors.length} Compared)`,
     desc: "Every field service management platform we compare, ranked by rating with real pricing: Jobber, Housecall Pro, ServiceTitan, Workiz, and more.",
     crumbs: [{ label: "Home", href: "/" }, { label: "All Software" }],
     body, path: "/vendors/index.html"
@@ -465,7 +465,7 @@ document.getElementById("c-go").onclick = () => {
 {
   const body = `
 <div class="hero"><div class="wrap"><h1>Best Field Service Software by Trade</h1>
-<p class="sub">Eight trades, eight rankings. Pick yours.</p></div></div>
+<p class="sub">${trades.length} trades, ${trades.length} rankings. Pick yours.</p></div></div>
 <section><div class="wrap">
 <div class="grid c3">
 ${trades.map(t => `<div class="card"><h3><a href="${SITE}/best/${t.slug}.html">Best ${esc(t.name)} Software</a></h3><p>${esc(t.blurb)}</p></div>`).join("")}
@@ -473,7 +473,7 @@ ${trades.map(t => `<div class="card"><h3><a href="${SITE}/best/${t.slug}.html">B
 </div></section>`;
   emit("best/index.html", page({
     title: "Best Field Service Software by Trade (2026)",
-    desc: "Ranked field service software picks for HVAC, plumbing, electrical, roofing, landscaping, cleaning, pest control, and fire & security contractors.",
+    desc: `Ranked field service software picks for ${trades.map(t => t.name.toLowerCase()).join(", ")} contractors.`,
     crumbs: [{ label: "Home", href: "/" }, { label: "Best by Trade" }],
     body, path: "/best/index.html"
   }));
@@ -485,5 +485,8 @@ writeFileSync(join(OUT, "sitemap.xml"),
   sitemap.map(u => `  <url><loc>${u}</loc></url>`).join("\n") + "\n</urlset>\n");
 writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(join(OUT, ".nojekyll"), "");
+// Custom domain: inert on github.io until set in repo Settings → Pages.
+// When the domain changes, update SITE (line ~13) and this value together.
+writeFileSync(join(OUT, "CNAME"), "tradesoftwarestack.com\n");
 
-console.log(`Built ${sitemap.length} pages → dist/`);
+console.log(`Built ${sitemap.length} pages → docs/`);
