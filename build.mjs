@@ -10,11 +10,8 @@ const trades = DATA.trades;
 const bySlug = Object.fromEntries(vendors.map(v => [v.slug, v]));
 const tradeName = Object.fromEntries(trades.map(t => [t.slug, t.name]));
 
-const SITE = "https://ropscot.github.io/tradesoftwarestack"; // swap to domain later
-// When the domain is bought: set CUSTOM_DOMAIN = "tradesoftwarestack.com",
-// set SITE = "https://" + CUSTOM_DOMAIN, rebuild, push, and add the custom
-// domain in repo Settings → Pages. Empty = no CNAME file (github.io serves).
-const CUSTOM_DOMAIN = "";
+const CUSTOM_DOMAIN = "tradesoftwarestack.com";
+const SITE = "https://" + CUSTOM_DOMAIN;
 const OUT = join(ROOT, "docs");
 
 rmSync(OUT, { recursive: true, force: true });
