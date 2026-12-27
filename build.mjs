@@ -11,6 +11,10 @@ const bySlug = Object.fromEntries(vendors.map(v => [v.slug, v]));
 const tradeName = Object.fromEntries(trades.map(t => [t.slug, t.name]));
 
 const SITE = "https://ropscot.github.io/tradesoftwarestack"; // swap to domain later
+// When the domain is bought: set CUSTOM_DOMAIN = "tradesoftwarestack.com",
+// set SITE = "https://" + CUSTOM_DOMAIN, rebuild, push, and add the custom
+// domain in repo Settings → Pages. Empty = no CNAME file (github.io serves).
+const CUSTOM_DOMAIN = "";
 const OUT = join(ROOT, "docs");
 
 rmSync(OUT, { recursive: true, force: true });
@@ -485,8 +489,6 @@ writeFileSync(join(OUT, "sitemap.xml"),
   sitemap.map(u => `  <url><loc>${u}</loc></url>`).join("\n") + "\n</urlset>\n");
 writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 writeFileSync(join(OUT, ".nojekyll"), "");
-// Custom domain: inert on github.io until set in repo Settings → Pages.
-// When the domain changes, update SITE (line ~13) and this value together.
-writeFileSync(join(OUT, "CNAME"), "tradesoftwarestack.com\n");
+if (CUSTOM_DOMAIN) writeFileSync(join(OUT, "CNAME"), CUSTOM_DOMAIN + "\n");
 
 console.log(`Built ${sitemap.length} pages → docs/`);
