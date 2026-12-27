@@ -11,7 +11,7 @@ const bySlug = Object.fromEntries(vendors.map(v => [v.slug, v]));
 const tradeName = Object.fromEntries(trades.map(t => [t.slug, t.name]));
 
 const SITE = "https://ropscot.github.io/tradesoftwarestack"; // swap to domain later
-const OUT = join(ROOT, "dist");
+const OUT = join(ROOT, "docs");
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
