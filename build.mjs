@@ -315,6 +315,7 @@ ${[...vendors].sort((a, b) => b.rating - a.rating).map(v => vendorCard(v)).join(
 
 // ---------- vs pages ----------
 function sharedTrades(a, b) { return a.trades.filter(t => b.trades.includes(t)); }
+const tryBtn = v => { const u = v.affiliate_url || v.website; return u ? `<a class="btn" href="${u}" target="_blank" rel="sponsored noopener">Try ${esc(v.name)} →</a>` : ""; };
 const pairs = new Set();
 for (const a of vendors) {
   const rivals = vendors.filter(b => b.slug !== a.slug && sharedTrades(a, b).length > 0)
@@ -348,6 +349,7 @@ for (const key of pairs) {
 <h2>Where ${esc(b.name)} Wins</h2>
 <ul style="margin:10px 0 20px 20px">${b.pros.map(p => `<li>${esc(p)}</li>`).join("")}</ul>
 <div class="verdict"><strong>Our call:</strong> ${esc(winner.name)} edges it on overall rating (${winner.rating} vs ${winner === a ? b.rating : a.rating}), but the real answer depends on your workflow. ${esc(a.name)} fits best when: ${esc(a.bestFor.toLowerCase())}. ${esc(b.name)} fits best when: ${esc(b.bestFor.toLowerCase())}.</div>
+<p style="margin-top:16px">${tryBtn(a)} ${tryBtn(b)}</p>
 <h2 style="margin-top:26px">Full Reviews</h2>
 <div class="grid c2" style="margin-top:14px">
 <div class="card"><h3><a href="${SITE}/vendors/${a.slug}.html">${esc(a.name)} Review</a></h3><p>${esc(a.tagline)}</p></div>
