@@ -8,37 +8,120 @@
       "desc": "What field service software actually costs in 2026 — real monthly numbers by crew size, the hidden fees vendors don't quote, and when the software pays for itself.",
       "date": "December 29, 2026",
       "read": "6 min read",
-      "vendors": ["jobber", "housecall-pro", "servicetitan"],
+      "vendors": [
+        "jobber",
+        "housecall-pro",
+        "servicetitan"
+      ],
       "blocks": [
-        { "t": "p", "x": "Field service software costs anywhere from <strong>$0 to $5,000+ a month</strong>, and the spread has nothing to do with which software is \"better.\" It comes down to three things: how many users you support, how much of the pricing is published, and how much of your revenue rides on payments processing. This guide gives you the real numbers by crew size — not the \"starting at\" price on a pricing page." },
-        { "t": "h2", "x": "Three pricing models (and why it matters)" },
-        { "t": "p", "x": "Every platform in this space uses one of three models. Knowing which one you're looking at tells you what you'll actually pay before you sit through a demo:" },
-        { "t": "ul", "x": [
-          "<strong>Flat monthly tiers</strong> — Jobber, Housecall Pro, Workiz, Service Fusion, FieldPulse. Published prices, predictable, but the tier you need jumps with team size. Budget for the tier above what looks right.",
-          "<strong>Per-user pricing</strong> — ServiceTitan, BuildOps, Simpro, Zuper, AccuLynx. Fine at 3 users, brutal at 15. Every hire is a line item, and \"seat counts\" get negotiated.",
-          "<strong>Quote only</strong> — no published price at all. Expect an annual contract, an implementation fee, and a per-user or per-branch license. The number you hear depends on how hard you negotiate."
-        ] },
-        { "t": "h2", "x": "What you'll actually pay, by crew size" },
-        { "t": "table", "head": ["Crew size", "Typical monthly spend", "Examples"], "rows": [
-          ["Solo operator", "$0–$60", "<a href=\"/vendors/servicem8.html\">ServiceM8</a> from $28, <a href=\"/vendors/jobber.html\">Jobber</a> Core $29, <a href=\"/vendors/launch27.html\">Launch27</a> $49"],
-          ["2–5 people", "$60–$300", "Jobber Connect $99, <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a>, <a href=\"/vendors/dripjobs.html\">DripJobs</a> $97"],
-          ["5–20 people", "$300–$1,000", "<a href=\"/vendors/fieldpulse.html\">FieldPulse</a> $149+, <a href=\"/vendors/workiz.html\">Workiz</a> $197+, <a href=\"/vendors/service-fusion.html\">Service Fusion</a> $199+"],
-          ["20–50 people", "$1,000–$3,000", "<a href=\"/vendors/servicetitan.html\">ServiceTitan</a>, <a href=\"/vendors/buildops.html\">BuildOps</a>, <a href=\"/vendors/simpro.html\">Simpro</a> — all quote-only"],
-          ["50+ / multi-branch", "$3,000+", "ServiceTitan, BuildOps, <a href=\"/vendors/fieldeedge.html\">FieldEdge</a>"]
-        ] },
-        { "t": "p", "x": "The jump between the 5–20 row and the 20–50 row is the most expensive decision in the category: that's where published pricing disappears and you start negotiating annual contracts. If you're near that line, <a href=\"/calculator.html\">run your numbers through the calculator</a> first." },
-        { "t": "h2", "x": "The hidden costs nobody quotes you" },
-        { "t": "ul", "x": [
-          "<strong>Payment processing.</strong> 2.9% + 30¢ per card transaction is typical, and it's where the platform really makes its margin. On $500K of annual card volume that's ~$15,000 — more than the subscription.",
-          "<strong>Per-user add-ons.</strong> Flat-tier platforms often include 1–3 users and charge $10–$30 per extra seat. A \"5-person\" quote can quietly become a 9-person quote.",
-          "<strong>Implementation fees.</strong> ServiceTitan-class platforms charge $1,500–$10,000+ to set you up, plus training. Budget it in year one.",
-          "<strong>Annual escalators.</strong> Quote-only contracts commonly include 3–8% automatic year-over-year increases. Negotiate a cap.",
-          "<strong>Add-on modules.</strong> AI phone answering, route planning, memberships, advanced reporting — frequently sold separately from the base tier.",
-          "<strong>Data migration.</strong> If you're leaving a spreadsheet or an old CRM, someone pays to move it. Sometimes that someone is you, on a Saturday."
-        ] },
-        { "t": "h2", "x": "When it pays for itself" },
-        { "t": "p", "x": "The math is simpler than the pricing pages suggest. A $99/month plan costs $1,188 a year. One recovered missed call on an HVAC or plumbing service call is $300–$500. One job won because your quote went out the same day instead of the same week is the whole margin on that job. If the software recovers <strong>two or three jobs a year</strong> that would otherwise have leaked away, it's paid for — and most crews that actually adopt it recover far more than that, because the missed-call and slow-follow-up problems are constant, not occasional." },
-        { "t": "verdict", "x": "Budget by crew size, not by feature list: under $60/mo solo, $60–$300 for a small crew, $300–$1,000 at 5–20 techs, and quote-only territory past that. Then add ~3% of card volume for processing. If the total is less than one recovered job a month, you're not overspending — you're underinvesting." }
+        {
+          "t": "p",
+          "x": "Field service software costs anywhere from <strong>$0 to $5,000+ a month</strong>, and the spread has nothing to do with which software is \"better.\" It comes down to three things: how many users you support, how much of the pricing is published, and how much of your revenue rides on payments processing. This guide gives you the real numbers by crew size — not the \"starting at\" price on a pricing page."
+        },
+        {
+          "t": "h2",
+          "x": "Three pricing models (and why it matters)"
+        },
+        {
+          "t": "p",
+          "x": "Every platform in this space uses one of three models. Knowing which one you're looking at tells you what you'll actually pay before you sit through a demo:"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Flat monthly tiers</strong> — Jobber, Housecall Pro, Workiz, Service Fusion, FieldPulse. Published prices, predictable, but the tier you need jumps with team size. Budget for the tier above what looks right.",
+            "<strong>Per-user pricing</strong> — ServiceTitan, BuildOps, Simpro, Zuper, AccuLynx. Fine at 3 users, brutal at 15. Every hire is a line item, and \"seat counts\" get negotiated.",
+            "<strong>Quote only</strong> — no published price at all. Expect an annual contract, an implementation fee, and a per-user or per-branch license. The number you hear depends on how hard you negotiate."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What you'll actually pay, by crew size"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Crew size",
+            "Typical monthly spend",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Solo operator",
+              "$0–$60",
+              "<a href=\"/vendors/servicem8.html\">ServiceM8</a> from $28, <a href=\"/vendors/jobber.html\">Jobber</a> Core $29, <a href=\"/vendors/launch27.html\">Launch27</a> $49"
+            ],
+            [
+              "2–5 people",
+              "$60–$300",
+              "Jobber Connect $99, <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a>, <a href=\"/vendors/dripjobs.html\">DripJobs</a> $97"
+            ],
+            [
+              "5–20 people",
+              "$300–$1,000",
+              "<a href=\"/vendors/fieldpulse.html\">FieldPulse</a> $149+, <a href=\"/vendors/workiz.html\">Workiz</a> $197+, <a href=\"/vendors/service-fusion.html\">Service Fusion</a> $199+"
+            ],
+            [
+              "20–50 people",
+              "$1,000–$3,000",
+              "<a href=\"/vendors/servicetitan.html\">ServiceTitan</a>, <a href=\"/vendors/buildops.html\">BuildOps</a>, <a href=\"/vendors/simpro.html\">Simpro</a> — all quote-only"
+            ],
+            [
+              "50+ / multi-branch",
+              "$3,000+",
+              "ServiceTitan, BuildOps, <a href=\"/vendors/fieldeedge.html\">FieldEdge</a>"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "The jump between the 5–20 row and the 20–50 row is the most expensive decision in the category: that's where published pricing disappears and you start negotiating annual contracts. If you're near that line, <a href=\"/calculator.html\">run your numbers through the calculator</a> first."
+        },
+        {
+          "t": "h2",
+          "x": "The hidden costs nobody quotes you"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Payment processing.</strong> 2.9% + 30¢ per card transaction is typical, and it's where the platform really makes its margin. On $500K of annual card volume that's ~$15,000 — more than the subscription.",
+            "<strong>Per-user add-ons.</strong> Flat-tier platforms often include 1–3 users and charge $10–$30 per extra seat. A \"5-person\" quote can quietly become a 9-person quote.",
+            "<strong>Implementation fees.</strong> ServiceTitan-class platforms charge $1,500–$10,000+ to set you up, plus training. Budget it in year one.",
+            "<strong>Annual escalators.</strong> Quote-only contracts commonly include 3–8% automatic year-over-year increases. Negotiate a cap.",
+            "<strong>Add-on modules.</strong> AI phone answering, route planning, memberships, advanced reporting — frequently sold separately from the base tier.",
+            "<strong>Data migration.</strong> If you're leaving a spreadsheet or an old CRM, someone pays to move it. Sometimes that someone is you, on a Saturday."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "When it pays for itself"
+        },
+        {
+          "t": "p",
+          "x": "The math is simpler than the pricing pages suggest. A $99/month plan costs $1,188 a year. One recovered missed call on an HVAC or plumbing service call is $300–$500. One job won because your quote went out the same day instead of the same week is the whole margin on that job. If the software recovers <strong>two or three jobs a year</strong> that would otherwise have leaked away, it's paid for — and most crews that actually adopt it recover far more than that, because the missed-call and slow-follow-up problems are constant, not occasional."
+        },
+        {
+          "t": "verdict",
+          "x": "Budget by crew size, not by feature list: under $60/mo solo, $60–$300 for a small crew, $300–$1,000 at 5–20 techs, and quote-only territory past that. Then add ~3% of card volume for processing. If the total is less than one recovered job a month, you're not overspending — you're underinvesting."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "How much does field service software cost per month?",
+              "a": "Most small-trade platforms land between $50 and $300 per month. Jobber starts at $29/user (Core, billed annually), Housecall Pro at roughly $49/mo, and ServiceM8 at $28/mo. ServiceTitan and FieldPulse run higher — $149–$449+/mo — because they're built for larger teams."
+            },
+            {
+              "q": "Is there free field service software?",
+              "a": "Free tiers and trials exist, but they almost always cap users, jobs, or features. A free plan is fine for testing the workflow on one job type; once you schedule a second crew member or send your first invoice through it, you'll hit the paywall. Budget for a paid plan from day one."
+            },
+            {
+              "q": "What are the hidden costs of field service software?",
+              "a": "Four things bite people: per-user fees that grow as you hire, payment processing percentages on top of the subscription, one-time onboarding or data-import fees (ServiceTitan implementations can hit five figures), and renewal price jumps after the first-year discount. Ask about all four before you sign."
+            }
+          ]
+        }
       ]
     },
     {
@@ -49,34 +132,86 @@
       "desc": "You're one truck and one phone. Here's what solo tradespeople actually need from field service software — and the features worth skipping.",
       "date": "December 29, 2026",
       "read": "5 min read",
-      "vendors": ["servicem8", "jobber", "launch27"],
+      "vendors": [
+        "servicem8",
+        "jobber",
+        "launch27"
+      ],
       "blocks": [
-        { "t": "p", "x": "Solo operators get sold the same software as 30-person crews, priced for the same crews. You don't need a dispatch board — you <em>are</em> the dispatch board. You don't need inventory management for one van of materials. What you need is a short list of things that stop you from losing money, and a pricing page that doesn't require a demo call." },
-        { "t": "h2", "x": "What a solo actually needs" },
-        { "t": "ul", "x": [
-          "<strong>Quote → invoice → payment in one flow.</strong> The money leak for solo operators isn't missed jobs, it's jobs that get done and invoiced three weeks later. Same-day invoicing is the whole game.",
-          "<strong>A schedule with automatic reminders.</strong> Not a dispatch board — a calendar that texts the customer so they show up.",
-          "<strong>Customer records that travel.</strong> Addresses, gate codes, equipment history, that one dog that bites. The next person who works your business should inherit it.",
-          "<strong>Time tracking, optional.</strong> Nice for job costing later; not a reason to pay more today."
-        ] },
-        { "t": "h2", "x": "The shortlist" },
-        { "t": "ul", "x": [
-          "<a href=\"/vendors/servicem8.html\"><strong>ServiceM8</strong></a> — from $28/mo. The best solo pick for electricians, plumbers, and handymen. Built around job sheets and quotes, priced per company not per feature.",
-          "<a href=\"/vendors/jobber.html\"><strong>Jobber</strong></a> — Core at $29/mo. The best pick if you plan to hire within a couple of years, because you won't migrate. Everything works out of the box, no sales call.",
-          "<a href=\"/vendors/launch27.html\"><strong>Launch27</strong></a> — from $49/mo. The cheapest serious option for cleaning companies, with memberships and recurring schedules built in.",
-          "<a href=\"/vendors/housecall-pro.html\"><strong>Housecall Pro</strong></a> — from $49/mo. Worth a look if you want booking and payments handled in one bundle and don't mind processing fees."
-        ] },
-        { "t": "h2", "x": "What to skip" },
-        { "t": "ul", "x": [
-          "<strong>Dispatch boards.</strong> You are the only tech. A board with one column is a calendar.",
-          "<strong>Inventory and purchase orders.</strong> Until you have a warehouse, a spreadsheet or the back of a receipt is fine.",
-          "<strong>AI phone answering.</strong> Great when you're under a sink and the phone is ringing. Set it up when you hire your first employee, not before.",
-          "<strong>Route planning.</strong> One truck, one zone. You already know the routes.",
-          "<strong>Memberships and recurring billing.</strong> Unless you're cleaning or doing maintenance contracts — then it's the core feature, not an add-on."
-        ] },
-        { "t": "h2", "x": "The $0 option — and when it's fine" },
-        { "t": "p", "x": "A spreadsheet plus Stripe payment links is genuinely fine at the very start: first few months, under ~$5K/month revenue, one customer at a time in your head. It stops being fine at a specific point — when you're answering calls off the ladder, double-booking a Saturday, or sending an invoice so late the customer forgot the job happened. That point is usually closer than solo operators think, because the cost isn't the subscription, it's the jobs that leak." },
-        { "t": "verdict", "x": "Solo operator? Pick ServiceM8 or Jobber at the $28–$29 tier, turn on online booking and automatic reminders on day one, and ignore every feature pitched above your crew size. Total cost: about the price of one service call a month — which is exactly what it should be." }
+        {
+          "t": "p",
+          "x": "Solo operators get sold the same software as 30-person crews, priced for the same crews. You don't need a dispatch board — you <em>are</em> the dispatch board. You don't need inventory management for one van of materials. What you need is a short list of things that stop you from losing money, and a pricing page that doesn't require a demo call."
+        },
+        {
+          "t": "h2",
+          "x": "What a solo actually needs"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Quote → invoice → payment in one flow.</strong> The money leak for solo operators isn't missed jobs, it's jobs that get done and invoiced three weeks later. Same-day invoicing is the whole game.",
+            "<strong>A schedule with automatic reminders.</strong> Not a dispatch board — a calendar that texts the customer so they show up.",
+            "<strong>Customer records that travel.</strong> Addresses, gate codes, equipment history, that one dog that bites. The next person who works your business should inherit it.",
+            "<strong>Time tracking, optional.</strong> Nice for job costing later; not a reason to pay more today."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "The shortlist"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<a href=\"/vendors/servicem8.html\"><strong>ServiceM8</strong></a> — from $28/mo. The best solo pick for electricians, plumbers, and handymen. Built around job sheets and quotes, priced per company not per feature.",
+            "<a href=\"/vendors/jobber.html\"><strong>Jobber</strong></a> — Core at $29/mo. The best pick if you plan to hire within a couple of years, because you won't migrate. Everything works out of the box, no sales call.",
+            "<a href=\"/vendors/launch27.html\"><strong>Launch27</strong></a> — from $49/mo. The cheapest serious option for cleaning companies, with memberships and recurring schedules built in.",
+            "<a href=\"/vendors/housecall-pro.html\"><strong>Housecall Pro</strong></a> — from $49/mo. Worth a look if you want booking and payments handled in one bundle and don't mind processing fees."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What to skip"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Dispatch boards.</strong> You are the only tech. A board with one column is a calendar.",
+            "<strong>Inventory and purchase orders.</strong> Until you have a warehouse, a spreadsheet or the back of a receipt is fine.",
+            "<strong>AI phone answering.</strong> Great when you're under a sink and the phone is ringing. Set it up when you hire your first employee, not before.",
+            "<strong>Route planning.</strong> One truck, one zone. You already know the routes.",
+            "<strong>Memberships and recurring billing.</strong> Unless you're cleaning or doing maintenance contracts — then it's the core feature, not an add-on."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "The $0 option — and when it's fine"
+        },
+        {
+          "t": "p",
+          "x": "A spreadsheet plus Stripe payment links is genuinely fine at the very start: first few months, under ~$5K/month revenue, one customer at a time in your head. It stops being fine at a specific point — when you're answering calls off the ladder, double-booking a Saturday, or sending an invoice so late the customer forgot the job happened. That point is usually closer than solo operators think, because the cost isn't the subscription, it's the jobs that leak."
+        },
+        {
+          "t": "verdict",
+          "x": "Solo operator? Pick ServiceM8 or Jobber at the $28–$29 tier, turn on online booking and automatic reminders on day one, and ignore every feature pitched above your crew size. Total cost: about the price of one service call a month — which is exactly what it should be."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "What's the best software for a one-person trade business?",
+              "a": "ServiceM8 ($28/mo) is the classic solo pick — per-company pricing means you don't pay per user, and it covers quoting, invoicing, scheduling, and job photos from your phone. Jobber is the runner-up if you want a bigger ecosystem and don't mind per-user pricing as you grow."
+            },
+            {
+              "q": "Is field service software worth it if it's just me?",
+              "a": "If you lose quotes to whoever replies first, invoice on Friday for work done in March, or keep job details in three places, yes — the payback is usually one saved job per month. If you're a one-truck operation with steady repeat customers and paper invoices that work, wait."
+            },
+            {
+              "q": "What's the cheapest way to run a trade business on a phone?",
+              "a": "Start with ServiceM8 or Launch27 (for cleaning) at $28–$49/mo flat, or Jobber Core at $29/mo. Avoid anything priced per-user if you subcontract — you'll pay for every sub you bring along."
+            }
+          ]
+        }
       ]
     },
     {
@@ -87,41 +222,151 @@
       "desc": "Jobber's four tiers, how team size changes the price, and the add-on costs that don't show up on the pricing page — with the real math at 1, 3, 5, and 10 users.",
       "date": "December 29, 2026",
       "read": "5 min read",
-      "vendors": ["jobber", "housecall-pro", "fieldpulse"],
+      "vendors": [
+        "jobber",
+        "housecall-pro",
+        "fieldpulse"
+      ],
       "blocks": [
-        { "t": "p", "x": "<a href=\"/vendors/jobber.html\">Jobber</a> is the default pick for 1–15 person trades crews, which means its pricing page gets more scrutiny than almost any other in the category. The headline is \"from $29/month.\" The number you actually pay depends on three things: which tier, how many users, and whether you pay monthly or annually. Here's the full breakdown." },
-        { "t": "h2", "x": "The four tiers" },
-        { "t": "table", "head": ["Tier", "From (billed annually)", "Team size", "What it's for"], "rows": [
-          ["Core", "$29/mo", "1 user", "Quotes, invoices, scheduling, CRM. The solo operator tier."],
-          ["Connect", "$99/mo", "2–5 users", "Adds team features and automation as the crew grows."],
-          ["Grow", "$149/mo", "6–10 users", "The established small-shop tier."],
-          ["Plus", "$399/mo", "11–15+ users", "Advanced reporting and controls for larger crews."]
-        ] },
-        { "t": "p", "x": "Prices step up by team-size band, not strictly per seat — so a 5-person crew pays the Connect price whether it's 2 users or 5. Feature gates between tiers change occasionally; confirm the current split on <a href=\"https://www.getjobber.com/pricing/\" rel=\"noopener\">Jobber's pricing page</a> before you commit." },
-        { "t": "h2", "x": "What actually changes your price" },
-        { "t": "ul", "x": [
-          "<strong>Team-size band.</strong> Moving from 5 to 6 users can jump you a whole tier. Hire one person and your software cost can double overnight.",
-          "<strong>Monthly vs annual billing.</strong> Core is $29/mo billed annually but $49 month-to-month. Annual saves roughly 30–40% — but locks you in for the year.",
-          "<strong>Extra users.</strong> Tiers include a base number of seats; additional users are add-ons. Count seats before you pick, not after.",
-          "<strong>Jobber Payments.</strong> If you run payments through Jobber, processing fees apply on top of the subscription — typically around 2.9% + 30¢ per transaction. On real volume this rivals the subscription itself.",
-          "<strong>Add-ons.</strong> Marketing tools and premium features sit above the base tiers. They're optional; they're also where the bill creeps up."
-        ] },
-        { "t": "h2", "x": "The real math at common crew sizes" },
-        { "t": "table", "head": ["Crew", "Tier", "Subscription (annual)", "Plus payments (est.)"], "rows": [
-          ["1 user", "Core", "$29/mo", "~$15/mo on $5K volume"],
-          ["3 users", "Connect", "$99/mo", "~$30/mo on $10K volume"],
-          ["5 users", "Connect", "$99/mo", "~$45/mo on $15K volume"],
-          ["10 users", "Grow", "$149/mo", "~$90/mo on $30K volume"]
-        ] },
-        { "t": "p", "x": "Payment processing is the line everyone forgets. At $30K/month of card volume, processing costs more than the subscription at every tier. That's true of every platform in the category — it's just less visible when the subscription is quote-only." },
-        { "t": "h2", "x": "Jobber vs the alternatives on price" },
-        { "t": "ul", "x": [
-          "<strong>Solo and cheaper:</strong> <a href=\"/vendors/servicem8.html\">ServiceM8</a> starts at $28/mo and is the budget pick for solo electricians and plumbers.",
-          "<strong>Comparable:</strong> <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> prices in the same band with payments bundled more tightly into the tier.",
-          "<strong>The upgrade path:</strong> <a href=\"/vendors/fieldpulse.html\">FieldPulse</a> ($149+) is where Jobber shops go at 5–30 techs when they outgrow it.",
-          "<strong>Phone-driven shops:</strong> <a href=\"/vendors/workiz.html\">Workiz</a> ($197+) costs more but adds AI answering — worth it when missed calls are the actual problem."
-        ] },
-        { "t": "verdict", "x": "Jobber is priced fairly for 1–15 person crews: published tiers, no sales call, no implementation fee. The real comparison isn't Jobber vs the competition — it's Jobber vs the jobs you lose to slow quotes and missed calls. At $29–$149/month, it needs to save you one or two jobs a month to pay for itself. Most crews find it does." }
+        {
+          "t": "p",
+          "x": "<a href=\"/vendors/jobber.html\">Jobber</a> is the default pick for 1–15 person trades crews, which means its pricing page gets more scrutiny than almost any other in the category. The headline is \"from $29/month.\" The number you actually pay depends on three things: which tier, how many users, and whether you pay monthly or annually. Here's the full breakdown."
+        },
+        {
+          "t": "h2",
+          "x": "The four tiers"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Tier",
+            "From (billed annually)",
+            "Team size",
+            "What it's for"
+          ],
+          "rows": [
+            [
+              "Core",
+              "$29/mo",
+              "1 user",
+              "Quotes, invoices, scheduling, CRM. The solo operator tier."
+            ],
+            [
+              "Connect",
+              "$99/mo",
+              "2–5 users",
+              "Adds team features and automation as the crew grows."
+            ],
+            [
+              "Grow",
+              "$149/mo",
+              "6–10 users",
+              "The established small-shop tier."
+            ],
+            [
+              "Plus",
+              "$399/mo",
+              "11–15+ users",
+              "Advanced reporting and controls for larger crews."
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Prices step up by team-size band, not strictly per seat — so a 5-person crew pays the Connect price whether it's 2 users or 5. Feature gates between tiers change occasionally; confirm the current split on <a href=\"https://www.getjobber.com/pricing/\" rel=\"noopener\">Jobber's pricing page</a> before you commit."
+        },
+        {
+          "t": "h2",
+          "x": "What actually changes your price"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Team-size band.</strong> Moving from 5 to 6 users can jump you a whole tier. Hire one person and your software cost can double overnight.",
+            "<strong>Monthly vs annual billing.</strong> Core is $29/mo billed annually but $49 month-to-month. Annual saves roughly 30–40% — but locks you in for the year.",
+            "<strong>Extra users.</strong> Tiers include a base number of seats; additional users are add-ons. Count seats before you pick, not after.",
+            "<strong>Jobber Payments.</strong> If you run payments through Jobber, processing fees apply on top of the subscription — typically around 2.9% + 30¢ per transaction. On real volume this rivals the subscription itself.",
+            "<strong>Add-ons.</strong> Marketing tools and premium features sit above the base tiers. They're optional; they're also where the bill creeps up."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "The real math at common crew sizes"
+        },
+        {
+          "t": "table",
+          "head": [
+            "Crew",
+            "Tier",
+            "Subscription (annual)",
+            "Plus payments (est.)"
+          ],
+          "rows": [
+            [
+              "1 user",
+              "Core",
+              "$29/mo",
+              "~$15/mo on $5K volume"
+            ],
+            [
+              "3 users",
+              "Connect",
+              "$99/mo",
+              "~$30/mo on $10K volume"
+            ],
+            [
+              "5 users",
+              "Connect",
+              "$99/mo",
+              "~$45/mo on $15K volume"
+            ],
+            [
+              "10 users",
+              "Grow",
+              "$149/mo",
+              "~$90/mo on $30K volume"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "x": "Payment processing is the line everyone forgets. At $30K/month of card volume, processing costs more than the subscription at every tier. That's true of every platform in the category — it's just less visible when the subscription is quote-only."
+        },
+        {
+          "t": "h2",
+          "x": "Jobber vs the alternatives on price"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Solo and cheaper:</strong> <a href=\"/vendors/servicem8.html\">ServiceM8</a> starts at $28/mo and is the budget pick for solo electricians and plumbers.",
+            "<strong>Comparable:</strong> <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> prices in the same band with payments bundled more tightly into the tier.",
+            "<strong>The upgrade path:</strong> <a href=\"/vendors/fieldpulse.html\">FieldPulse</a> ($149+) is where Jobber shops go at 5–30 techs when they outgrow it.",
+            "<strong>Phone-driven shops:</strong> <a href=\"/vendors/workiz.html\">Workiz</a> ($197+) costs more but adds AI answering — worth it when missed calls are the actual problem."
+          ]
+        },
+        {
+          "t": "verdict",
+          "x": "Jobber is priced fairly for 1–15 person crews: published tiers, no sales call, no implementation fee. The real comparison isn't Jobber vs the competition — it's Jobber vs the jobs you lose to slow quotes and missed calls. At $29–$149/month, it needs to save you one or two jobs a month to pay for itself. Most crews find it does."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "How much does Jobber cost in 2026?",
+              "a": "Core $29, Connect $99, Grow $149, and Plus $399 per month, billed annually, for the base team-size band. Monthly billing runs higher, and prices step up as your team grows. Most solo and small crews land on Core or Connect."
+            },
+            {
+              "q": "Does Jobber have a free plan?",
+              "a": "No free plan — Jobber offers a free trial (typically 14 days), not a permanent free tier. If you need $0/mo, look at ServiceM8's lower entry point or Launch27 for cleaning businesses."
+            },
+            {
+              "q": "Is Jobber worth the price?",
+              "a": "For a 1–10 person crew that quotes, schedules, and invoices, yes — it's the best all-round value in the category. If you only need invoicing and reminders, a $15–$30 tool does the job. If you run dispatch, marketing attribution, and a big office, compare ServiceTitan and Housecall Pro instead."
+            }
+          ]
+        }
       ]
     },
     {
@@ -132,38 +377,90 @@
       "desc": "A practical 30-day checklist for moving a trades business from spreadsheets and texts to real field service software — without losing a week of jobs.",
       "date": "December 29, 2026",
       "read": "6 min read",
-      "vendors": ["jobber", "housecall-pro", "servicem8"],
+      "vendors": [
+        "jobber",
+        "housecall-pro",
+        "servicem8"
+      ],
       "blocks": [
-        { "t": "p", "x": "Most trades businesses run on a spreadsheet, a phone full of texts, and the owner's memory. It works — right up until it doesn't. The problem with switching is never the software; it's the fear of losing a week of jobs during the move. This checklist exists to make the move take a weekend instead." },
-        { "t": "h2", "x": "Why people stay on spreadsheets too long" },
-        { "t": "ul", "x": [
-          "<strong>Missed calls while on a ladder.</strong> Every missed call is a competitor's booking — 80% of customers who don't reach you call the next number.",
-          "<strong>Double-booked weekends.</strong> The spreadsheet said Saturday was open. Your memory said otherwise. The calendar is the one place that can't be wrong.",
-          "<strong>Invoices that go out weeks late.</strong> Cash flow isn't the only cost — late invoices get forgotten, disputed, and deprioritized.",
-          "<strong>No-shows.</strong> Automatic reminders typically cut no-shows dramatically. Spreadsheets don't remind anyone of anything.",
-          "<strong>Follow-up that never happens.</strong> The quote you sent is the quote that didn't get followed up on. Software turns follow-up into a list instead of a guilt trip."
-        ] },
-        { "t": "h2", "x": "The 30-day checklist" },
-        { "t": "ul", "x": [
-          "<strong>Day 1 — Export your customer list.</strong> Name, address, phone, email, equipment notes, open jobs. CSV is fine; every platform imports one.",
-          "<strong>Day 2 — Pick by trade, not by brand.</strong> Use the <a href=\"/best/\">best-by-trade rankings</a> or the <a href=\"/calculator.html\">calculator</a>. Solo? <a href=\"/vendors/servicem8.html\">ServiceM8</a> or <a href=\"/vendors/jobber.html\">Jobber</a>. Small crew? Add <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> to the shortlist.",
-          "<strong>Day 3 — Start the trial and import customers.</strong> Customers only. Not history, not invoices, not that 2019 job. More on why below.",
-          "<strong>Week 1 — Turn on the money features.</strong> Online booking, automatic reminders, and payment links. These three do 80% of the work.",
-          "<strong>Week 2 — Run both systems.</strong> Spreadsheet stays open as a backup. Log every job in the software; check the spreadsheet at night. Find the gaps.",
-          "<strong>Week 3 — Set up payments properly.</strong> Card-on-file, deposits for big jobs, and a test transaction end to end.",
-          "<strong>Day 30 — Retire the spreadsheet.</strong> Keep one read-only export for your records. Delete the editing habit, not the data."
-        ] },
-        { "t": "h2", "x": "What to import (and what to leave)" },
-        { "t": "p", "x": "Import <strong>customers</strong> and <strong>open jobs</strong>. Leave the history behind. This is the single biggest decision in the migration, and most people get it backwards: they try to move five years of invoices and job notes, burn a week on data cleanup, and resent the software before day one. The value of field service software is forward-looking — the next quote, the next booking, the next invoice. Historical data lives fine in a spreadsheet you'll open twice a year." },
-        { "t": "h2", "x": "Mistakes to avoid" },
-        { "t": "ul", "x": [
-          "<strong>Buying the biggest platform.</strong> ServiceTitan-class software is for $2M+ shops with an ops manager. A 4-person crew buying it is paying for features nobody will log into.",
-          "<strong>Migrating everything.</strong> See above. Customers and open jobs. That's it.",
-          "<strong>Skipping payments setup.</strong> If the software can't take the money, you've replaced a spreadsheet with a fancier spreadsheet.",
-          "<strong>Letting the team keep the old system.</strong> One shared source of truth or it didn't happen. Retire the spreadsheet out loud, on day 30.",
-          "<strong>Picking on price alone.</strong> The $20/mo difference between two platforms is noise next to the cost of the one your crew actually uses."
-        ] },
-        { "t": "verdict", "x": "The move takes a weekend if you import customers only, turn on booking + reminders + payments in week one, and run both systems for two weeks. The spreadsheet doesn't get deleted because it was bad — it gets deleted because the software became the place where the money lives." }
+        {
+          "t": "p",
+          "x": "Most trades businesses run on a spreadsheet, a phone full of texts, and the owner's memory. It works — right up until it doesn't. The problem with switching is never the software; it's the fear of losing a week of jobs during the move. This checklist exists to make the move take a weekend instead."
+        },
+        {
+          "t": "h2",
+          "x": "Why people stay on spreadsheets too long"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Missed calls while on a ladder.</strong> Every missed call is a competitor's booking — 80% of customers who don't reach you call the next number.",
+            "<strong>Double-booked weekends.</strong> The spreadsheet said Saturday was open. Your memory said otherwise. The calendar is the one place that can't be wrong.",
+            "<strong>Invoices that go out weeks late.</strong> Cash flow isn't the only cost — late invoices get forgotten, disputed, and deprioritized.",
+            "<strong>No-shows.</strong> Automatic reminders typically cut no-shows dramatically. Spreadsheets don't remind anyone of anything.",
+            "<strong>Follow-up that never happens.</strong> The quote you sent is the quote that didn't get followed up on. Software turns follow-up into a list instead of a guilt trip."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "The 30-day checklist"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Day 1 — Export your customer list.</strong> Name, address, phone, email, equipment notes, open jobs. CSV is fine; every platform imports one.",
+            "<strong>Day 2 — Pick by trade, not by brand.</strong> Use the <a href=\"/best/\">best-by-trade rankings</a> or the <a href=\"/calculator.html\">calculator</a>. Solo? <a href=\"/vendors/servicem8.html\">ServiceM8</a> or <a href=\"/vendors/jobber.html\">Jobber</a>. Small crew? Add <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> to the shortlist.",
+            "<strong>Day 3 — Start the trial and import customers.</strong> Customers only. Not history, not invoices, not that 2019 job. More on why below.",
+            "<strong>Week 1 — Turn on the money features.</strong> Online booking, automatic reminders, and payment links. These three do 80% of the work.",
+            "<strong>Week 2 — Run both systems.</strong> Spreadsheet stays open as a backup. Log every job in the software; check the spreadsheet at night. Find the gaps.",
+            "<strong>Week 3 — Set up payments properly.</strong> Card-on-file, deposits for big jobs, and a test transaction end to end.",
+            "<strong>Day 30 — Retire the spreadsheet.</strong> Keep one read-only export for your records. Delete the editing habit, not the data."
+          ]
+        },
+        {
+          "t": "h2",
+          "x": "What to import (and what to leave)"
+        },
+        {
+          "t": "p",
+          "x": "Import <strong>customers</strong> and <strong>open jobs</strong>. Leave the history behind. This is the single biggest decision in the migration, and most people get it backwards: they try to move five years of invoices and job notes, burn a week on data cleanup, and resent the software before day one. The value of field service software is forward-looking — the next quote, the next booking, the next invoice. Historical data lives fine in a spreadsheet you'll open twice a year."
+        },
+        {
+          "t": "h2",
+          "x": "Mistakes to avoid"
+        },
+        {
+          "t": "ul",
+          "x": [
+            "<strong>Buying the biggest platform.</strong> ServiceTitan-class software is for $2M+ shops with an ops manager. A 4-person crew buying it is paying for features nobody will log into.",
+            "<strong>Migrating everything.</strong> See above. Customers and open jobs. That's it.",
+            "<strong>Skipping payments setup.</strong> If the software can't take the money, you've replaced a spreadsheet with a fancier spreadsheet.",
+            "<strong>Letting the team keep the old system.</strong> One shared source of truth or it didn't happen. Retire the spreadsheet out loud, on day 30.",
+            "<strong>Picking on price alone.</strong> The $20/mo difference between two platforms is noise next to the cost of the one your crew actually uses."
+          ]
+        },
+        {
+          "t": "verdict",
+          "x": "The move takes a weekend if you import customers only, turn on booking + reminders + payments in week one, and run both systems for two weeks. The spreadsheet doesn't get deleted because it was bad — it gets deleted because the software became the place where the money lives."
+        },
+        {
+          "t": "faq",
+          "h": "FAQ",
+          "x": [
+            {
+              "q": "Can I import my spreadsheet into field service software?",
+              "a": "Yes — customer lists import cleanly everywhere. Housecall Pro has a built-in import wizard (MAX plan gets a dedicated team), ServiceM8 takes clients/items CSV, and Jobber offers CSV plus an assisted import tool. Job history is the hard part: most platforms only import it if you pay for onboarding."
+            },
+            {
+              "q": "How long does it take to move off spreadsheets?",
+              "a": "30 days is realistic: week one, pick the platform and import customers; week two, run every new job through it; weeks three and four, retire the spreadsheet for quoting and invoicing. The failure mode isn't the software — it's the crew sliding back to texts."
+            },
+            {
+              "q": "What if my crew keeps using texts after I switch?",
+              "a": "Make the software the only path to money: jobs not in the system don't get invoiced, and invoices only go out from the system. Log every text job into the app yourself for the first month, and pick one weekly check-in to review what didn't make it in."
+            }
+          ]
+        }
       ]
     }
   ]

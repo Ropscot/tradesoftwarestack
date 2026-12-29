@@ -515,6 +515,8 @@ ${trades.map(t => `<div class="card"><h3><a href="${SITE}/best/${t.slug}.html">B
     if (b.t === "ul") return `<ul style="margin:12px 0 12px 22px">${b.x.map(i => `<li style="margin:7px 0">${i}</li>`).join("")}</ul>`;
     if (b.t === "table") return `<table class="cmp"><tr>${b.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</table>`;
     if (b.t === "verdict") return `<div class="verdict"><strong>Bottom line:</strong> ${b.x}</div>`;
+    if (b.t === "faq") return `<h2 style="margin-top:30px">${esc(b.h || "FAQ")}</h2>` +
+      b.x.map(f => `<details style="border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0;background:#fff"><summary style="cursor:pointer;font-weight:600">${esc(f.q)}</summary><p style="margin:10px 0 2px">${f.a}</p></details>`).join("");
     return "";
   }).join("\n");
 
@@ -539,7 +541,17 @@ ${related.map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.slug}.htm
       title: g.title, desc: g.desc,
       crumbs: [{ label: "Home", href: "/" }, { label: "Guides", href: "/guides/" }, { label: g.navTitle }],
       body, path: `/guides/${g.slug}.html`,
-      jsonld: { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.desc, datePublished: g.date }
+      jsonld: (() => {
+        const article = { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.desc, datePublished: g.date };
+        const faqs = g.blocks.filter(b => b.t === "faq").flatMap(b => b.x);
+        if (!faqs.length) return article;
+        return { "@context": "https://schema.org", "@graph": [article, {
+          "@type": "FAQPage", mainEntity: faqs.map(f => ({
+            "@type": "Question", name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a.replace(/<[^>]+>/g, "") }
+          }))
+        }] };
+      })()
     }));
   }
 
