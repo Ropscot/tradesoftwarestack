@@ -17,43 +17,44 @@
 <meta name="twitter:image" content="https://tradesoftwarestack.com/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"BuildOps vs Housecall Pro","description":"Comparison of BuildOps and Housecall Pro for trades contractors."}</script>
 <style>
-:root{--ink:#1a2332;--mut:#5a6a7e;--line:#e3e8ef;--bg:#fff;--soft:#f5f8fb;--acc:#0e63b5;--acc2:#0a4f8f;--gold:#f5a623;--ok:#1d8a4c}
+:root{--ink:#16202e;--mut:#5b6b7f;--line:#e2e8f0;--bg:#fff;--soft:#f4f7fb;--acc:#0d5aa7;--acc2:#0a4577;--gold:#f0a32b;--ok:#178a4c;--navy:#0f1b2a;--navy2:#1c3550}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header.site{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-weight:800;font-size:1.15rem;color:var(--ink)}.logo span{color:var(--acc)}
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:-.02em}.logo span{color:var(--acc)}
 nav.main a{margin-left:18px;color:var(--mut);font-size:.92rem;font-weight:500}
 nav.main a:hover{color:var(--acc);text-decoration:none}
-.hero{background:linear-gradient(180deg,var(--soft),#fff);padding:56px 0 40px;border-bottom:1px solid var(--line)}
-.hero h1{font-size:2.3rem;line-height:1.15;letter-spacing:-.02em}
-.hero p.sub{margin-top:14px;font-size:1.1rem;color:var(--mut);max-width:720px}
-.badge{display:inline-block;background:#e8f1fa;color:var(--acc2);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-bottom:14px}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:60px 0 46px}
+.hero h1{font-size:2.35rem;line-height:1.15;letter-spacing:-.02em;color:#fff}
+.hero p.sub{margin-top:14px;font-size:1.1rem;color:#c3d2e2;max-width:720px}
+.hero .note{color:#8fa3b8}
+.badge{display:inline-block;background:rgba(255,255,255,.1);color:#dce8f5;border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-bottom:14px}
 section{padding:44px 0}
 section h2{font-size:1.5rem;margin-bottom:6px;letter-spacing:-.01em}
 section p.lede{color:var(--mut);margin-bottom:22px;max-width:760px}
 .grid{display:grid;gap:16px}
 .grid.c2{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
 .grid.c3{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
-.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;transition:box-shadow .15s}
-.card:hover{box-shadow:0 4px 16px rgba(20,40,80,.08)}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;transition:box-shadow .15s,transform .15s,border-color .15s}
+.card:hover{box-shadow:0 8px 24px rgba(15,27,42,.1);transform:translateY(-2px);border-color:#c9d8e8}
 .card h3{font-size:1.08rem;margin-bottom:4px}
 .card .meta{font-size:.85rem;color:var(--mut);margin-bottom:10px}
 .card p{font-size:.93rem}
 .card .price{font-weight:700;color:var(--ok);font-size:.95rem}
 .stars{color:var(--gold);letter-spacing:1px}
-table.cmp{width:100%;border-collapse:collapse;font-size:.93rem;margin:18px 0}
-table.cmp th,table.cmp td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
-table.cmp th{background:var(--soft);font-weight:700}
-table.cmp tr:nth-child(even) td{background:#fbfcfe}
+table.cmp{width:100%;border-collapse:collapse;font-size:.93rem;margin:18px 0;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(15,27,42,.06)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}
+table.cmp th{background:var(--navy);color:#fff;font-weight:600;border-color:var(--navy)}
+table.cmp tr:nth-child(even) td{background:#f8fafc}
 .pill{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:1px 10px;font-size:.78rem;margin:2px 3px 2px 0;color:var(--mut)}
 .pill.on{background:#e8f1fa;color:var(--acc2);border-color:#c9dff2}
-.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:8px;padding:10px 20px;font-weight:600;font-size:.95rem}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:8px;padding:10px 20px;font-weight:600;font-size:.95rem;box-shadow:0 2px 6px rgba(13,90,167,.25)}
 .btn:hover{background:var(--acc2);text-decoration:none}
-.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc)}
-.verdict{background:var(--soft);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;padding:16px 20px;margin:18px 0;font-size:.98rem}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc);box-shadow:none}
+.verdict{background:#fdf8ee;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 20px;margin:18px 0;font-size:.98rem}
 .proscons{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
 .proscons ul{list-style:none}
 .proscons li{padding:5px 0 5px 24px;position:relative;font-size:.93rem}
@@ -62,10 +63,10 @@ table.cmp tr:nth-child(even) td{background:#fbfcfe}
 .proscons h4{font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-bottom:6px}
 .breadcrumb{font-size:.85rem;color:var(--mut);padding:14px 0 0}
 .breadcrumb a{color:var(--mut)}
-footer.site{border-top:1px solid var(--line);background:var(--soft);padding:36px 0;margin-top:40px;font-size:.9rem;color:var(--mut)}
-footer.site a{color:var(--mut)}footer.site a:hover{color:var(--acc)}
+footer.site{background:var(--navy);color:#93a7bc;padding:40px 0;margin-top:40px;font-size:.9rem}
+footer.site a{color:#c3d2e2}footer.site a:hover{color:#fff}
 footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px}
-footer.site h4{color:var(--ink);margin-bottom:8px;font-size:.95rem}
+footer.site h4{color:#fff;margin-bottom:8px;font-size:.95rem}
 footer.site li{list-style:none;padding:2px 0}
 .calc{max-width:640px;margin:0 auto}
 .calc .field{margin-bottom:18px}
