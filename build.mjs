@@ -1,6 +1,6 @@
 // TradeSoftwareStack static site generator
 // Usage: node build.mjs  → writes dist/
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = new URL(".", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1");
@@ -16,6 +16,10 @@ const OUT = join(ROOT, "docs");
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
+// static assets that must survive the docs/ wipe
+for (const asset of ["og-image.png", "google983acc9b39358e4f.html"]) {
+  if (existsSync(join(ROOT, asset))) copyFileSync(join(ROOT, asset), join(OUT, asset));
+}
 
 // ---------- helpers ----------
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -92,7 +96,7 @@ footer.site li{list-style:none;padding:2px 0}
 `;
 
 function page({ title, desc, crumbs, body, jsonld, path }) {
-  const url = SITE + path;
+  const url = SITE + (path === "/index.html" ? "/" : path);
   const nav = [
     ["/", "Home"], ["/best/", "Best by Trade"], ["/calculator.html", "Cost Calculator"], ["/vendors/", "All Software"]
   ].map(([h, t]) => `<a href="${SITE}${h}">${t}</a>`).join("");
@@ -106,8 +110,15 @@ function page({ title, desc, crumbs, body, jsonld, path }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
+<meta property="og:image" content="${SITE}/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
+<meta name="twitter:image" content="${SITE}/og-image.png">
 ${ld}
 <style>${CSS}</style>
 </head>
@@ -138,7 +149,7 @@ function write(path, html) {
 }
 
 const sitemap = [];
-function emit(path, html) { write(path, html); sitemap.push(SITE + (path.startsWith("/") ? path : "/" + path)); }
+function emit(path, html) { write(path, html); sitemap.push(SITE + (path === "/index.html" ? "/" : (path.startsWith("/") ? path : "/" + path))); }
 
 // ---------- vendor card ----------
 function vendorCard(v, { trade } = {}) {
