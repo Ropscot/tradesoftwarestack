@@ -149,7 +149,11 @@ function write(path, html) {
 }
 
 const sitemap = [];
-function emit(path, html) { write(path, html); sitemap.push(SITE + (path === "/index.html" ? "/" : (path.startsWith("/") ? path : "/" + path))); }
+function emit(path, html) {
+  write(path, html);
+  const p = path.startsWith("/") ? path : "/" + path;
+  sitemap.push(SITE + (p === "/index.html" ? "/" : p));
+}
 
 // ---------- vendor card ----------
 function vendorCard(v, { trade } = {}) {
