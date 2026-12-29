@@ -1,0 +1,122 @@
+{
+  "slug": "solo-tradesperson-software",
+  "title": "Field Service Software for a Solo Operator: What's Actually Worth It in 2026",
+  "navTitle": "Software for Solo Operators",
+  "kicker": "Buying guide",
+  "desc": "Verified Dec 2026 pricing for solo-trades software: ServiceM8, Jobber, Housecall Pro, Launch27 — what's worth it, what to skip, and when a spreadsheet still works.",
+  "date": "December 29, 2026",
+  "read": "5 min read",
+  "vendors": ["servicem8", "jobber", "launch27"],
+  "blocks": [
+    {
+      "t": "p",
+      "x": "You run one truck, answer the phone yourself, and quote most jobs from the cab or the couch. So the question isn't which field service platform is most powerful — it's which <strong>$29–$75/month app</strong> gets quotes out the same day, invoices paid the same week, and doesn't nickel-and-dime you for features you'll never open. Below: solo-tier pricing checked December 2026, what real solo operators actually run, and the exact point where a spreadsheet stops being free."
+    },
+    {
+      "t": "h2",
+      "x": "What a solo actually needs"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "<li><strong>Quotes that leave the truck the same day.</strong> A quote sent within the hour wins; a quote sent Friday gets called Monday.</li>",
+        "<li><strong>Invoices with card payments built in.</strong> For a solo operator, cash flow is the whole game.</li>",
+        "<li><strong>A calendar that survives a bad day,</strong> with automatic reminders so no-shows stop eating your week.</li>",
+        "<li><strong>Job photos and notes,</strong> so \"what exactly did I do at the Hendersons' house\" has an answer six months later.</li>",
+        "<li><strong>Follow-ups on autopilot.</strong> Across practitioner videos and reviews, the most common solo complaint is the same one: estimates, invoices, and follow-ups slipping through the cracks.</li>",
+        "<li><strong>What you don't need:</strong> dispatch boards, route optimization, purchase orders, AI receptionists. You are the dispatcher, the router, and the receptionist.</li>"
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "Solo-tier pricing, checked Dec 2026"
+    },
+    {
+      "t": "p",
+      "x": "Every price below was pulled from the vendor's own pricing page in December 2026. Annual figures assume yearly billing."
+    },
+    {
+      "t": "table",
+      "head": ["Tool", "Solo plan", "Monthly", "Annual (per mo)", "Users", "Free trial"],
+      "rows": [
+        ["ServiceM8 Free", "$0", "$0", "$0", "1", "14 days"],
+        ["ServiceM8 Starter", "$29/mo", "$29", "$29", "Unlimited", "14 days"],
+        ["Jobber Core", "$49/mo", "$49", "$29", "1", "14 days"],
+        ["Housecall Pro Basic", "$79/mo", "$79", "$59", "1", "14 days"],
+        ["Launch27 Base", "$75/mo", "$75", "$64 ($765/yr)", "Unlimited", "14 days"],
+        ["DripJobs Pro", "$97/mo", "$97", "$97", "1 admin", "None"]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Two things jump out. <strong>Jobber and Housecall Pro charge per user</strong> at the entry tier — a second login is $29/mo on Jobber and forces the $149/mo Essentials plan on Housecall Pro. <strong>ServiceM8 and Launch27 give unlimited users but cap jobs per month</strong> instead. Pick the pricing model that matches how you expect to grow, not just how you look today."
+    },
+    {
+      "t": "h2",
+      "x": "The shortlist"
+    },
+    {
+      "t": "p",
+      "x": "<strong><a href=\"/vendors/servicem8.html\">ServiceM8</a> — free to $29/mo, the best $0 start in the trades.</strong> The Free plan is a real product, not a demo: 1 user, 30 jobs a month, $0 forever. Starter is $29/mo and unlocks unlimited users with a 50-job cap. Because it prices per job rather than per user, adding a helper doesn't double your bill — the pitch solo operators repeat most in trade communities. <em>Wrong for:</em> anyone doing more than 50 jobs a month without stepping up to the $79/mo Growing plan, and anyone who wants marketing built in — payments and review tools are add-ons, and the interface shows its age."
+    },
+    {
+      "t": "p",
+      "x": "<strong><a href=\"/vendors/jobber.html\">Jobber</a> — $29/mo annual ($49 monthly), the most polished solo all-rounder.</strong> Core covers quotes, invoicing, payments, scheduling, and client follow-ups in the cleanest interface of the group, and it's the tool most solo electricians and handymen talk about on YouTube — from Electrician U's \"stop using paper\" pitch to Jobber's own ambassador program. <em>Wrong for:</em> anyone planning to hire soon. Core is one user; each extra login is $29/mo, and the next tier (Connect) jumps to $139/mo monthly. Practitioner reviewers also flag add-on fees — some features that feel core are sold separately, so price your actual workflow before committing."
+    },
+    {
+      "t": "p",
+      "x": "<strong><a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> — $59/mo annual ($79 monthly), the payments-and-marketing bundle.</strong> Basic is one user and includes online booking, card payments, and a review engine that's stronger than Jobber's at the same tier. <em>Wrong for:</em> a solo who just wants to quote and invoice — you're paying for a marketing suite you won't open, and the moment you add a second user you're on Essentials at $149/mo annual. It earns its keep on bigger residential service shops; see our <a href=\"/best/hvac.html\">HVAC software roundup</a> for where."
+    },
+    {
+      "t": "p",
+      "x": "<strong><a href=\"/vendors/launch27.html\">Launch27</a> — $75/mo ($64/mo annual), built for booking-based businesses.</strong> Base gives unlimited users and unlimited bookings with a customer-facing online scheduler — the right shape for cleaning, maid service, and other recurring-visit trades. <em>Wrong for:</em> job-based trades like plumbing and electrical repair. It's a booking system first; estimates, job costing, and field workflows are shallow next to Jobber or ServiceM8."
+    },
+    {
+      "t": "p",
+      "x": "<strong><a href=\"/vendors/dripjobs.html\">DripJobs</a> — $97/mo, only if drip-style follow-up marketing is your edge.</strong> Pro includes one admin user and 40+ automated \"drip\" messages, but there's no free trial, and the add-ons stack fast (live chat $25/mo, job costing $49/mo). Fine for a marketing-led solo; hard to recommend as a first tool."
+    },
+    {
+      "t": "p",
+      "x": "Two names that come up in solo searches don't make the list: <strong>Zuper</strong> and <strong>FieldPulse</strong>. Neither publishes pricing anymore — both are demo-and-quote sales, which is a poor fit for a one-person shop that wants to sign up Tuesday night. Zuper's free tier is aimed at field-service teams, not solo operators."
+    },
+    {
+      "t": "h2",
+      "x": "What solo operators actually use"
+    },
+    {
+      "t": "p",
+      "x": "The practitioner signal splits cleanly. On YouTube, solo electricians and handymen overwhelmingly run <strong>Jobber</strong>: Electrician U (139K subscribers) builds its \"stop using paper\" pitch around it, and Jobber's customer stories — like Florida Electrical Solutions, who switched after estimates, invoices, and follow-ups were \"slipping through the cracks\" — are almost all solo shops. The critical side comes from contractor-software reviewers and competitors: videos like \"Jobber Review — Spoiler, It's Not Good\" and a cluster of QuoteIQ comparisons hammer the same two points, per-user pricing and add-on fees. QuoteIQ funds those videos, so discount them — but the add-on complaint pattern matches Jobber's own pricing page, which is why it's worth pricing your real workflow before you commit. <strong>ServiceM8</strong> holds the other corner: its per-job pricing — \"charges per job, not per user\" — is the pitch solo operators with helpers repeat most."
+    },
+    {
+      "t": "h2",
+      "x": "What to skip"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "<li><strong>Dispatch boards and live tech tracking.</strong> You are the tech. A board with one dot on it is a $30/mo decoration.</li>",
+        "<li><strong>Route optimization.</strong> You already drive the same three neighborhoods.</li>",
+        "<li><strong>Inventory and purchase-order modules.</strong> You buy at the supply house and invoice the material.</li>",
+        "<li><strong>AI phone answering.</strong> Until missed calls cost you more than the add-on — usually not until you're booking two or more people.</li>",
+        "<li><strong>Memberships and service agreements.</strong> Useful once recurring revenue exists; overkill the day you sign up.</li>",
+        "<li><strong>Per-job marketing add-ons.</strong> Turn on automatic invoice follow-ups first — that's the revenue leak, not the missing logo.</li>"
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "The $0 option — and the exact point it breaks"
+    },
+    {
+      "t": "p",
+      "x": "A spreadsheet, Google Calendar, and Stripe payment links genuinely work — for a while. The honest conditions: under ~$5K/month revenue, under 30 jobs a month, one person, and mostly repeat customers who'd call you back anyway. At that volume, admin is a few hours a week and software is overhead without payoff."
+    },
+    {
+      "t": "p",
+      "x": "The break point is more precise than \"when you get busy.\" <strong>ServiceM8 Free covers 30 jobs a month at $0</strong> — so the spreadsheet only wins below that, and only if you don't need offline job photos or automatic reminders. The moment you pass 30 jobs a month — or the moment one lost estimate or unpaid invoice costs you more than a year of software — the math flips. One recovered missed invoice pays for a month of Jobber Core annual. Run your own numbers in the <a href=\"/calculator.html\">ROI calculator</a>."
+    },
+    {
+      "t": "verdict",
+      "x": "<strong>Bottom line:</strong> start on <a href=\"/vendors/servicem8.html\">ServiceM8 Free</a> if you're under 30 jobs a month and want $0 with room to grow; move to <strong>ServiceM8 Starter ($29/mo)</strong> when you hit the cap or add a helper. If you want the most polished quote-to-payment flow and will stay one person for a while, pay <strong>Jobber Core annual ($29/mo)</strong> — but price the add-ons before you commit. Housecall Pro only if you'll actually use the payments and marketing suite; Launch27 only if your business is bookings, not jobs."
+    }
+  ]
+}
