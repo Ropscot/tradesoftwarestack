@@ -7,6 +7,9 @@ const ROOT = new URL(".", import.meta.url).pathname.replace(/^\/([A-Z]:)/, "$1")
 const DATA = JSON.parse(readFileSync(join(ROOT, "data", "vendors.json"), "utf8"));
 const vendors = DATA.vendors.filter(v => !v.skip);
 const trades = DATA.trades;
+const GUIDES = existsSync(join(ROOT, "data", "guides.json"))
+  ? JSON.parse(readFileSync(join(ROOT, "data", "guides.json"), "utf8")).guides
+  : [];
 const bySlug = Object.fromEntries(vendors.map(v => [v.slug, v]));
 const tradeName = Object.fromEntries(trades.map(t => [t.slug, t.name]));
 
@@ -98,7 +101,7 @@ footer.site li{list-style:none;padding:2px 0}
 function page({ title, desc, crumbs, body, jsonld, path }) {
   const url = SITE + (path === "/index.html" ? "/" : path);
   const nav = [
-    ["/", "Home"], ["/best/", "Best by Trade"], ["/calculator.html", "Cost Calculator"], ["/vendors/", "All Software"]
+    ["/", "Home"], ["/best/", "Best by Trade"], ["/guides/", "Guides"], ["/calculator.html", "Cost Calculator"], ["/vendors/", "All Software"]
   ].map(([h, t]) => `<a href="${SITE}${h}">${t}</a>`).join("");
   const bc = crumbs ? `<div class="wrap breadcrumb">${crumbs.map((c, i) => i === crumbs.length - 1 ? `<span>${esc(c)}</span>` : `<a href="${SITE}${c.href}">${esc(c.label)}</a>`).join(" › ")}</div>` : "";
   const ld = jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : "";
@@ -133,6 +136,7 @@ ${body}
 <div class="cols">
 <div><h4>TradeSoftwareStack</h4><p>Independent comparisons of field service software for trades. Pricing verified against vendor sites; some links are affiliate links (<a href="${SITE}/disclosure.html">disclosure</a>).</p></div>
 <div><h4>Best by Trade</h4><ul>${trades.map(t => `<li><a href="${SITE}/best/${t.slug}.html">Best ${esc(t.name)} Software</a></li>`).join("")}</ul></div>
+<div><h4>Guides</h4><ul>${GUIDES.slice(0, 5).map(g => `<li><a href="${SITE}/guides/${g.slug}.html">${esc(g.navTitle)}</a></li>`).join("")}${GUIDES.length ? `<li><a href="${SITE}/guides/">All guides →</a></li>` : ""}</ul></div>
 <div><h4>Tools</h4><ul><li><a href="${SITE}/calculator.html">Cost Calculator</a></li><li><a href="${SITE}/vendors/">All Software</a></li><li><a href="${SITE}/about.html">About</a></li></ul></div>
 </div>
 <p style="margin-top:24px">© 2026 TradeSoftwareStack. Prices approximate — confirm on vendor sites.</p>
@@ -493,6 +497,62 @@ ${trades.map(t => `<div class="card"><h3><a href="${SITE}/best/${t.slug}.html">B
     crumbs: [{ label: "Home", href: "/" }, { label: "Best by Trade" }],
     body, path: "/best/index.html"
   }));
+}
+
+// ---------- guides ----------
+{
+  const renderBlocks = blocks => blocks.map(b => {
+    if (b.t === "h2") return `<h2 style="margin-top:30px">${esc(b.x)}</h2>`;
+    if (b.t === "p") return `<p style="margin:12px 0">${b.x}</p>`;
+    if (b.t === "ul") return `<ul style="margin:12px 0 12px 22px">${b.x.map(i => `<li style="margin:7px 0">${i}</li>`).join("")}</ul>`;
+    if (b.t === "table") return `<table class="cmp"><tr>${b.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</table>`;
+    if (b.t === "verdict") return `<div class="verdict"><strong>Bottom line:</strong> ${b.x}</div>`;
+    return "";
+  }).join("\n");
+
+  for (const g of GUIDES) {
+    const related = (g.vendors || []).map(s => bySlug[s]).filter(Boolean);
+    const body = `
+<div class="hero"><div class="wrap">
+<span class="badge">${esc(g.kicker)}</span>
+<h1>${esc(g.title)}</h1>
+<p class="sub">${esc(g.desc)}</p>
+<p class="note" style="margin-top:12px">${esc(g.date)} · ${esc(g.read)}</p>
+</div></div>
+<section><div class="wrap" style="max-width:780px">
+${renderBlocks(g.blocks)}
+${related.length ? `<h2 style="margin-top:34px">Related reviews</h2>
+<div class="grid c2" style="margin-top:14px">
+${related.map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)} Review</a></h3><p>${esc(v.tagline)}</p><p class="price" style="margin-top:6px">${esc(v.pricing.range)}</p></div>`).join("")}
+</div>` : ""}
+<p class="note" style="margin-top:26px">Some links are affiliate links — see our <a href="${SITE}/disclosure.html">disclosure</a>. Commissions never change rankings.</p>
+</div></section>`;
+    emit(`guides/${g.slug}.html`, page({
+      title: g.title, desc: g.desc,
+      crumbs: [{ label: "Home", href: "/" }, { label: "Guides", href: "/guides/" }, { label: g.navTitle }],
+      body, path: `/guides/${g.slug}.html`,
+      jsonld: { "@context": "https://schema.org", "@type": "Article", headline: g.title, description: g.desc, datePublished: g.date }
+    }));
+  }
+
+  if (GUIDES.length) {
+    const idxBody = `
+<div class="hero"><div class="wrap">
+<h1>Guides &amp; Buying Advice</h1>
+<p class="sub">Cost breakdowns, migration checklists, and honest buying advice for trades software. Real numbers, no vendor brochures.</p>
+</div></div>
+<section><div class="wrap">
+<div class="grid c2">
+${GUIDES.map(g => `<div class="card"><h3><a href="${SITE}/guides/${g.slug}.html">${esc(g.navTitle)}</a></h3><p class="meta">${esc(g.kicker)} · ${esc(g.read)} · ${esc(g.date)}</p><p>${esc(g.desc)}</p></div>`).join("")}
+</div>
+</div></section>`;
+    emit("guides/index.html", page({
+      title: "Field Service Software Guides & Buying Advice (2026)",
+      desc: "Cost guides, migration checklists, and buying advice for field service software — written for trades contractors, not software vendors.",
+      crumbs: [{ label: "Home", href: "/" }, { label: "Guides" }],
+      body: idxBody, path: "/guides/index.html"
+    }));
+  }
 }
 
 // ---------- sitemap + robots ----------

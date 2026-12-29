@@ -15,8 +15,8 @@
       "pricing": {
         "model": "flat monthly tiers",
         "starting": 29,
-        "range": "$29–$249+/mo",
-        "note": "Core, Connect, Grow, Plus tiers. 1–15+ users. Billed annually for listed prices."
+        "range": "$29–$399+/mo",
+        "note": "Core $29, Connect $99, Grow $149, Plus $399 (from, billed annually). Prices step up by team-size band; monthly billing runs higher. Checked Dec 2026."
       },
       "features": ["Scheduling & dispatch board", "Quoting", "Invoicing & payments", "Client hub for approvals", "Route planning (higher tiers)", "QuickBooks integration", "Marketing & review automation", "Job management app"],
       "pros": ["Easiest onboarding in the category", "Clean mobile app techs actually use", "Published pricing, no sales call required", "60% affiliate commission via PartnerStack (strong partner ecosystem)"],
