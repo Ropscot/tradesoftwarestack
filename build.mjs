@@ -44,7 +44,7 @@ function emailBox() {
 <h3 style="margin:0 0 6px">Field Service Software Price Watch</h3>
 <p style="margin:0 0 14px">One email a month: price changes, new plans, and the deals trades owners actually use. No spam, unsubscribe anytime.</p>
 <form action="${action}" method="post" style="display:flex;gap:10px;flex-wrap:wrap">
-<input type="email" name="${name}" placeholder="you@yourcompany.com" required style="flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem">
+<input type="email" name="${name}" placeholder="you@yourbusiness.com" required style="flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem">
 <button type="submit" class="btn" style="border:0;cursor:pointer">Get Price Alerts</button>
 </form></div>`;
 }
@@ -124,13 +124,16 @@ function page({ title, desc, crumbs, body, jsonld, path }) {
   const nav = [
     ["/", "Home"], ["/best/", "Best by Trade"], ["/guides/", "Guides"], ["/calculator.html", "Cost Calculator"], ["/vendors/", "All Software"]
   ].map(([h, t]) => `<a href="${SITE}${h}">${t}</a>`).join("");
-  const bc = crumbs ? `<div class="wrap breadcrumb">${crumbs.map((c, i) => i === crumbs.length - 1 ? `<span>${esc(c)}</span>` : `<a href="${SITE}${c.href}">${esc(c.label)}</a>`).join(" › ")}</div>` : "";
+  const bc = crumbs ? `<div class="wrap breadcrumb">${crumbs.map((c, i) => i === crumbs.length - 1 ? `<span>${esc(c.label)}</span>` : `<a href="${SITE}${c.href}">${esc(c.label)}</a>`).join(" › ")}</div>` : "";
   const ld = jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>` : "";
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
