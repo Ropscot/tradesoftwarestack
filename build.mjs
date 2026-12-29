@@ -248,12 +248,17 @@ for (const v of vendors) {
   const fPills = v.features.map(f => `<span class="pill">${esc(f)}</span>`).join("");
   const tradeBlocks = Object.entries(v.tradeNotes).map(([ts, note]) =>
     `<h3 style="margin-top:18px">${esc(tradeName[ts] || ts)} contractors</h3><p>${esc(note)}</p>`).join("");
+  const outUrl = v.affiliate_url || v.website;
+  const visitBtn = outUrl ? `<a class="btn" href="${outUrl}" target="_blank" rel="sponsored noopener">Visit ${esc(v.name)} →</a>` : "";
+  const affNote = v.affiliate_url ? `<p class="note">Affiliate link — we may earn a commission at no extra cost to you (<a href="${SITE}/disclosure.html">disclosure</a>).</p>` : "";
+  const rel = GUIDES.filter(g => (g.vendors || []).includes(v.slug));
+  const relHtml = rel.length ? `<h2 style="margin-top:30px">Guides Mentioning ${esc(v.name)}</h2><div class="grid c2">${rel.map(g => `<div class="card"><h3><a href="${SITE}/guides/${g.slug}.html">${esc(g.navTitle || g.title)}</a></h3><p>${esc(g.desc || "")}</p></div>`).join("")}</div>` : "";
   const body = `
 <div class="hero"><div class="wrap">
 <span class="badge"><span class="stars">${stars(v.rating)}</span> ${v.rating}/5 · ${esc(v.pricing.model)}</span>
 <h1>${esc(v.name)} Review: Pricing, Features &amp; Verdict</h1>
 <p class="sub">${esc(v.tagline)}. Founded ${v.founded} · ${esc(v.hq)}.</p>
-<p style="margin-top:18px"><span class="pill on" style="font-size:.95rem">${esc(v.pricing.range)}</span></p>
+<p style="margin-top:18px"><span class="pill on" style="font-size:.95rem">${esc(v.pricing.range)}</span> ${visitBtn}</p>
 </div></div>
 <section><div class="wrap">
 <div class="verdict"><strong>Verdict:</strong> ${esc(v.verdict)}</div>
@@ -270,7 +275,9 @@ for (const v of vendors) {
 </div>
 <h2>${esc(v.name)} by Trade</h2>
 ${tradeBlocks}
-<div class="verdict" style="margin-top:26px"><strong>Bottom line:</strong> ${esc(v.verdict)} <a href="${SITE}/calculator.html">See what it would cost your team →</a></div>
+${relHtml}
+<div class="verdict" style="margin-top:26px"><strong>Bottom line:</strong> ${esc(v.verdict)} <a href="${SITE}/calculator.html">See what it would cost your team →</a> ${visitBtn}</div>
+${affNote}
 </div></section>`;
   emit(`vendors/${v.slug}.html`, page({
     title: `${v.name} Review (2026): Pricing, Features, Pros & Cons`,

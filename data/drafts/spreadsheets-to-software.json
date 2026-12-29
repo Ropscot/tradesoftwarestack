@@ -1,0 +1,63 @@
+{
+  "slug": "spreadsheets-to-software",
+  "title": "Moving Off Spreadsheets: A 30-Day Migration Checklist for Trades Crews",
+  "navTitle": "Moving Off Spreadsheets",
+  "kicker": "Migration guide",
+  "desc": "What spreadsheets actually cost a trades shop, what imports cleanly into Jobber, Housecall Pro and ServiceM8, and a 30-day checklist to move your crew for good.",
+  "date": "December 29, 2026",
+  "read": "6 min read",
+  "vendors": ["jobber", "housecall-pro", "servicem8"],
+  "blocks": [
+    { "t": "p", "x": "Most trades businesses run on a spreadsheet, a phone full of texts, and the owner's memory. It works — right up until it doesn't. The fear that kills the switch is never the software; it's losing a week of jobs mid-move. This checklist fixes that: what the spreadsheet is actually costing you (with numbers and sources), what imports cleanly into each platform, and a 30-day plan that ends with the spreadsheet read-only. Every stat and price below is dated and sourced — checked December 2026." },
+    { "t": "h2", "x": "What the spreadsheet is actually costing you" },
+    { "t": "p", "x": "Before the checklist, the honest math. Three datasets from the past year show where spreadsheet-run shops leak money: unanswered phones, late invoices, and follow-up that never happens. None of these are vendor whitepapers — they're call-analytics and payments data." },
+    { "t": "table", "head": ["What leaks", "The number", "Source (checked Dec 2026)"], "rows": [
+      ["Calls that reach a human", "48.3% live-answer rate across trades — HVAC 43.2%, plumbing 58.0%, electrical 64.2%, roofing 28.1%, landscaping 34.8%, remodeling 33.8%", "99 Calls study of 36,498 calls, Sept 2025–Aug 2026 (published Sept 17, 2026)"],
+      ["Voicemail that becomes a job", "Under 3% of callers pushed to voicemail leave a message", "Invoca, May 2024"],
+      ["Calls that reach a person at all", "52% of inbound home-services calls reach a person — and 55% of businesses never ask the caller to book", "Invoca Home Services Lead Conversion Benchmarks, July 2026 (70M+ call dataset)"],
+      ["Booking rate by shop size", "30% of calls booked at 1–10 tech shops vs 58% at 50+ tech shops; the top quartile books 76–82%", "ServiceTitan call-trend data, Oct 2026"],
+      ["Invoice lag", "Ticket-to-invoice time typically runs 5–10 days; a $100K/mo shop with a 7-day lag has roughly $23K done-but-unbilled at any moment", "Terial, Aug 28, 2026"],
+      ["Getting paid", "82% of contractors regularly wait 30+ days for payment; subs wait 56 days on average while GCs assume ~30", "Rabbet 2024 Construction Payments Report; Billd 2025 subcontractor survey"]
+    ] },
+    { "t": "p", "x": "Read those together and the spreadsheet's real cost isn't the double-booked Saturday — it's the half of your calls that ring out (worse still in HVAC and roofing) and the week of invoices sitting in the truck. Answering, reminders, and same-day invoicing are the features that fix them, and they're the first things you turn on below. One honesty note: the viral versions of these stats — \"85% of missed callers never call back,\" \"$1,200 per missed call\" — circulate widely but trace back to no published dataset. The numbers above do." },
+    { "t": "h2", "x": "The 30-day checklist" },
+    { "t": "ul", "x": [
+      "<strong>Day 1 — Export and clean the customer list.</strong> Name, address, phone, email, equipment notes, open jobs. Dedupe by phone number (it's the field every import matches on) and give the columns plain headers. CSV is fine; every platform below imports one.",
+      "<strong>Day 2 — Pick by trade, not by brand.</strong> Solo or two-person? <a href=\"/vendors/servicem8.html\">ServiceM8</a> or <a href=\"/vendors/jobber.html\">Jobber</a>. Small crew with phone-driven demand? Add <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> to the shortlist. Compare using the <a href=\"/best/\">best-by-trade rankings</a> or the <a href=\"/calculator.html\">calculator</a> — not the demo videos.",
+      "<strong>Day 3 — Start the trial and import customers only.</strong> Not history, not invoices, not that 2019 job. The import specifics per platform are below, and they're the reason this rule exists.",
+      "<strong>Week 1 — Turn on the money features.</strong> Online booking, automatic appointment reminders, and payment links. Given the stats above, these three do most of the work: booking catches the calls, reminders kill the no-shows, payment links start closing the invoice lag.",
+      "<strong>Week 2 — Run both systems.</strong> The spreadsheet stays open as a backup. Log every job in the software; reconcile against the spreadsheet each night. The gaps you find here are the gaps that would have cost you a day-30 cutover.",
+      "<strong>Week 3 — Set up payments properly.</strong> Card on file, deposits on big jobs, and one test transaction end to end — quote to paid invoice to money in the bank. If the software can't take the money, you've built a fancier spreadsheet.",
+      "<strong>Day 30 — Retire the spreadsheet out loud.</strong> Keep one read-only export for your records. Announce it at the morning huddle, make the software the only place jobs get logged, and delete the editing habit — not the data."
+    ] },
+    { "t": "h2", "x": "What actually imports (and what doesn't)" },
+    { "t": "p", "x": "The single biggest decision in the migration is what you bring with you, and most people get it backwards: they try to move five years of invoices and job notes, burn a week on data cleanup, and resent the software before day one. Here's what the three platforms most trades shops trial actually support (checked against vendor help centers, Dec 2026):" },
+    { "t": "table", "head": ["Platform", "Imports from your spreadsheet", "Where paid help comes in"], "rows": [
+      ["<a href=\"/vendors/jobber.html\">Jobber</a>", "Customers via built-in CSV import; a separate data-import tool handles migrations from other field-service software", "The data-import tool is the assisted route; job history and old invoices generally don't come across"],
+      ["<a href=\"/vendors/housecall-pro.html\">Housecall Pro</a>", "Jobs and customers via an in-product import wizard (.csv, .tsv, .xls, .xlsx, .xml, .txt) that maps your column names", "MAX-plan accounts get a Data Import team that moves customers, job history, equipment, and price book; basic transfer is free, messy multi-file jobs can carry extra fees"],
+      ["<a href=\"/vendors/servicem8.html\">ServiceM8</a>", "Clients and items via built-in CSV import", "Nothing to buy — but there's also no job-history import; your history stays in the spreadsheet"],
+      ["<a href=\"/vendors/servicetitan.html\">ServiceTitan</a>", "Anything, via the implementation team", "Implementation-led and quoted per project — commonly five figures for mid-size shops; the right answer at $2M+ revenue, not for a 4-person crew"]
+    ] },
+    { "t": "p", "x": "Notice the pattern: <strong>customers import everywhere; history imports only if you pay for it.</strong> That's the whole argument for importing customers only. The value of field service software is forward-looking — the next quote, the next booking, the next invoice — and your history lives fine in a spreadsheet you'll open twice a year. Two Housecall Pro gotchas worth knowing before Day 3: it imports only one level of customer (parent/sub-customer hierarchies don't come across as-is), and the wizard maps columns by name, so the plain headers you set up on Day 1 save you an afternoon of cleanup." },
+    { "t": "h2", "x": "Mistakes to avoid" },
+    { "t": "ul", "x": [
+      "<strong>Buying the biggest platform.</strong> ServiceTitan-class software is for $2M+ shops with an ops manager. A 4-person crew buying it is paying five-figure implementation fees for features nobody logs into.",
+      "<strong>Migrating everything.</strong> Customers and open jobs. That's it — see the import table above for what each platform will and won't take.",
+      "<strong>Skipping payments setup.</strong> If the software can't take the money, you've replaced a spreadsheet with a fancier spreadsheet. Budget for processing fees too — they're the real ongoing cost of going paperless.",
+      "<strong>Letting the team keep the old system.</strong> One shared source of truth or it didn't happen. Retire the spreadsheet out loud, on day 30, in front of everyone.",
+      "<strong>Picking on price alone.</strong> The $20/mo difference between two platforms is noise next to the cost of the one your crew actually uses. Jobber Core runs $29/mo billed annually ($49 monthly, checked Dec 2026) — the difference between plans matters less than the difference between using it and not.",
+      "<strong>Trusting the trial import blindly.</strong> Spot-check ten customers after every import — phone-number formats and address lines are where CSVs quietly mangle data, and a wrong phone number is a booking you never hear about."
+    ] },
+    { "t": "h2", "x": "Why crews revert (and how to stop it)" },
+    { "t": "p", "x": "The most common migration failure isn't a bad import — it's a good import that nobody uses. Six weeks in, the techs are back to texting the office and the owner is re-typing jobs into the spreadsheet at 9pm. The revert is a habit problem, not a software problem, and it's preventable:" },
+    { "t": "ul", "x": [
+      "<strong>Set the app up phone-first.</strong> Techs live on their phones. Install it on every device before day one and show only the three screens they'll touch: today's jobs, job details, mark-complete. A 40-feature onboarding webinar teaches nothing; a 10-minute phone walkthrough teaches everything.",
+      "<strong>Give every tech a win in week one.</strong> The first thing a tech should feel is the app <em>saving</em> them — no more \"what was that address again,\" no more chasing the office for the invoice. If the first feeling is \"more admin,\" you've lost them.",
+      "<strong>Run the morning huddle from the app for two weeks.</strong> Whatever the crew reviews at 7am is what the crew uses all day. If the huddle still runs off the printed spreadsheet, the spreadsheet is the system.",
+      "<strong>Name a champion.</strong> One tech who isn't the owner, who fixes the small stuff and field-tests the workflow. When the owner is the only power user, adoption dies with the owner's patience.",
+      "<strong>Make double entry impossible.</strong> The rule is simple: if it's not in the app, it didn't happen — no \"I'll add it later.\" The moment the spreadsheet becomes an acceptable second place, it becomes the real place again.",
+      "<strong>Kill the paper quote pad.</strong> The last habit to die is the handwritten quote in the truck. Move quoting into the app in week one and the paper pad has nowhere left to live."
+    ] },
+    { "t": "verdict", "x": "The move takes a weekend if you import customers only, turn on booking + reminders + payments in week one, and run both systems for two weeks. The import tables above show the platforms agree on the strategy: customers come across in an afternoon, history costs money you don't need to spend. The spreadsheet doesn't get deleted because it was bad — it gets deleted because the software became the place where the money lives." }
+  ]
+}
