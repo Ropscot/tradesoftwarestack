@@ -1,0 +1,148 @@
+{
+  "slug": "field-service-software-cost",
+  "title": "Field Service Software Cost: What You'll Actually Pay in 2026",
+  "navTitle": "Cost guide",
+  "kicker": "Cost guide",
+  "desc": "Verified 2026 pricing for Jobber, Housecall Pro, ServiceTitan, ServiceM8 and more — real plan costs, payment processing fees, and the hidden charges nobody quotes you.",
+  "date": "December 29, 2026",
+  "read": "6 min read",
+  "vendors": ["jobber", "housecall-pro", "servicetitan"],
+  "blocks": [
+    {
+      "t": "p",
+      "x": "Every contractor asks the same question: <em>how much does field service software actually cost?</em> The honest answer is anywhere from <strong>$0 to $5,000+ per month</strong> — and the spread has nothing to do with which vendor is \"better.\" It comes down to three things: how many users you need to license, which features you actually use, and what you pay per transaction in payment processing. This guide breaks down verified 2026 pricing (checked December 2026 against vendor pricing pages), the fees that show up after you sign, and what contractors on review sites actually complain about once the invoice arrives."
+    },
+    {
+      "t": "h2",
+      "x": "Three pricing models (and why the model matters more than the price)"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "<li><strong>Per-user seats.</strong> You pay for every technician you log in — ServiceTitan, FieldPulse, BuildOps, and most commercial-focused platforms. Great when you hire slowly; brutal when you add seasonal help. Budget roughly $10–$30 per user per month on top of the base plan, or $100+ per tech per month on enterprise platforms.</li>",
+        "<li><strong>Flat plans with user limits.</strong> Jobber, Housecall Pro, and ServiceM8 charge by plan tier, with a user count baked in. Cheap to start, but the tier jump is where the money happens — Housecall Pro's Basic and Essentials both include just one user.</li>",
+        "<li><strong>Unlimited users.</strong> Service Fusion and Launch27 let you add crews without touching your bill. The tradeoff: the entry price is higher, so unlimited users only pays off if you actually grow the team.</li>",
+        "<li><strong>Quote-only.</strong> ServiceTitan, Workiz, and FieldPulse hide their prices behind a sales call. That's not automatically bad — it usually means negotiated per-tech pricing — but it means you can't budget without talking to sales, and the first number you hear is rarely the best one.</li>"
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "What you'll actually pay, by crew size"
+    },
+    {
+      "t": "table",
+      "head": ["Crew size", "Typical monthly spend", "Real examples (Checked Dec 2026)"],
+      "rows": [
+        ["Solo (1 user)", "$0–75", "ServiceM8 Free or $29/mo, <a href=\"/vendors/jobber.html\">Jobber</a> Core $29/mo, <a href=\"/vendors/launch27.html\">Launch27</a> $75/mo"],
+        ["2–5 users", "$60–300", "Jobber Connect $99/mo, <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a> Essentials $149/mo, DripJobs $97/mo"],
+        ["5–20 users", "$250–1,000", "<a href=\"/vendors/service-fusion.html\">Service Fusion</a> $259–649/mo, FieldPulse and Workiz (quote-only, seat-based)"],
+        ["20–50 users", "$1,000–3,000", "<a href=\"/vendors/servicetitan.html\">ServiceTitan</a> at roughly $125/tech/mo, Service Fusion top tier"],
+        ["50+ users", "$3,000+", "ServiceTitan, BuildOps, FieldEdge — all quote-only"]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Notice the cliff between the 5–20 and 20–50 rows. That's where the quote-only vendors enter the conversation, and it's the single most important line in this guide: <strong>the day you hire your fifth or sixth tech is the day your software bill stops being a price list and starts being a negotiation.</strong> If you're shopping in that range, get at least two quotes and ask what happens to the price when you add or lose seasonal techs."
+    },
+    {
+      "t": "h2",
+      "x": "Verified plan pricing (Checked Dec 2026)"
+    },
+    {
+      "t": "table",
+      "head": ["Vendor", "Entry", "Mid", "Top", "Users included"],
+      "rows": [
+        ["<a href=\"/vendors/jobber.html\">Jobber</a>", "Core $29/mo", "Connect $99/mo", "Grow $149/mo, Plus $399/mo", "1 / 2 / 4 / unlimited"],
+        ["<a href=\"/vendors/housecall-pro.html\">Housecall Pro</a>", "Basic $59/mo", "Essentials $149/mo", "Max $299/mo", "1 / 1 / 8 (+$35/mo per extra user)"],
+        ["<a href=\"/vendors/servicem8.html\">ServiceM8</a>", "Free", "$29/mo", "$349/mo", "Unlimited (job-count caps per tier)"],
+        ["<a href=\"/vendors/launch27.html\">Launch27</a>", "$75/mo", "$150/mo", "$299/mo", "Unlimited"],
+        ["<a href=\"/vendors/service-fusion.html\">Service Fusion</a>", "$259/mo", "$399/mo", "$649/mo", "Unlimited"],
+        ["<a href=\"/vendors/fieldpulse.html\">FieldPulse</a>", "Quote", "Quote", "Quote", "Seat-based"],
+        ["<a href=\"/vendors/workiz.html\">Workiz</a>", "Quote", "Quote", "Quote", "Seat-based"],
+        ["<a href=\"/vendors/servicetitan.html\">ServiceTitan</a>", "Quote", "Quote", "Quote", "~$125/tech/mo"]
+      ]
+    },
+    {
+      "t": "p",
+      "x": "Three billing traps hide in this table. <strong>First, annual vs. monthly:</strong> Jobber's $29/$99/$149/$399 prices assume annual billing — month-to-month runs roughly $39/$119/$199. Housecall Pro's $59/$149/$299 are the same story ($79/$189/$329 monthly). <strong>Second, Service Fusion's annual discount</strong> ($220/$339/$552 effective) requires one lump-sum payment up front, not a card on file. <strong>Third, Launch27's 15% annual discount</strong> is the only way to get under $75/mo. If a vendor's price looks great, check which billing toggle produced it."
+    },
+    {
+      "t": "p",
+      "x": "Your trade shifts the math too. HVAC and plumbing shops tend to land on Housecall Pro or ServiceTitan because membership plans and dispatch boards are where the recurring revenue lives. Electrical and roofing shops skew toward Service Fusion or FieldPulse for estimate-heavy workflows. Cleaning companies still get the best value per dollar on Launch27. The <a href=\"/best/hvac.html\">best HVAC software</a> and <a href=\"/best/plumbing.html\">best plumbing software</a> guides break down which vendors win each trade."
+    },
+    {
+      "t": "h2",
+      "x": "Payment processing: the fee hiding in plain sight"
+    },
+    {
+      "t": "p",
+      "x": "Most contractors budget for the subscription and forget the percentage. If you process cards through your software — and most trades do — processing is often your <strong>second-largest software cost</strong>. Housecall Pro publishes its rates: card processing starts at <strong>2.59%</strong>, bank (ACH) payments cost <strong>1%</strong>, and deposit checks through the app are <strong>free</strong>. Jobber Payments and Workiz Payments don't publish flat rates the same way — they vary by plan and volume, and the category standard is around <strong>2.9% + 30¢</strong> per card transaction. Whatever you're quoted, get the rate in writing before you sign."
+    },
+    {
+      "t": "p",
+      "x": "Do the math on a $500,000/year card volume: at 2.59% you pay about <strong>$12,950</strong> in processing; at 2.9% + 30¢ you pay roughly <strong>$16,000</strong>. That $3,000+ gap is bigger than most annual subscriptions on this list — and it recurs every year while the subscription only goes up."
+    },
+    {
+      "t": "h2",
+      "x": "The hidden costs nobody quotes you"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "<li><strong>Payment processing.</strong> Covered above — the single biggest recurring cost after the subscription itself.</li>",
+        "<li><strong>Per-user add-ons.</strong> Housecall Pro Max charges $35/mo per user beyond the 8 included. Seat-based vendors like FieldPulse and ServiceTitan bill every login. A 12-tech shop on a $15/user add-on is paying $180/mo before the base plan.</li>",
+        "<li><strong>Implementation and onboarding.</strong> ServiceTitan-class platforms typically charge <strong>$1,500–$10,000+</strong> for implementation (data migration, price-book setup, dispatch-board configuration, training). Mid-market platforms can run $500–$2,000. Ask what's included and what happens when you need a second round of training.</li>",
+        "<li><strong>Renewal escalators.</strong> Annual contracts that renew 3–8% higher than year one are common, especially quote-only vendors. Negotiate a cap in writing.</li>",
+        "<li><strong>Add-ons.</strong> Marketing tools, consumer financing, virtual receptionists, extra storage, and advanced reporting are frequently separate line items — ServiceTitan reviewers specifically call out \"extra costs for pro products on top of the already expensive system.\"</li>",
+        "<li><strong>Migration cleanup.</strong> Moving from spreadsheets or an old CRM means cleaning your customer list and price book first. Consultants charge $500–$3,000 for what vendors assume you'll do yourself.</li>"
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "What contractors actually complain about"
+    },
+    {
+      "t": "p",
+      "x": "We read the one- and two-star reviews on G2 and Capterra for the vendors above. The cost-related complaints cluster into four patterns:"
+    },
+    {
+      "t": "ul",
+      "x": [
+        "<li><strong>Jobber:</strong> the QuickBooks sync is the recurring gripe — contractors with heavy invoicing call it \"insufferable\" and end up paying for a third-party connector. Users also report the bill climbing faster than expected as user limits force tier jumps.</li>",
+        "<li><strong>Housecall Pro:</strong> the single-user cap on Basic and Essentials catches people out — the $59/mo headline is a one-person price, and a two-truck shop is on Essentials from day one.</li>",
+        "<li><strong>ServiceTitan:</strong> complex onboarding, support quality that drops after the sale, and add-on products priced on top of an already premium base. It's the platform contractors complain about <em>while still recommending it</em> — which tells you it works, once you're through the rollout.</li>",
+        "<li><strong>Quote-only vendors generally:</strong> no public price means no way to budget without a sales call, and first quotes vary widely between shops. Always get a second quote.</li>"
+      ]
+    },
+    {
+      "t": "h2",
+      "x": "When it pays for itself"
+    },
+    {
+      "t": "p",
+      "x": "A $99/mo plan is three-and-a-half months of software per year if it helps you win <strong>one extra job a month</strong> at a $350 average ticket. That's the whole math. Software pays for itself when it recovers missed calls, speeds up invoicing enough to collect faster, or keeps one tech productive instead of two doing paperwork. Run your own numbers in the <a href=\"/calculator.html\">ROI calculator</a>, and if you're a one-person shop, start with our <a href=\"/guides/solo-tradesperson-software.html\">solo tradesperson software guide</a> before you pay for anything."
+    },
+    {
+      "t": "verdict",
+      "x": "Bottom line: a solo operator can run on ServiceM8's free tier or Jobber Core at $29/mo. A 2–5 truck shop should budget $99–$149/mo and watch the user caps. Past five techs, stop reading price lists and start negotiating — Service Fusion's unlimited-user plans, Workiz, and ServiceTitan all price by quote, and the difference between a good and bad negotiation is thousands per year. Whatever you pick, get the payment processing rate in writing: on $500K of annual volume, a 0.3% difference is $1,500 a year. Prices checked December 2026; see the full <a href=\"/vendors/jobber.html\">Jobber</a>, <a href=\"/vendors/housecall-pro.html\">Housecall Pro</a>, and <a href=\"/vendors/servicetitan.html\">ServiceTitan</a> breakdowns for feature-level detail."
+    },
+    {
+      "t": "faq",
+      "h": "FAQ",
+      "x": [
+        {
+          "q": "How much does ServiceTitan cost per month?",
+          "a": "ServiceTitan is quote-only, but reviewers consistently report around $125 per technician per month, with a 3–5 tech shop landing in the $3,000–$10,000+ per year range — plus $1,500–$10,000+ in implementation fees. Ask what happens to pricing when you add seasonal techs."
+        },
+        {
+          "q": "What's the cheapest field service software?",
+          "a": "ServiceM8 has a genuinely free tier (capped at 30 jobs/month), and Jobber Core is $29/mo on annual billing. Both are real products, not trials — the caps and user limits are what push you upward, not missing features."
+        },
+        {
+          "q": "Do field service platforms charge per transaction?",
+          "a": "The subscription and payment processing are separate. Housecall Pro charges from 2.59% per card and 1% per bank payment, with free deposit checks. Jobber Payments and Workiz Payments vary by plan and volume — typically around 2.9% + 30¢. Processing fees usually exceed the subscription cost once you pass roughly $20,000/month in card volume."
+        }
+      ]
+    }
+  ]
+}

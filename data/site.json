@@ -1,0 +1,7 @@
+{
+    "email":  {
+                  "provider":  "kit",
+                  "formId":  "",
+                  "_note":  "provider: kit or buttondown. formId: Kit form ID (app.kit.com/forms) or Buttondown username. Empty = box hidden."
+              }
+}

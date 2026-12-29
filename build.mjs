@@ -12,6 +12,8 @@ const GUIDES = existsSync(join(ROOT, "data", "guides.json"))
   : [];
 const bySlug = Object.fromEntries(vendors.map(v => [v.slug, v]));
 const tradeName = Object.fromEntries(trades.map(t => [t.slug, t.name]));
+const SITE_CFG = existsSync(join(ROOT, "data", "site.json"))
+  ? JSON.parse(readFileSync(join(ROOT, "data", "site.json"), "utf8")) : {};
 
 const CUSTOM_DOMAIN = "tradesoftwarestack.com";
 const SITE = "https://" + CUSTOM_DOMAIN;
@@ -28,6 +30,24 @@ for (const asset of ["og-image.png", "google983acc9b39358e4f.html"]) {
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const money = n => n == null ? "Quote" : "$" + n;
 const stars = r => "★".repeat(Math.round(r)) + "☆".repeat(5 - Math.round(r));
+
+// Email capture box — renders nothing until data/site.json has an email.formId
+function emailBox() {
+  const c = SITE_CFG.email;
+  if (!c || !c.formId) return "";
+  const bd = c.provider === "buttondown";
+  const action = bd
+    ? `https://buttondown.com/api/emails/embed-subscribe/${esc(c.formId)}`
+    : `https://app.kit.com/forms/${esc(c.formId)}/subscriptions`;
+  const name = bd ? "email" : "email_address";
+  return `<div style="margin:44px 0 0;padding:26px;border:1px solid var(--line);border-radius:14px;background:var(--soft)">
+<h3 style="margin:0 0 6px">Field Service Software Price Watch</h3>
+<p style="margin:0 0 14px">One email a month: price changes, new plans, and the deals trades owners actually use. No spam, unsubscribe anytime.</p>
+<form action="${action}" method="post" style="display:flex;gap:10px;flex-wrap:wrap">
+<input type="email" name="${name}" placeholder="you@yourcompany.com" required style="flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem">
+<button type="submit" class="btn" style="border:0;cursor:pointer">Get Price Alerts</button>
+</form></div>`;
+}
 
 function vendorsForTrade(slug) {
   return vendors.filter(v => v.trades.includes(slug)).sort((a, b) => b.rating - a.rating);
@@ -204,6 +224,7 @@ ${top.slice(0, 4).map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.s
 <section><div class="wrap">
 <h2>How We Compare</h2>
 <p class="lede">Four rules: pricing pulled from vendor sites (not sales calls), every platform tested against the workflow it claims to serve, trade-specific notes instead of generic feature lists, and affiliate disclosure on every page. <a href="${SITE}/about.html">More about the methodology →</a></p>
+${emailBox()}
 </div></section>`;
   emit("index.html", page({
     title: "TradeSoftwareStack — Field Service Software Compared for Trades",
@@ -537,6 +558,7 @@ ${related.length ? `<h2 style="margin-top:34px">Related reviews</h2>
 <div class="grid c2" style="margin-top:14px">
 ${related.map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)} Review</a></h3><p>${esc(v.tagline)}</p><p class="price" style="margin-top:6px">${esc(v.pricing.range)}</p></div>`).join("")}
 </div>` : ""}
+${emailBox()}
 <p class="note" style="margin-top:26px">Some links are affiliate links — see our <a href="${SITE}/disclosure.html">disclosure</a>. Commissions never change rankings.</p>
 </div></section>`;
     emit(`guides/${g.slug}.html`, page({
