@@ -22,7 +22,7 @@ const OUT = join(ROOT, "docs");
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 // static assets that must survive the docs/ wipe
-for (const asset of ["og-image.png", "google983acc9b39358e4f.html"]) {
+for (const asset of ["og-image.png", "google983acc9b39358e4f.html", "favicon.svg", "favicon-32.png", "favicon-180.png"]) {
   if (existsSync(join(ROOT, asset))) copyFileSync(join(ROOT, asset), join(OUT, asset));
 }
 
