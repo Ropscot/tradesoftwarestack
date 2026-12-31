@@ -201,7 +201,7 @@ function vendorCard(v, { trade } = {}) {
 <div class="hero"><div class="wrap">
 <span class="badge">${vendors.length} platforms compared · updated Dec 2026</span>
 <h1>Field Service Software for Trades,<br>Compared Without the Sales Pitch</h1>
-<p class="sub">Jobber vs Housecall Pro vs ServiceTitan vs everyone else. Real pricing, real trade-offs, and a cost calculator that tells you what you'll actually pay — for HVAC, plumbing, electrical, roofing, lawn care, cleaning, and pest control.</p>
+<p class="sub">Jobber vs Housecall Pro vs ServiceTitan vs everyone else. Real pricing, real trade-offs, and a cost calculator that tells you what you'll actually pay — for HVAC, plumbing, electrical, roofing, lawn care, cleaning, pest control, handyman, junk removal, pressure washing, restoration, and more.</p>
 <p style="margin-top:22px"><a class="btn" href="${SITE}/calculator.html">Find Your Fit in 60 Seconds</a> &nbsp; <a class="btn ghost" href="${SITE}/best/">Browse by Trade</a></p>
 </div></div>
 

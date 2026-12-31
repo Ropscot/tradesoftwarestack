@@ -1,1104 +1,1214 @@
 {
-    "_meta":  {
-                  "note":  "Pricing is approximate as of late 2026. Always verify on vendor sites before publishing changes. Affiliate URLs hold placeholder IDs until programs are joined.",
-                  "updated":  "2026-12-27"
-              },
-    "vendors":  [
-                    {
-                        "slug":  "jobber",
-                        "name":  "Jobber",
-                        "tagline":  "The all-in-one pick for small home-service teams",
-                        "rating":  4.6,
-                        "founded":  2011,
-                        "hq":  "Guelph, Ontario",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "landscaping",
-                                       "cleaning",
-                                       "roofing"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  29,
-                                        "range":  "$29–$399+/mo",
-                                        "note":  "Core $29, Connect $99, Grow $149, Plus $399 (from, billed annually). Prices step up by team-size band; monthly billing runs higher. Checked Dec 2026."
-                                    },
-                        "features":  [
-                                         "Scheduling \u0026 dispatch board",
-                                         "Quoting",
-                                         "Invoicing \u0026 payments",
-                                         "Client hub for approvals",
-                                         "Route planning (higher tiers)",
-                                         "QuickBooks integration",
-                                         "Marketing \u0026 review automation",
-                                         "Job management app"
-                                     ],
-                        "pros":  [
-                                     "Easiest onboarding in the category",
-                                     "Clean mobile app techs actually use",
-                                     "Published pricing, no sales call required",
-                                     "60% affiliate commission via PartnerStack (strong partner ecosystem)"
-                                 ],
-                        "cons":  [
-                                     "No built-in phone/answering (add Workiz or a VA)",
-                                     "Advanced reporting gated to top tiers",
-                                     "Per-user cost climbs past 10 techs"
-                                 ],
-                        "bestFor":  "Teams of 1–15 who want everything working this week without a sales call",
-                        "verdict":  "The default recommendation for small trades teams. Jobber wins on ease of use and price transparency; you outgrow it on depth, not on features.",
-                        "affiliate":  {
-                                          "program":  "PartnerStack",
-                                          "commission":  "60% first year",
-                                          "cookie":  "90 days",
-                                          "url":  "https://www.getjobber.com/affiliates/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Membership billing and recurring maintenance plans work on Connect tier and up. Good fit for residential service shops; commercial HVAC with asset tracking should look at ServiceTitan.",
-                                           "plumbing":  "Quote-to-invoice flow and the client hub (customers approve work from their phone) cut callback disputes. Flat-rate price book support on mid tiers.",
-                                           "electrical":  "Job costing and material tracking are solid for service-and-install shops. Electrical contractors doing bid-heavy commercial work may want estimating depth Simpro offers.",
-                                           "landscaping":  "Route planning and recurring job scheduling are the core loop. Crew tracking on higher tiers. Compare against Service Autopilot if lawn care is the whole business.",
-                                           "cleaning":  "Recurring schedules, checklists, and client communication are excellent. Launch27 is the cheaper cleaning-only alternative.",
-                                           "roofing":  "Works for service/repaired roofing; production roofing with takeoffs and progress billing is a better fit for Simpro or BuildOps."
-                                       },
-                        "website":  "https://www.getjobber.com/"
-                    },
-                    {
-                        "slug":  "housecall-pro",
-                        "name":  "Housecall Pro",
-                        "tagline":  "Booking, payments and marketing in one box",
-                        "rating":  4.5,
-                        "founded":  2013,
-                        "hq":  "San Francisco, CA",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "cleaning"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  49,
-                                        "range":  "$49–$300+/mo",
-                                        "note":  "Basic, Essentials, Comfort, Plan + max. Team pricing varies; payment processing fees apply."
-                                    },
-                        "features":  [
-                                         "Online booking (24/7)",
-                                         "Scheduling board",
-                                         "Quoting \u0026 invoicing",
-                                         "Payments built in",
-                                         "Text reminders",
-                                         "Review requests",
-                                         "QuickBooks sync",
-                                         "Financing options for customers"
-                                     ],
-                        "pros":  [
-                                     "Online booking fills the board while you sleep",
-                                     "Built-in payments with competitive rates",
-                                     "Customer financing upsell built in",
-                                     "Strong marketing automation (emails, texts, review requests)"
-                                 ],
-                        "cons":  [
-                                     "Recurring/membership work needs Essentials tier or higher",
-                                     "Support quality varies by tier",
-                                     "Costs stack up with add-ons"
-                                 ],
-                        "bestFor":  "Owner-operators and small teams under ~$1M revenue who want booking + payments handled",
-                        "verdict":  "Housecall Pro is the booking-and-payments machine. If online scheduling and getting paid faster matter more than deep dispatch, it beats Jobber.",
-                        "affiliate":  {
-                                          "program":  "PartnerStack / Impact",
-                                          "commission":  "up to $75+ per sale or rev share",
-                                          "cookie":  "30–90 days",
-                                          "url":  "https://www.housecallpro.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Online booking plus membership plans cover most residential HVAC needs. ServiceTitan territory starts around 15+ trucks.",
-                                           "plumbing":  "24/7 online booking catches after-hours emergency leads. Dispatch board is simpler than Jobber\u0027s — fine under 10 techs.",
-                                           "electrical":  "Good for service electrical; install-heavy shops should check job costing depth first.",
-                                           "cleaning":  "Recurring bookings and client self-scheduling are a clean fit for cleaning companies."
-                                       },
-                        "website":  "https://www.housecallpro.com/"
-                    },
-                    {
-                        "slug":  "servicetitan",
-                        "name":  "ServiceTitan",
-                        "tagline":  "The enterprise platform for big trades operations",
-                        "rating":  4.4,
-                        "founded":  2012,
-                        "hq":  "Glendale, CA",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $250–$500+/user/mo equivalent",
-                                        "note":  "No published pricing. Expect an annual contract, implementation fee, and per-user licensing. Commonly $2M+ revenue before it pays off."
-                                    },
-                        "features":  [
-                                         "Advanced dispatch board",
-                                         "Membership plans \u0026 auto-billing",
-                                         "Phone/booking integration (Titan Voice)",
-                                         "Price book management",
-                                         "Deep reporting \u0026 dashboards",
-                                         "Marketing attribution",
-                                         "Technician sales tools (Good/Better/Best)",
-                                         "QuickBooks \u0026 ERP integrations"
-                                     ],
-                        "pros":  [
-                                     "Deepest feature set in the trades",
-                                     "Reporting that shows real profit per job",
-                                     "Membership/revenue management is category-best",
-                                     "Scales to 100+ techs without breaking"
-                                 ],
-                        "cons":  [
-                                     "Expensive — often 5–10x Jobber\u0027s cost",
-                                     "Implementation takes weeks to months",
-                                     "Quote-only pricing means sales calls",
-                                     "Overkill below ~$2M revenue"
-                                 ],
-                        "bestFor":  "Established HVAC/plumbing/electrical companies doing $2M+ with multiple branches",
-                        "verdict":  "ServiceTitan is not an app, it\u0027s an operating system. Below $2M revenue you\u0027re paying for capability you won\u0027t use; above it, nothing else comes close on reporting and membership revenue.",
-                        "affiliate":  {
-                                          "program":  "Partner program (invite/referral)",
-                                          "commission":  "varies",
-                                          "cookie":  "n/a",
-                                          "url":  "https://www.servicetitan.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "The standard for residential HVAC replacement businesses — Good/Better/Best sales presentations, membership auto-billing, and install-vs-service reporting are built for it.",
-                                           "plumbing":  "Multi-branch plumbing operations run on it. Service + repair + install divisions each get their own price books and reporting.",
-                                           "electrical":  "Commercial-capable job costing and estimating integrations make it viable for larger electrical contractors, not just HVAC-style service shops."
-                                       },
-                        "website":  "https://www.servicetitan.com/"
-                    },
-                    {
-                        "slug":  "fieldeedge",
-                        "name":  "FieldEdge",
-                        "tagline":  "HVAC and plumbing specialist with a service-contract engine",
-                        "rating":  4.3,
-                        "founded":  1990,
-                        "hq":  "Plano, TX (under ServiceNet)",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $200–$400/mo per branch",
-                                        "note":  "Quote-based. Frequently discounted with annual prepay. Owned by ServiceNet (the company behind ACN/AMD dealers)."
-                                    },
-                        "features":  [
-                                         "Maintenance plan management",
-                                         "Dispatch board",
-                                         "Financing integration (Synchrony/Freedom Leasing)",
-                                         "Price books",
-                                         "QuickBooks integration",
-                                         "Equipment replacement tools",
-                                         "Mobile tech app"
-                                     ],
-                        "pros":  [
-                                     "Purpose-built for HVAC/plumbing workflows",
-                                     "Maintenance agreement renewals are a core feature, not an add-on",
-                                     "Dealer-network relationships (ServiceNet)",
-                                     "Financing tools built in for big-ticket replaces"
-                                 ],
-                        "cons":  [
-                                     "Dated interface vs Jobber/Housecall",
-                                     "Quote-only pricing",
-                                     "Little appeal outside HVAC/plumbing"
-                                 ],
-                        "bestFor":  "HVAC and plumbing companies 5–50 techs that live on maintenance agreements",
-                        "verdict":  "FieldEdge is the mid-market HVAC/plumbing pick: deeper service-contract machinery than Jobber, far cheaper than ServiceTitan.",
-                        "affiliate":  {
-                                          "program":  "none public",
-                                          "commission":  "—",
-                                          "cookie":  "—",
-                                          "url":  "https://www.fieldeedge.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Maintenance plan renewals, equipment change-out workflows, and financing for replacements are exactly what residential HVAC shops need daily.",
-                                           "plumbing":  "Same service-contract strength applies. Strong where plumbing is attached to an HVAC business."
-                                       },
-                        "website":  "https://www.fieldeedge.com/"
-                    },
-                    {
-                        "slug":  "workiz",
-                        "name":  "Workiz",
-                        "tagline":  "Calls answered, boards filled — AI front office for trades",
-                        "rating":  4.4,
-                        "founded":  2015,
-                        "hq":  "Los Angeles, CA",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "cleaning",
-                                       "garage-doors",
-                                       "appliance-repair"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  197,
-                                        "range":  "$197–$497+/mo",
-                                        "note":  "Per-company pricing with user add-ons. AI answering and phone features are the premium differentiators."
-                                    },
-                        "features":  [
-                                         "24/7 AI phone answering",
-                                         "Live answering \u0026 dispatch",
-                                         "Scheduling board",
-                                         "Invoicing \u0026 payments",
-                                         "Text/email automation",
-                                         "Lead tracking",
-                                         "QuickBooks sync",
-                                         "Workiz Pay (payments)"
-                                     ],
-                        "pros":  [
-                                     "AI answering catches every after-hours call",
-                                     "Strong for call-heavy service businesses",
-                                     "Payments built in",
-                                     "Good fit for appliance/garage-door niches"
-                                 ],
-                        "cons":  [
-                                     "Pricier entry than Jobber/HCP",
-                                     "Scheduling depth trails Jobber",
-                                     "Best value only if you actually use the phone features"
-                                 ],
-                        "bestFor":  "Call-driven service businesses (appliance repair, garage doors, HVAC) drowning in missed calls",
-                        "verdict":  "Workiz sells the front office: if missed calls are your biggest leak, its AI answering pays for the whole subscription.",
-                        "affiliate":  {
-                                          "program":  "PartnerStack",
-                                          "commission":  "varies",
-                                          "cookie":  "60–90 days",
-                                          "url":  "https://www.workiz.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Emergency-call-heavy HVAC shops benefit most — AI answering plus dispatch means no lost $500 service calls at 2am.",
-                                           "plumbing":  "Same emergency-call economics as HVAC. Workiz pays for itself on a few saved emergency calls.",
-                                           "electrical":  "Service-focused electrical shops with call volume get value; install-heavy shops less so.",
-                                           "cleaning":  "Booking automation works, but cleaning-only shops often find Launch27 cheaper.",
-                                           "garage-doors":  "One of Workiz\u0027s strongest niches — quote templates, call tracking, and simple dispatch fit the workflow.",
-                                           "appliance-repair":  "Purpose-fit: high call volume, simple jobs, fast quotes, card payments on site."
-                                       },
-                        "website":  "https://www.workiz.com/"
-                    },
-                    {
-                        "slug":  "service-fusion",
-                        "name":  "Service Fusion",
-                        "tagline":  "Full FSM suite with inventory and asset management at mid-market price",
-                        "rating":  4.3,
-                        "founded":  2010,
-                        "hq":  "The Woodlands, TX",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "fire-protection",
-                                       "security"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  199,
-                                        "range":  "$199–$599+/mo",
-                                        "note":  "3-user entry point. Unlimited users on higher tiers. AVI/routing add-ons extra."
-                                    },
-                        "features":  [
-                                         "Dispatch board",
-                                         "Inventory \u0026 purchase orders",
-                                         "Asset management",
-                                         "Time tracking",
-                                         "Invoicing \u0026 payments",
-                                         "AVI fleet tracking add-on",
-                                         "QuickBooks integration",
-                                         "Forms \u0026 inspections"
-                                     ],
-                        "pros":  [
-                                     "Inventory + POs at a mid-market price",
-                                     "Unlimited users on top tiers",
-                                     "Fleet/AVI tracking add-on",
-                                     "Inspection forms for compliance-heavy work"
-                                 ],
-                        "cons":  [
-                                     "Interface feels a generation behind",
-                                     "Support has mixed reviews",
-                                     "Onboarding can drag"
-                                 ],
-                        "bestFor":  "Mid-size contractors (10–50 techs) with real inventory, fleet, or compliance needs",
-                        "verdict":  "Service Fusion is the sleeper pick: inventory, assets, and fleet tracking that Jobber doesn\u0027t offer, at a fraction of ServiceTitan.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.servicefusion.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Asset management tracks installed equipment per customer — valuable for maintenance-heavy HVAC operations.",
-                                           "plumbing":  "Inventory and PO management matter for plumbing supply-heavy shops; Fusion handles it natively.",
-                                           "electrical":  "Material tracking and job costing suit electrical contractors buying expensive materials.",
-                                           "fire-protection":  "Inspection forms and compliance documentation are core strengths for fire/security contractors.",
-                                           "security":  "Same compliance/inspection fit as fire protection — recurring inspection contracts map to the forms module."
-                                       },
-                        "website":  "https://www.servicefusion.com/"
-                    },
-                    {
-                        "slug":  "fieldroutes",
-                        "name":  "FieldRoutes",
-                        "tagline":  "The pest-control industry standard",
-                        "rating":  4.4,
-                        "founded":  2001,
-                        "hq":  "Austin, TX",
-                        "trades":  [
-                                       "pest-control",
-                                       "lawn-care",
-                                       "wildlife"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $200–$500+/mo",
-                                        "note":  "Quote-based, priced per route/tech. Owned by PMI (pest management industry) ecosystem."
-                                    },
-                        "features":  [
-                                         "Route optimization",
-                                         "Recurring service plans",
-                                         "Compliance \u0026 state reporting",
-                                         "Technician tracking",
-                                         "Customer portal",
-                                         "Billing \u0026 collections",
-                                         "Marketing tools",
-                                         "Pest-specific templates"
-                                     ],
-                        "pros":  [
-                                     "Built around pest-control workflows end to end",
-                                     "Route optimization is best in class",
-                                     "State/regulatory reporting built in",
-                                     "Deep recurring-billing machinery"
-                                 ],
-                        "cons":  [
-                                     "Pest-control only — nothing for trades",
-                                     "Quote-only pricing",
-                                     "Legacy UI in places"
-                                 ],
-                        "bestFor":  "Pest control companies of any size that want the industry-standard platform",
-                        "verdict":  "FieldRoutes owns its niche. If you sell pest control, the real question isn\u0027t whether to use it — it\u0027s which reseller/support tier to buy through.",
-                        "affiliate":  {
-                                          "program":  "reseller/partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.fieldroutes.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "pest-control":  "The default for professional pest control: routes, compliance reporting, and recurring billing in one system.",
-                                           "lawn-care":  "Works for lawn companies running recurring routes, though Service Autopilot is the more marketing-focused alternative.",
-                                           "wildlife":  "Wildlife/removal operators running recurring or contract work fit the route model."
-                                       },
-                        "website":  "https://www.fieldroutes.com/"
-                    },
-                    {
-                        "slug":  "service-autopilot",
-                        "name":  "Service Autopilot",
-                        "tagline":  "Lawn care and exterior services automation machine",
-                        "rating":  4.3,
-                        "founded":  2008,
-                        "hq":  "Boise, ID",
-                        "trades":  [
-                                       "lawn-care",
-                                       "landscaping",
-                                       "cleaning",
-                                       "junk-removal"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  225,
-                                        "range":  "$225–$600+/mo",
-                                        "note":  "Priced by customer count. Marketing-heavy feature set justifies the premium for lawn care brands."
-                                    },
-                        "features":  [
-                                         "Property mapping (MeasureSquare)",
-                                         "Route planning",
-                                         "Recurring schedules",
-                                         "Marketing automation (email/SNS)",
-                                         "Proposal \u0026 contract e-sign",
-                                         "Accounting integration",
-                                         "Time clock with GPS",
-                                         "Customer portal"
-                                     ],
-                        "pros":  [
-                                     "Property mapping is unique in the category",
-                                     "Marketing automation built for lawn brands",
-                                     "Strong recurring revenue management",
-                                     "GPS time clock keeps crews honest"
-                                 ],
-                        "cons":  [
-                                     "Expensive entry point",
-                                     "Overkill for indoor cleaning",
-                                     "Learning curve is real"
-                                 ],
-                        "bestFor":  "Lawn care and exterior service companies scaling past $500K with recurring routes",
-                        "verdict":  "Service Autopilot is the lawn-care power tool: property maps, routes, and marketing automation that turns mowing into a subscription business.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.serviceautopilot.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "lawn-care":  "The category leader for lawn care automation — mapping, routing, and recurring billing are exactly the business model.",
-                                           "landscaping":  "Handles maintenance contracts plus project work; property maps help bid recurring landscape jobs.",
-                                           "cleaning":  "Viable for exterior-focused cleaning (pressure washing, gutter, window) with routes.",
-                                           "junk-removal":  "Route-based junk removal and dumpster businesses use it for recurring commercial pickups."
-                                       },
-                        "website":  "https://www.serviceautopilot.com/"
-                    },
-                    {
-                        "slug":  "launch27",
-                        "name":  "Launch27",
-                        "tagline":  "Online booking built for cleaning companies",
-                        "rating":  4.2,
-                        "founded":  2012,
-                        "hq":  "Vancouver, BC",
-                        "trades":  [
-                                       "cleaning"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly",
-                                        "starting":  49,
-                                        "range":  "$49–$149+/mo",
-                                        "note":  "Flat pricing by company size, not per user. Cheapest serious option for cleaners."
-                                    },
-                        "features":  [
-                                         "Online booking widget",
-                                         "Recurring schedules",
-                                         "Automated texts/emails",
-                                         "Payments (Stripe)",
-                                         "Checklists \u0026 custom forms",
-                                         "QuickBooks integration",
-                                         "Staff scheduling"
-                                     ],
-                        "pros":  [
-                                     "Cheapest entry with real features",
-                                     "Booking widget converts website visitors",
-                                     "Flat pricing, not per-user",
-                                     "Simple enough to self-onboard in a day"
-                                 ],
-                        "cons":  [
-                                     "Cleaning only",
-                                     "No dispatch board depth for big teams",
-                                     "Reporting is basic"
-                                 ],
-                        "bestFor":  "Residential and commercial cleaning companies under ~20 cleaners",
-                        "verdict":  "Launch27 is the cleaning-company starter pick: booking widget, recurring schedules, and payments for less than a single lunch-and-coffee client meeting.",
-                        "affiliate":  {
-                                          "program":  "affiliate program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.launch27.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "cleaning":  "Built for it: recurring house cleaning, office cleaning, and move-out cleans with checklists and self-booking."
-                                       },
-                        "website":  "https://www.launch27.com/"
-                    },
-                    {
-                        "slug":  "buildops",
-                        "name":  "BuildOps",
-                        "tagline":  "Commercial contractor platform (mechanical, electrical, plumbing, fire)",
-                        "rating":  4.4,
-                        "founded":  2018,
-                        "hq":  "Los Angeles, CA",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "fire-protection"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $400–$1,000+/mo",
-                                        "note":  "Quote-based, per-user. Positioned between ServiceTitan and full CMMS/ERP for commercial contractors."
-                                    },
-                        "features":  [
-                                         "Commercial work orders",
-                                         "Preventive maintenance contracts",
-                                         "Asset/equipment tracking",
-                                         "Project estimates",
-                                         "Dispatch \u0026 scheduling",
-                                         "Mobile app",
-                                         "QuickBooks/ERP integrations",
-                                         "Multi-division support"
-                                     ],
-                        "pros":  [
-                                     "Commercial-focused where ServiceTitan is residential",
-                                     "PM contract management is core",
-                                     "Modern UI vs legacy commercial tools",
-                                     "Scales across divisions"
-                                 ],
-                        "cons":  [
-                                     "Pricey for residential-only shops",
-                                     "Quote-only pricing",
-                                     "Needs committed rollout"
-                                 ],
-                        "bestFor":  "Commercial mechanical/electrical/plumbing contractors doing PM and contract work",
-                        "verdict":  "BuildOps is what happens when you build ServiceTitan for commercial contractors: PM contracts, assets, and work orders without the residential DNA.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.buildops.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Commercial HVAC PM contracts, asset tracking, and service agreements — the residential tools don\u0027t cover this well.",
-                                           "plumbing":  "Commercial plumbing service divisions run work orders and PM contracts through it.",
-                                           "electrical":  "Commercial electrical contractors use it for PM + service work alongside project estimating.",
-                                           "fire-protection":  "Inspection-driven fire contractors fit the PM contract and compliance workflow."
-                                       },
-                        "website":  "https://www.buildops.com/"
-                    },
-                    {
-                        "slug":  "simpro",
-                        "name":  "Simpro",
-                        "tagline":  "Job shop + field service for contractors who estimate and build",
-                        "rating":  4.3,
-                        "founded":  2005,
-                        "hq":  "Sydney, Australia (US: Fort Lauderdale, FL)",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "mechanical"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $150–$400/mo per user equivalent",
-                                        "note":  "Quote-based. Strong in Australia/UK, growing fast in North America."
-                                    },
-                        "features":  [
-                                         "Estimating \u0026 takeoffs",
-                                         "Job costing",
-                                         "Purchase orders \u0026 inventory",
-                                         "Service agreements",
-                                         "Dispatch",
-                                         "Mobile app",
-                                         "Advanced reporting",
-                                         "Intuit/MYOB/ERP integrations"
-                                     ],
-                        "pros":  [
-                                     "Real estimating and job costing built in",
-                                     "Handles service + projects in one system",
-                                     "Inventory/PO depth rivals Service Fusion",
-                                     "Multi-currency for international shops"
-                                 ],
-                        "cons":  [
-                                     "Setup takes weeks",
-                                     "Interface has a learning curve",
-                                     "Quote-only pricing"
-                                 ],
-                        "bestFor":  "Contractors who both service and install/build — mechanical, electrical, plumbing shops",
-                        "verdict":  "Simpro is the estimator\u0027s FSM: when job costing and takeoffs matter as much as dispatch, it beats the service-first tools.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.simpro.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Install + service HVAC contractors get job costing on installs and agreements on service in one place.",
-                                           "plumbing":  "Commercial plumbing with takeoffs and POs is Simpro\u0027s sweet spot.",
-                                           "electrical":  "Estimating-heavy electrical contractors outgrow service-only tools into Simpro.",
-                                           "mechanical":  "Mechanical contractors of any size — the estimating-to-job-costing pipeline is the core strength."
-                                       },
-                        "website":  "https://www.simpro.com/"
-                    },
-                    {
-                        "slug":  "servicem8",
-                        "name":  "ServiceM8",
-                        "tagline":  "Job management for solo trades and micro-teams",
-                        "rating":  4.2,
-                        "founded":  2010,
-                        "hq":  "Auckland, NZ (US: Denver, CO)",
-                        "trades":  [
-                                       "electrical",
-                                       "plumbing",
-                                       "handyman",
-                                       "landscaping"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  28,
-                                        "range":  "$28–$110+/mo",
-                                        "note":  "Priced per company with user tiers. Add-ons: Job Delivery, Client Portal, Xero/MYOB sync."
-                                    },
-                        "features":  [
-                                         "Job sheets",
-                                         "Quotes \u0026 invoices",
-                                         "Scheduling",
-                                         "Client portal add-on",
-                                         "Xero/MYOB/QuickBooks sync",
-                                         "Mobile offline mode",
-                                         "Photo documentation"
-                                     ],
-                        "pros":  [
-                                     "Cheapest serious job management",
-                                     "Offline mobile mode for basements/crawlspaces",
-                                     "Simple — one afternoon to learn",
-                                     "Strong Xero/MYOB integration"
-                                 ],
-                        "cons":  [
-                                     "No dispatch board (solo/micro only)",
-                                     "Add-ons stack up",
-                                     "US support hours follow NZ origins"
-                                 ],
-                        "bestFor":  "Solo electricians, plumbers, and handymen up to ~5 staff",
-                        "verdict":  "ServiceM8 is the honest starter tool: job sheets, quotes, invoices, done right, for the price of a tank of gas.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.servicem8.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "electrical":  "Electricians love the job sheets and offline mode — compliance photos and sign-offs included.",
-                                           "plumbing":  "Solo plumbers get quotes-to-invoice without the Jobber price tag.",
-                                           "handyman":  "Simple enough that the owner actually uses it — which is the whole game at 1–3 people.",
-                                           "landscaping":  "Micro landscaping crews manage jobs and invoices without dispatch overhead."
-                                       },
-                        "website":  "https://www.servicem8.com/"
-                    },
-                    {
-                        "slug":  "zuper",
-                        "name":  "Zuper",
-                        "tagline":  "AI-powered field service for mid-market and enterprise",
-                        "rating":  4.2,
-                        "founded":  2017,
-                        "hq":  "San Jose, CA",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "telecom",
-                                       "security"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $75–$150/user/mo",
-                                        "note":  "Quote-based per user. Positions as the modern ServiceTitan alternative with AI dispatch."
-                                    },
-                        "features":  [
-                                         "AI skill-based dispatch",
-                                         "Work order management",
-                                         "Inventory management",
-                                         "Customer portal",
-                                         "Mobile app",
-                                         "Integrations marketplace",
-                                         "Analytics",
-                                         "Field service automation"
-                                     ],
-                        "pros":  [
-                                     "AI dispatch/skill matching is genuinely modern",
-                                     "Per-user pricing scales down better than ServiceTitan",
-                                     "Integration marketplace",
-                                     "Good mobile app"
-                                 ],
-                        "cons":  [
-                                     "Younger platform, fewer trades-specific templates",
-                                     "Smaller ecosystem",
-                                     "Sales-led buying process"
-                                 ],
-                        "bestFor":  "Mid-market field service operations (10–100 techs) wanting modern dispatch without ServiceTitan cost",
-                        "verdict":  "Zuper is the modern challenger: AI dispatch and clean UX at half ServiceTitan\u0027s price, but you trade away a decade of trades-specific depth.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.zuper.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Skill-based dispatch fits multi-tech HVAC operations with mixed skill sets.",
-                                           "plumbing":  "Same dispatch strength; good for multi-branch plumbing groups modernizing off legacy software.",
-                                           "electrical":  "Works for service-heavy electrical operations; check job costing depth for install work.",
-                                           "telecom":  "Telecom and low-voltage installers are a core Zuper vertical.",
-                                           "security":  "Security system installers and monitoring companies use the work order + portal flow."
-                                       },
-                        "website":  "https://www.zuper.com/"
-                    },
-                    {
-                        "slug":  "acculynx",
-                        "name":  "AccuLynx",
-                        "tagline":  "Roofing-specific operating system for production roofers",
-                        "rating":  4.5,
-                        "founded":  2011,
-                        "hq":  "Beloit, WI",
-                        "trades":  [
-                                       "roofing"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $149–$299+/user/mo",
-                                        "note":  "No published pricing; per-user plans with add-ons (AccuPay, ReportsPlus, customer portal). Commonly quoted per user per month — verify on a demo call."
-                                    },
-                        "features":  [
-                                         "Roofing CRM \u0026 pipeline",
-                                         "Measurement integrations (EagleView, Hover, Roofle)",
-                                         "Material ordering \u0026 supplier catalogs",
-                                         "Production management",
-                                         "AccuPay payments \u0026 AccuFi financing",
-                                         "Customer portal",
-                                         "Insurance restoration workflows",
-                                         "Document automation"
-                                     ],
-                        "pros":  [
-                                     "Deepest roofing-specific feature set in the category",
-                                     "Insurance restoration and retail roofing in one system",
-                                     "Strong supplier and measurement integrations",
-                                     "Multi-brand/portfolio solutions for PE-backed roofers"
-                                 ],
-                        "cons":  [
-                                     "Quote-only pricing",
-                                     "Per-user cost adds up for big crews",
-                                     "Overkill for service-only roofers",
-                                     "Roofing only — no other trades"
-                                 ],
-                        "bestFor":  "Production roofing companies, especially insurance-restoration-heavy shops",
-                        "verdict":  "AccuLynx is the most roofing-complete platform: measurement to material order to payment in one loop. Service-only roofers can run on Jobber; production and restoration shops outgrow it fast.",
-                        "affiliate":  {
-                                          "program":  "partner program (apply)",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://acculynx.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "roofing":  "EagleView/Hover measurements feed estimates, material ordering hits supplier catalogs, and AccuFi handles customer financing. Insurance-restoration shops get claim documentation workflows Jobber can\u0027t touch."
-                                       },
-                        "website":  "https://www.acculynx.com/"
-                    },
-                    {
-                        "slug":  "jobnimbus",
-                        "name":  "JobNimbus",
-                        "tagline":  "Roofing and exterior CRM that grew into a full job system",
-                        "rating":  4.4,
-                        "founded":  2011,
-                        "hq":  "Albuquerque, NM",
-                        "trades":  [
-                                       "roofing",
-                                       "remodeling"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  79,
-                                        "range":  "$79–$249+/user/mo",
-                                        "note":  "Basic, Teams, and Strong tiers (per user, billed annually). Add-ons: SumoQuote proposals, EagleView measurements, marketing suite."
-                                    },
-                        "features":  [
-                                         "Visual CRM pipeline",
-                                         "SumoQuote proposals",
-                                         "EagleView / measurement integrations",
-                                         "Material ordering",
-                                         "Billing \u0026 payments",
-                                         "Customer financing",
-                                         "Subcontractor management",
-                                         "Referral program"
-                                     ],
-                        "pros":  [
-                                     "Lower per-user entry than AccuLynx",
-                                     "8,000+ contractor community and events",
-                                     "Covers roofing plus fencing, siding, and gutters",
-                                     "Built-in referral program"
-                                 ],
-                        "cons":  [
-                                     "Per-user pricing climbs with crew size",
-                                     "Production depth trails AccuLynx",
-                                     "Support quality mixed at lower tiers"
-                                 ],
-                        "bestFor":  "Roofing and exterior contractors (roof, fence, siding, gutters) up to ~20 users",
-                        "verdict":  "JobNimbus is the value pick in roofing CRMs. You give up some production depth versus AccuLynx, but at a lower per-user price with a bigger community.",
-                        "affiliate":  {
-                                          "program":  "referral / partner program",
-                                          "commission":  "referral rewards",
-                                          "cookie":  "—",
-                                          "url":  "https://www.jobnimbus.com/referrals"
-                                      },
-                        "tradeNotes":  {
-                                           "roofing":  "Covers the full roofing sales loop — measure, quote, order, bill — at a lower per-user cost than AccuLynx. Production-heavy restoration shops should compare both.",
-                                           "remodeling":  "Exterior trades (siding, gutters, fencing, decks) run on the same pipeline; progress billing and selections are lighter than Buildertrend but enough for job-based exterior work."
-                                       },
-                        "website":  "https://www.jobnimbus.com/"
-                    },
-                    {
-                        "slug":  "servicetrade",
-                        "name":  "ServiceTrade",
-                        "tagline":  "Commercial fire \u0026 mechanical service, compliance-first",
-                        "rating":  4.4,
-                        "founded":  2010,
-                        "hq":  "Durham, NC",
-                        "trades":  [
-                                       "fire-protection",
-                                       "hvac",
-                                       "plumbing"
-                                   ],
-                        "pricing":  {
-                                        "model":  "quote only",
-                                        "starting":  null,
-                                        "range":  "typically $100–$200+/tech/mo",
-                                        "note":  "Per-technician pricing, quote only, annual contract. Commonly cited $75–$200 per tech per month depending on modules — verify on a demo call."
-                                    },
-                        "features":  [
-                                         "Commercial equipment/asset tracking",
-                                         "Fire code compliance reporting (NFPA)",
-                                         "Video service reports",
-                                         "Progress billing \u0026 AIA invoicing",
-                                         "Technician app with offline mode",
-                                         "QuickBooks integration",
-                                         "Proposal \u0026 contract management",
-                                         "Asset-based scheduling"
-                                     ],
-                        "pros":  [
-                                     "Best-in-class commercial fire protection compliance",
-                                     "Video reports sell renewals",
-                                     "Deep asset/equipment database",
-                                     "Built for commercial contract service, not residential"
-                                 ],
-                        "cons":  [
-                                     "Quote-only pricing",
-                                     "Not built for residential service",
-                                     "Per-tech cost stings for small shops"
-                                 ],
-                        "bestFor":  "Commercial fire protection, sprinkler, and mechanical service contractors",
-                        "verdict":  "ServiceTrade owns the commercial fire/mechanical niche Jobber and Housecall Pro don\u0027t play in. If you service sprinklers, fire pumps, or commercial boilers on contract, it\u0027s the specialist.",
-                        "affiliate":  {
-                                          "program":  "referral program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://servicetrade.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "fire-protection":  "NFPA compliance reporting, asset tracking, and video documentation are the core loop. The standard for sprinkler and fire-pump contractors doing commercial contracts.",
-                                           "hvac":  "Commercial mechanical/HVAC service on contract — progress billing and equipment databases fit chiller/boiler work, not residential swaps.",
-                                           "plumbing":  "Commercial plumbing service and backflow testing fit the asset-based model; residential plumbing should look at Jobber-class tools."
-                                       },
-                        "website":  "https://www.servicetrade.com/"
-                    },
-                    {
-                        "slug":  "fieldpulse",
-                        "name":  "FieldPulse",
-                        "tagline":  "Scheduling, invoicing and payments for growing home-service shops",
-                        "rating":  4.3,
-                        "founded":  2015,
-                        "hq":  "Chicago, IL",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "cleaning"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  149,
-                                        "range":  "$149–$449+/mo",
-                                        "note":  "Tiered by user count and features (Basic/Pro/Elite ranges commonly cited). Payment processing fees apply. Verify current tiers."
-                                    },
-                        "features":  [
-                                         "Scheduling \u0026 dispatch",
-                                         "Quoting \u0026 invoicing",
-                                         "Payments (FieldPay)",
-                                         "CRM \u0026 lead tracking",
-                                         "QuickBooks sync",
-                                         "Mobile app",
-                                         "Recurring jobs",
-                                         "Customer notifications"
-                                     ],
-                        "pros":  [
-                                     "Clean middle ground between Jobber and ServiceTitan",
-                                     "Payments built in",
-                                     "Scales past 10 techs without enterprise pricing"
-                                 ],
-                        "cons":  [
-                                     "Less polished mobile app than Jobber",
-                                     "Fewer marketing automations",
-                                     "Smaller ecosystem and integrations"
-                                 ],
-                        "bestFor":  "Home-service companies of 5–30 techs outgrowing Jobber but not ready for ServiceTitan",
-                        "verdict":  "FieldPulse is the awkward-growth-stage pick: more dispatch depth than Jobber, a fraction of ServiceTitan\u0027s cost. The app and ecosystem are the trade-offs.",
-                        "affiliate":  {
-                                          "program":  "affiliate program (apply)",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.fieldpulse.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Handles residential and commercial HVAC service plus light install; membership plans and recurring maintenance fit the model.",
-                                           "plumbing":  "Dispatch board and invoicing cover plumbing service shops; flat-rate price books are workable, not deep.",
-                                           "electrical":  "Good for service-and-install electrical; job costing is lighter than Simpro.",
-                                           "cleaning":  "Recurring schedules work; cleaning-only shops may prefer Launch27\u0027s cheaper vertical fit."
-                                       },
-                        "website":  "https://www.fieldpulse.com/"
-                    },
-                    {
-                        "slug":  "dripjobs",
-                        "name":  "DripJobs",
-                        "tagline":  "Contractor-built CRM with drip marketing baked in",
-                        "rating":  4.2,
-                        "founded":  2020,
-                        "hq":  "USA (contractor-founded)",
-                        "trades":  [
-                                       "hvac",
-                                       "plumbing",
-                                       "electrical",
-                                       "cleaning",
-                                       "landscaping"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly tiers",
-                                        "starting":  97,
-                                        "range":  "$97–$297+/mo",
-                                        "note":  "Starter/Pro/Ultimate-style tiers commonly cited; lower tiers price per account, not per user. Verify current tiers."
-                                    },
-                        "features":  [
-                                         "CRM with drip/follow-up automation",
-                                         "Good-Better-Best proposals",
-                                         "Invoicing \u0026 payments",
-                                         "Scheduling",
-                                         "Review automation",
-                                         "QuickBooks sync",
-                                         "Mobile app",
-                                         "Membership/recurring billing"
-                                     ],
-                        "pros":  [
-                                     "Drip marketing built in — close rates improve",
-                                     "Good-Better-Best proposal tooling",
-                                     "Contractor-founded, so workflows match the trades",
-                                     "Cheaper entry than most"
-                                 ],
-                        "cons":  [
-                                     "Younger company, smaller support org",
-                                     "Dispatch depth trails Jobber and FieldPulse",
-                                     "Fewer integrations"
-                                 ],
-                        "bestFor":  "Owner-operators and small teams who lose jobs to slow follow-up",
-                        "verdict":  "DripJobs is the follow-up machine. If your close rate dies because quotes sit unanswered, its drip automation pays for itself; if dispatch is your bottleneck, look elsewhere.",
-                        "affiliate":  {
-                                          "program":  "affiliate program (apply)",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.dripjobs.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "hvac":  "Good-Better-Best presentations and drip follow-up suit residential HVAC replacement sales; membership billing covers maintenance plans.",
-                                           "plumbing":  "Quote follow-up automation is the win; dispatch is fine under 10 techs.",
-                                           "electrical":  "Service-and-install shops benefit from the proposal tooling; heavy commercial bidding wants more.",
-                                           "cleaning":  "Recurring schedules plus review automation fit cleaning companies.",
-                                           "landscaping":  "Drip follow-up on estimates works for lawn care and landscape bids."
-                                       },
-                        "website":  "https://www.dripjobs.com/"
-                    },
-                    {
-                        "slug":  "buildertrend",
-                        "name":  "Buildertrend",
-                        "tagline":  "Project management for remodelers and custom builders",
-                        "rating":  4.4,
-                        "founded":  2006,
-                        "hq":  "Omaha, NE",
-                        "trades":  [
-                                       "remodeling"
-                                   ],
-                        "pricing":  {
-                                        "model":  "flat monthly",
-                                        "starting":  399,
-                                        "range":  "$399–$599+/mo",
-                                        "note":  "Core/Accelerate-style tiers commonly cited; base pricing is per company, not per user. Verify current pricing."
-                                    },
-                        "features":  [
-                                         "Project scheduling \u0026 task management",
-                                         "Client portal \u0026 selections",
-                                         "Change orders",
-                                         "Financial center \u0026 billing",
-                                         "Subcontractor scheduling",
-                                         "Document management",
-                                         "Lead CRM",
-                                         "Mobile app"
-                                     ],
-                        "pros":  [
-                                     "Category standard for remodel and custom builders",
-                                     "Client portal and selections are excellent",
-                                     "Mature change-order workflow",
-                                     "Scales from solo remodeler to production builder"
-                                 ],
-                        "cons":  [
-                                     "Expensive entry (~$400/mo)",
-                                     "Not a field-service tool — no dispatch or routing",
-                                     "Overkill for service-only trades"
-                                 ],
-                        "bestFor":  "Remodelers, custom home builders, and exterior production shops running projects, not service calls",
-                        "verdict":  "Buildertrend isn\u0027t competing with Jobber — it\u0027s a different category. If you sell projects (kitchen remodel, custom build) rather than service calls, this is the standard.",
-                        "affiliate":  {
-                                          "program":  "partner program",
-                                          "commission":  "varies",
-                                          "cookie":  "—",
-                                          "url":  "https://www.buildertrend.com/"
-                                      },
-                        "tradeNotes":  {
-                                           "remodeling":  "Selections, change orders, and the client portal are the core loop. Service-only trades should look at Jobber-class FSM tools instead."
-                                       },
-                        "website":  "https://www.buildertrend.com/"
-                    },
-                    {
-                        "slug":  "jobber-alternative-note",
-                        "name":  "Zapier",
-                        "skip":  true
-                    }
-                ],
-    "trades":  [
-                   {
-                       "slug":  "hvac",
-                       "name":  "HVAC",
-                       "blurb":  "Residential service, replacement sales, memberships, and commercial PM contracts — HVAC software needs vary more by business model than any other trade."
-                   },
-                   {
-                       "slug":  "plumbing",
-                       "name":  "Plumbing",
-                       "blurb":  "Emergency calls, flat-rate price books, supply-heavy inventory, and service agreements define plumbing operations software."
-                   },
-                   {
-                       "slug":  "electrical",
-                       "name":  "Electrical",
-                       "blurb":  "Service calls, install projects, material tracking, and compliance documentation — electrical contractors need job costing more than dispatch."
-                   },
-                   {
-                       "slug":  "roofing",
-                       "name":  "Roofing",
-                       "blurb":  "Production roofing runs on takeoffs, progress billing, and crew scheduling — different software than roofing repair."
-                   },
-                   {
-                       "slug":  "landscaping",
-                       "name":  "Landscaping \u0026 Lawn Care",
-                       "blurb":  "Recurring routes, property maps, and seasonal contracts — lawn care is a subscription business that needs subscription software."
-                   },
-                   {
-                       "slug":  "cleaning",
-                       "name":  "Cleaning",
-                       "blurb":  "Recurring residential and commercial cleans, checklists, and self-booking — the simplest workflow in the trades, and the tools show it."
-                   },
-                   {
-                       "slug":  "pest-control",
-                       "name":  "Pest Control",
-                       "blurb":  "Routes, compliance reporting, and recurring treatments — the most software-mature vertical in home services."
-                   },
-                   {
-                       "slug":  "fire-protection",
-                       "name":  "Fire \u0026 Security",
-                       "blurb":  "Inspection-driven contracts, compliance forms, and asset tracking for commercial fire and security contractors."
-                   },
-                   {
-                       "slug":  "remodeling",
-                       "name":  "Remodeling \u0026 Custom Homes",
-                       "blurb":  "Project-based work: selections, change orders, and client communication matter more than dispatch boards."
-                   }
-               ]
+    "_meta": {
+        "note": "Pricing is approximate as of late 2026. Always verify on vendor sites before publishing changes. Affiliate URLs hold placeholder IDs until programs are joined.",
+        "updated": "2026-12-30"
+    },
+    "vendors": [
+        {
+            "slug": "jobber",
+            "name": "Jobber",
+            "tagline": "The all-in-one pick for small home-service teams",
+            "rating": 4.6,
+            "founded": 2011,
+            "hq": "Guelph, Ontario",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "landscaping",
+                "cleaning",
+                "roofing",
+                "handyman",
+                "junk-removal",
+                "pressure-washing",
+                "garage-doors",
+                "appliance-repair",
+                "pool-service",
+                "window-cleaning"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 29,
+                "range": "$29–$399+/mo",
+                "note": "Core $29, Connect $99, Grow $149, Plus $399 (from, billed annually). Prices step up by team-size band; monthly billing runs higher. Checked Dec 2026."
+            },
+            "features": [
+                "Scheduling & dispatch board",
+                "Quoting",
+                "Invoicing & payments",
+                "Client hub for approvals",
+                "Route planning (higher tiers)",
+                "QuickBooks integration",
+                "Marketing & review automation",
+                "Job management app"
+            ],
+            "pros": [
+                "Easiest onboarding in the category",
+                "Clean mobile app techs actually use",
+                "Published pricing, no sales call required",
+                "60% affiliate commission via PartnerStack (strong partner ecosystem)"
+            ],
+            "cons": [
+                "No built-in phone/answering (add Workiz or a VA)",
+                "Advanced reporting gated to top tiers",
+                "Per-user cost climbs past 10 techs"
+            ],
+            "bestFor": "Teams of 1–15 who want everything working this week without a sales call",
+            "verdict": "The default recommendation for small trades teams. Jobber wins on ease of use and price transparency; you outgrow it on depth, not on features.",
+            "affiliate": {
+                "program": "PartnerStack",
+                "commission": "60% first year",
+                "cookie": "90 days",
+                "url": "https://www.getjobber.com/affiliates/"
+            },
+            "tradeNotes": {
+                "hvac": "Membership billing and recurring maintenance plans work on Connect tier and up. Good fit for residential service shops; commercial HVAC with asset tracking should look at ServiceTitan.",
+                "plumbing": "Quote-to-invoice flow and the client hub (customers approve work from their phone) cut callback disputes. Flat-rate price book support on mid tiers.",
+                "electrical": "Job costing and material tracking are solid for service-and-install shops. Electrical contractors doing bid-heavy commercial work may want estimating depth Simpro offers.",
+                "landscaping": "Route planning and recurring job scheduling are the core loop. Crew tracking on higher tiers. Compare against Service Autopilot if lawn care is the whole business.",
+                "cleaning": "Recurring schedules, checklists, and client communication are excellent. Launch27 is the cheaper cleaning-only alternative.",
+                "roofing": "Works for service/repaired roofing; production roofing with takeoffs and progress billing is a better fit for Simpro or BuildOps.",
+                "handyman": "Handyman work is Jobber's home turf: fast quotes, client approvals from the phone, and same-day invoicing. ServiceM8 is the cheaper mobile-first alternative for one-van operations.",
+                "junk-removal": "Quote-to-cash flow handles volume pricing and dump-fee line items well. The client hub lets customers approve haul-off prices before you load anything.",
+                "pressure-washing": "Per-square-foot quoting and package deals work out of the quote templates. Seasonal demand spikes are handled by the scheduling board, not headcount.",
+                "garage-doors": "Standard repair jobs quote fast and invoice on the spot. Parts-heavy shops should check the inventory depth before committing.",
+                "appliance-repair": "Job notes and photo attachments cover warranty checks and model numbers. First-time-fix tracking lives in the job history.",
+                "pool-service": "Recurring weekly schedules and chemical-service checklists work on mid tiers. Route planning needs the upper tiers.",
+                "window-cleaning": "Recurring residential routes and self-booking cover the core loop. High-rise crews need the dispatch board on higher tiers."
+            },
+            "website": "https://www.getjobber.com/"
+        },
+        {
+            "slug": "housecall-pro",
+            "name": "Housecall Pro",
+            "tagline": "Booking, payments and marketing in one box",
+            "rating": 4.5,
+            "founded": 2013,
+            "hq": "San Francisco, CA",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "cleaning",
+                "handyman",
+                "junk-removal",
+                "pressure-washing",
+                "restoration",
+                "garage-doors",
+                "appliance-repair",
+                "pool-service",
+                "window-cleaning"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 49,
+                "range": "$49–$300+/mo",
+                "note": "Basic, Essentials, Comfort, Plan + max. Team pricing varies; payment processing fees apply."
+            },
+            "features": [
+                "Online booking (24/7)",
+                "Scheduling board",
+                "Quoting & invoicing",
+                "Payments built in",
+                "Text reminders",
+                "Review requests",
+                "QuickBooks sync",
+                "Financing options for customers"
+            ],
+            "pros": [
+                "Online booking fills the board while you sleep",
+                "Built-in payments with competitive rates",
+                "Customer financing upsell built in",
+                "Strong marketing automation (emails, texts, review requests)"
+            ],
+            "cons": [
+                "Recurring/membership work needs Essentials tier or higher",
+                "Support quality varies by tier",
+                "Costs stack up with add-ons"
+            ],
+            "bestFor": "Owner-operators and small teams under ~$1M revenue who want booking + payments handled",
+            "verdict": "Housecall Pro is the booking-and-payments machine. If online scheduling and getting paid faster matter more than deep dispatch, it beats Jobber.",
+            "affiliate": {
+                "program": "PartnerStack / Impact",
+                "commission": "up to $75+ per sale or rev share",
+                "cookie": "30–90 days",
+                "url": "https://www.housecallpro.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Online booking plus membership plans cover most residential HVAC needs. ServiceTitan territory starts around 15+ trucks.",
+                "plumbing": "24/7 online booking catches after-hours emergency leads. Dispatch board is simpler than Jobber's — fine under 10 techs.",
+                "electrical": "Good for service electrical; install-heavy shops should check job costing depth first.",
+                "cleaning": "Recurring bookings and client self-scheduling are a clean fit for cleaning companies.",
+                "handyman": "Built for exactly this: quick quotes, on-site payments, and review requests that keep the Google profile busy. Priced a step above Jobber at the low end.",
+                "junk-removal": "On-site estimates and instant invoicing match the haul-and-pay workflow. Good fit for single-truck operations scaling to a crew.",
+                "pressure-washing": "Quote templates and package pricing handle per-square-foot jobs. The built-in phone answering catches the seasonal call surge.",
+                "restoration": "Works for water/fire restoration shops that self-pay; insurance-claim-heavy shops should compare Workiz and ServiceTitan first.",
+                "garage-doors": "Repair-and-install quoting with parts line items. The answering service matters here — garage door calls cluster in mornings.",
+                "appliance-repair": "Scheduling, invoicing, and warranty documentation in one place. Compare against ServiceM8 if you're a one-truck shop watching costs."
+            },
+            "website": "https://www.housecallpro.com/"
+        },
+        {
+            "slug": "servicetitan",
+            "name": "ServiceTitan",
+            "tagline": "The enterprise platform for big trades operations",
+            "rating": 4.4,
+            "founded": 2012,
+            "hq": "Glendale, CA",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "restoration"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $250–$500+/user/mo equivalent",
+                "note": "No published pricing. Expect an annual contract, implementation fee, and per-user licensing. Commonly $2M+ revenue before it pays off."
+            },
+            "features": [
+                "Advanced dispatch board",
+                "Membership plans & auto-billing",
+                "Phone/booking integration (Titan Voice)",
+                "Price book management",
+                "Deep reporting & dashboards",
+                "Marketing attribution",
+                "Technician sales tools (Good/Better/Best)",
+                "QuickBooks & ERP integrations"
+            ],
+            "pros": [
+                "Deepest feature set in the trades",
+                "Reporting that shows real profit per job",
+                "Membership/revenue management is category-best",
+                "Scales to 100+ techs without breaking"
+            ],
+            "cons": [
+                "Expensive — often 5–10x Jobber's cost",
+                "Implementation takes weeks to months",
+                "Quote-only pricing means sales calls",
+                "Overkill below ~$2M revenue"
+            ],
+            "bestFor": "Established HVAC/plumbing/electrical companies doing $2M+ with multiple branches",
+            "verdict": "ServiceTitan is not an app, it's an operating system. Below $2M revenue you're paying for capability you won't use; above it, nothing else comes close on reporting and membership revenue.",
+            "affiliate": {
+                "program": "Partner program (invite/referral)",
+                "commission": "varies",
+                "cookie": "n/a",
+                "url": "https://www.servicetitan.com/"
+            },
+            "tradeNotes": {
+                "hvac": "The standard for residential HVAC replacement businesses — Good/Better/Best sales presentations, membership auto-billing, and install-vs-service reporting are built for it.",
+                "plumbing": "Multi-branch plumbing operations run on it. Service + repair + install divisions each get their own price books and reporting.",
+                "electrical": "Commercial-capable job costing and estimating integrations make it viable for larger electrical contractors, not just HVAC-style service shops.",
+                "restoration": "The enterprise pick for restoration: claims workflows, documentation, and multi-department reporting. Quote-only pricing means five figures a year — right for established shops, not startups."
+            },
+            "website": "https://www.servicetitan.com/"
+        },
+        {
+            "slug": "fieldeedge",
+            "name": "FieldEdge",
+            "tagline": "HVAC and plumbing specialist with a service-contract engine",
+            "rating": 4.3,
+            "founded": 1990,
+            "hq": "Plano, TX (under ServiceNet)",
+            "trades": [
+                "hvac",
+                "plumbing"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $200–$400/mo per branch",
+                "note": "Quote-based. Frequently discounted with annual prepay. Owned by ServiceNet (the company behind ACN/AMD dealers)."
+            },
+            "features": [
+                "Maintenance plan management",
+                "Dispatch board",
+                "Financing integration (Synchrony/Freedom Leasing)",
+                "Price books",
+                "QuickBooks integration",
+                "Equipment replacement tools",
+                "Mobile tech app"
+            ],
+            "pros": [
+                "Purpose-built for HVAC/plumbing workflows",
+                "Maintenance agreement renewals are a core feature, not an add-on",
+                "Dealer-network relationships (ServiceNet)",
+                "Financing tools built in for big-ticket replaces"
+            ],
+            "cons": [
+                "Dated interface vs Jobber/Housecall",
+                "Quote-only pricing",
+                "Little appeal outside HVAC/plumbing"
+            ],
+            "bestFor": "HVAC and plumbing companies 5–50 techs that live on maintenance agreements",
+            "verdict": "FieldEdge is the mid-market HVAC/plumbing pick: deeper service-contract machinery than Jobber, far cheaper than ServiceTitan.",
+            "affiliate": {
+                "program": "none public",
+                "commission": "—",
+                "cookie": "—",
+                "url": "https://www.fieldeedge.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Maintenance plan renewals, equipment change-out workflows, and financing for replacements are exactly what residential HVAC shops need daily.",
+                "plumbing": "Same service-contract strength applies. Strong where plumbing is attached to an HVAC business."
+            },
+            "website": "https://www.fieldeedge.com/"
+        },
+        {
+            "slug": "workiz",
+            "name": "Workiz",
+            "tagline": "Calls answered, boards filled — AI front office for trades",
+            "rating": 4.4,
+            "founded": 2015,
+            "hq": "Los Angeles, CA",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "cleaning",
+                "garage-doors",
+                "appliance-repair",
+                "handyman",
+                "junk-removal",
+                "pressure-washing",
+                "restoration"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 197,
+                "range": "$197–$497+/mo",
+                "note": "Per-company pricing with user add-ons. AI answering and phone features are the premium differentiators."
+            },
+            "features": [
+                "24/7 AI phone answering",
+                "Live answering & dispatch",
+                "Scheduling board",
+                "Invoicing & payments",
+                "Text/email automation",
+                "Lead tracking",
+                "QuickBooks sync",
+                "Workiz Pay (payments)"
+            ],
+            "pros": [
+                "AI answering catches every after-hours call",
+                "Strong for call-heavy service businesses",
+                "Payments built in",
+                "Good fit for appliance/garage-door niches"
+            ],
+            "cons": [
+                "Pricier entry than Jobber/HCP",
+                "Scheduling depth trails Jobber",
+                "Best value only if you actually use the phone features"
+            ],
+            "bestFor": "Call-driven service businesses (appliance repair, garage doors, HVAC) drowning in missed calls",
+            "verdict": "Workiz sells the front office: if missed calls are your biggest leak, its AI answering pays for the whole subscription.",
+            "affiliate": {
+                "program": "PartnerStack",
+                "commission": "varies",
+                "cookie": "60–90 days",
+                "url": "https://www.workiz.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Emergency-call-heavy HVAC shops benefit most — AI answering plus dispatch means no lost $500 service calls at 2am.",
+                "plumbing": "Same emergency-call economics as HVAC. Workiz pays for itself on a few saved emergency calls.",
+                "electrical": "Service-focused electrical shops with call volume get value; install-heavy shops less so.",
+                "cleaning": "Booking automation works, but cleaning-only shops often find Launch27 cheaper.",
+                "garage-doors": "Parts tracking and warranty notes on job records. The dispatch board handles repair-and-install mix cleanly.",
+                "appliance-repair": "Job history tracks model numbers and prior visits, which cuts second trips. AI answering is the differentiator for after-hours calls.",
+                "handyman": "AI answering and dispatch boards suit handyman operations that take a high volume of small calls. The premium is worth it when missed calls are your only leak.",
+                "junk-removal": "Fast quote-to-dispatch flow and photo documentation for dump receipts. AI answering handles the 'how much for a mattress' calls.",
+                "pressure-washing": "Quote follow-up automation wins seasonal jobs — most pressure-washing quotes go to the first vendor who follows up.",
+                "restoration": "Documentation photos, claim notes, and progress billing suit restoration workflows better than the generalists. ServiceTitan is the step up for big shops."
+            },
+            "website": "https://www.workiz.com/"
+        },
+        {
+            "slug": "service-fusion",
+            "name": "Service Fusion",
+            "tagline": "Full FSM suite with inventory and asset management at mid-market price",
+            "rating": 4.3,
+            "founded": 2010,
+            "hq": "The Woodlands, TX",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "fire-protection",
+                "security"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 199,
+                "range": "$199–$599+/mo",
+                "note": "3-user entry point. Unlimited users on higher tiers. AVI/routing add-ons extra."
+            },
+            "features": [
+                "Dispatch board",
+                "Inventory & purchase orders",
+                "Asset management",
+                "Time tracking",
+                "Invoicing & payments",
+                "AVI fleet tracking add-on",
+                "QuickBooks integration",
+                "Forms & inspections"
+            ],
+            "pros": [
+                "Inventory + POs at a mid-market price",
+                "Unlimited users on top tiers",
+                "Fleet/AVI tracking add-on",
+                "Inspection forms for compliance-heavy work"
+            ],
+            "cons": [
+                "Interface feels a generation behind",
+                "Support has mixed reviews",
+                "Onboarding can drag"
+            ],
+            "bestFor": "Mid-size contractors (10–50 techs) with real inventory, fleet, or compliance needs",
+            "verdict": "Service Fusion is the sleeper pick: inventory, assets, and fleet tracking that Jobber doesn't offer, at a fraction of ServiceTitan.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.servicefusion.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Asset management tracks installed equipment per customer — valuable for maintenance-heavy HVAC operations.",
+                "plumbing": "Inventory and PO management matter for plumbing supply-heavy shops; Fusion handles it natively.",
+                "electrical": "Material tracking and job costing suit electrical contractors buying expensive materials.",
+                "fire-protection": "Inspection forms and compliance documentation are core strengths for fire/security contractors.",
+                "security": "Same compliance/inspection fit as fire protection — recurring inspection contracts map to the forms module."
+            },
+            "website": "https://www.servicefusion.com/"
+        },
+        {
+            "slug": "fieldroutes",
+            "name": "FieldRoutes",
+            "tagline": "The pest-control industry standard",
+            "rating": 4.4,
+            "founded": 2001,
+            "hq": "Austin, TX",
+            "trades": [
+                "pest-control",
+                "lawn-care",
+                "wildlife"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $200–$500+/mo",
+                "note": "Quote-based, priced per route/tech. Owned by PMI (pest management industry) ecosystem."
+            },
+            "features": [
+                "Route optimization",
+                "Recurring service plans",
+                "Compliance & state reporting",
+                "Technician tracking",
+                "Customer portal",
+                "Billing & collections",
+                "Marketing tools",
+                "Pest-specific templates"
+            ],
+            "pros": [
+                "Built around pest-control workflows end to end",
+                "Route optimization is best in class",
+                "State/regulatory reporting built in",
+                "Deep recurring-billing machinery"
+            ],
+            "cons": [
+                "Pest-control only — nothing for trades",
+                "Quote-only pricing",
+                "Legacy UI in places"
+            ],
+            "bestFor": "Pest control companies of any size that want the industry-standard platform",
+            "verdict": "FieldRoutes owns its niche. If you sell pest control, the real question isn't whether to use it — it's which reseller/support tier to buy through.",
+            "affiliate": {
+                "program": "reseller/partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.fieldroutes.com/"
+            },
+            "tradeNotes": {
+                "pest-control": "The default for professional pest control: routes, compliance reporting, and recurring billing in one system.",
+                "lawn-care": "Works for lawn companies running recurring routes, though Service Autopilot is the more marketing-focused alternative.",
+                "wildlife": "Wildlife/removal operators running recurring or contract work fit the route model."
+            },
+            "website": "https://www.fieldroutes.com/"
+        },
+        {
+            "slug": "service-autopilot",
+            "name": "Service Autopilot",
+            "tagline": "Lawn care and exterior services automation machine",
+            "rating": 4.3,
+            "founded": 2008,
+            "hq": "Boise, ID",
+            "trades": [
+                "lawn-care",
+                "landscaping",
+                "cleaning",
+                "junk-removal",
+                "pressure-washing",
+                "pool-service",
+                "window-cleaning"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 225,
+                "range": "$225–$600+/mo",
+                "note": "Priced by customer count. Marketing-heavy feature set justifies the premium for lawn care brands."
+            },
+            "features": [
+                "Property mapping (MeasureSquare)",
+                "Route planning",
+                "Recurring schedules",
+                "Marketing automation (email/SNS)",
+                "Proposal & contract e-sign",
+                "Accounting integration",
+                "Time clock with GPS",
+                "Customer portal"
+            ],
+            "pros": [
+                "Property mapping is unique in the category",
+                "Marketing automation built for lawn brands",
+                "Strong recurring revenue management",
+                "GPS time clock keeps crews honest"
+            ],
+            "cons": [
+                "Expensive entry point",
+                "Overkill for indoor cleaning",
+                "Learning curve is real"
+            ],
+            "bestFor": "Lawn care and exterior service companies scaling past $500K with recurring routes",
+            "verdict": "Service Autopilot is the lawn-care power tool: property maps, routes, and marketing automation that turns mowing into a subscription business.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.serviceautopilot.com/"
+            },
+            "tradeNotes": {
+                "lawn-care": "The category leader for lawn care automation — mapping, routing, and recurring billing are exactly the business model.",
+                "landscaping": "Handles maintenance contracts plus project work; property maps help bid recurring landscape jobs.",
+                "cleaning": "Viable for exterior-focused cleaning (pressure washing, gutter, window) with routes.",
+                "junk-removal": "Route-based junk removal and dumpster businesses use it for recurring commercial pickups.",
+                "pressure-washing": "Route-based scheduling fits recurring pressure-washing contracts (fleet washing, storefront routes). Overkill for one-off residential jobs.",
+                "pool-service": "Chemical schedules, route planning, and seasonal openings in one system. Built for recurring outdoor service, which pool work is.",
+                "window-cleaning": "Recurring route management and booking automation. The same platform that runs lawn care runs window routes."
+            },
+            "website": "https://www.serviceautopilot.com/"
+        },
+        {
+            "slug": "launch27",
+            "name": "Launch27",
+            "tagline": "Online booking built for cleaning companies",
+            "rating": 4.2,
+            "founded": 2012,
+            "hq": "Vancouver, BC",
+            "trades": [
+                "cleaning",
+                "pool-service",
+                "window-cleaning"
+            ],
+            "pricing": {
+                "model": "flat monthly",
+                "starting": 49,
+                "range": "$49–$149+/mo",
+                "note": "Flat pricing by company size, not per user. Cheapest serious option for cleaners."
+            },
+            "features": [
+                "Online booking widget",
+                "Recurring schedules",
+                "Automated texts/emails",
+                "Payments (Stripe)",
+                "Checklists & custom forms",
+                "QuickBooks integration",
+                "Staff scheduling"
+            ],
+            "pros": [
+                "Cheapest entry with real features",
+                "Booking widget converts website visitors",
+                "Flat pricing, not per-user",
+                "Simple enough to self-onboard in a day"
+            ],
+            "cons": [
+                "Cleaning only",
+                "No dispatch board depth for big teams",
+                "Reporting is basic"
+            ],
+            "bestFor": "Residential and commercial cleaning companies under ~20 cleaners",
+            "verdict": "Launch27 is the cleaning-company starter pick: booking widget, recurring schedules, and payments for less than a single lunch-and-coffee client meeting.",
+            "affiliate": {
+                "program": "affiliate program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.launch27.com/"
+            },
+            "tradeNotes": {
+                "cleaning": "Built for it: recurring house cleaning, office cleaning, and move-out cleans with checklists and self-booking.",
+                "pool-service": "The cheapest way to run weekly pool routes: recurring bookings, automated reminders, and self-serve scheduling. No dispatch depth, none needed.",
+                "window-cleaning": "Built for booking-driven recurring services. Window cleaning is Launch27's exact shape: same customers, same cadence, self-booking."
+            },
+            "website": "https://www.launch27.com/"
+        },
+        {
+            "slug": "buildops",
+            "name": "BuildOps",
+            "tagline": "Commercial contractor platform (mechanical, electrical, plumbing, fire)",
+            "rating": 4.4,
+            "founded": 2018,
+            "hq": "Los Angeles, CA",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "fire-protection"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $400–$1,000+/mo",
+                "note": "Quote-based, per-user. Positioned between ServiceTitan and full CMMS/ERP for commercial contractors."
+            },
+            "features": [
+                "Commercial work orders",
+                "Preventive maintenance contracts",
+                "Asset/equipment tracking",
+                "Project estimates",
+                "Dispatch & scheduling",
+                "Mobile app",
+                "QuickBooks/ERP integrations",
+                "Multi-division support"
+            ],
+            "pros": [
+                "Commercial-focused where ServiceTitan is residential",
+                "PM contract management is core",
+                "Modern UI vs legacy commercial tools",
+                "Scales across divisions"
+            ],
+            "cons": [
+                "Pricey for residential-only shops",
+                "Quote-only pricing",
+                "Needs committed rollout"
+            ],
+            "bestFor": "Commercial mechanical/electrical/plumbing contractors doing PM and contract work",
+            "verdict": "BuildOps is what happens when you build ServiceTitan for commercial contractors: PM contracts, assets, and work orders without the residential DNA.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.buildops.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Commercial HVAC PM contracts, asset tracking, and service agreements — the residential tools don't cover this well.",
+                "plumbing": "Commercial plumbing service divisions run work orders and PM contracts through it.",
+                "electrical": "Commercial electrical contractors use it for PM + service work alongside project estimating.",
+                "fire-protection": "Inspection-driven fire contractors fit the PM contract and compliance workflow."
+            },
+            "website": "https://www.buildops.com/"
+        },
+        {
+            "slug": "simpro",
+            "name": "Simpro",
+            "tagline": "Job shop + field service for contractors who estimate and build",
+            "rating": 4.3,
+            "founded": 2005,
+            "hq": "Sydney, Australia (US: Fort Lauderdale, FL)",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "mechanical"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $150–$400/mo per user equivalent",
+                "note": "Quote-based. Strong in Australia/UK, growing fast in North America."
+            },
+            "features": [
+                "Estimating & takeoffs",
+                "Job costing",
+                "Purchase orders & inventory",
+                "Service agreements",
+                "Dispatch",
+                "Mobile app",
+                "Advanced reporting",
+                "Intuit/MYOB/ERP integrations"
+            ],
+            "pros": [
+                "Real estimating and job costing built in",
+                "Handles service + projects in one system",
+                "Inventory/PO depth rivals Service Fusion",
+                "Multi-currency for international shops"
+            ],
+            "cons": [
+                "Setup takes weeks",
+                "Interface has a learning curve",
+                "Quote-only pricing"
+            ],
+            "bestFor": "Contractors who both service and install/build — mechanical, electrical, plumbing shops",
+            "verdict": "Simpro is the estimator's FSM: when job costing and takeoffs matter as much as dispatch, it beats the service-first tools.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.simpro.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Install + service HVAC contractors get job costing on installs and agreements on service in one place.",
+                "plumbing": "Commercial plumbing with takeoffs and POs is Simpro's sweet spot.",
+                "electrical": "Estimating-heavy electrical contractors outgrow service-only tools into Simpro.",
+                "mechanical": "Mechanical contractors of any size — the estimating-to-job-costing pipeline is the core strength."
+            },
+            "website": "https://www.simpro.com/"
+        },
+        {
+            "slug": "servicem8",
+            "name": "ServiceM8",
+            "tagline": "Job management for solo trades and micro-teams",
+            "rating": 4.2,
+            "founded": 2010,
+            "hq": "Auckland, NZ (US: Denver, CO)",
+            "trades": [
+                "electrical",
+                "plumbing",
+                "handyman",
+                "landscaping",
+                "appliance-repair"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 28,
+                "range": "$28–$110+/mo",
+                "note": "Priced per company with user tiers. Add-ons: Job Delivery, Client Portal, Xero/MYOB sync."
+            },
+            "features": [
+                "Job sheets",
+                "Quotes & invoices",
+                "Scheduling",
+                "Client portal add-on",
+                "Xero/MYOB/QuickBooks sync",
+                "Mobile offline mode",
+                "Photo documentation"
+            ],
+            "pros": [
+                "Cheapest serious job management",
+                "Offline mobile mode for basements/crawlspaces",
+                "Simple — one afternoon to learn",
+                "Strong Xero/MYOB integration"
+            ],
+            "cons": [
+                "No dispatch board (solo/micro only)",
+                "Add-ons stack up",
+                "US support hours follow NZ origins"
+            ],
+            "bestFor": "Solo electricians, plumbers, and handymen up to ~5 staff",
+            "verdict": "ServiceM8 is the honest starter tool: job sheets, quotes, invoices, done right, for the price of a tank of gas.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.servicem8.com/"
+            },
+            "tradeNotes": {
+                "electrical": "Electricians love the job sheets and offline mode — compliance photos and sign-offs included.",
+                "plumbing": "Solo plumbers get quotes-to-invoice without the Jobber price tag.",
+                "handyman": "Built for one-van operations: job sheets, asset records, and invoicing from the phone. The cheapest way to look professional.",
+                "landscaping": "Micro landscaping crews manage jobs and invoices without dispatch overhead.",
+                "appliance-repair": "Asset records track the appliance, its model, and every visit — the core of first-time-fix. Simple enough to actually maintain."
+            },
+            "website": "https://www.servicem8.com/"
+        },
+        {
+            "slug": "zuper",
+            "name": "Zuper",
+            "tagline": "AI-powered field service for mid-market and enterprise",
+            "rating": 4.2,
+            "founded": 2017,
+            "hq": "San Jose, CA",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "telecom",
+                "security"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $75–$150/user/mo",
+                "note": "Quote-based per user. Positions as the modern ServiceTitan alternative with AI dispatch."
+            },
+            "features": [
+                "AI skill-based dispatch",
+                "Work order management",
+                "Inventory management",
+                "Customer portal",
+                "Mobile app",
+                "Integrations marketplace",
+                "Analytics",
+                "Field service automation"
+            ],
+            "pros": [
+                "AI dispatch/skill matching is genuinely modern",
+                "Per-user pricing scales down better than ServiceTitan",
+                "Integration marketplace",
+                "Good mobile app"
+            ],
+            "cons": [
+                "Younger platform, fewer trades-specific templates",
+                "Smaller ecosystem",
+                "Sales-led buying process"
+            ],
+            "bestFor": "Mid-market field service operations (10–100 techs) wanting modern dispatch without ServiceTitan cost",
+            "verdict": "Zuper is the modern challenger: AI dispatch and clean UX at half ServiceTitan's price, but you trade away a decade of trades-specific depth.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.zuper.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Skill-based dispatch fits multi-tech HVAC operations with mixed skill sets.",
+                "plumbing": "Same dispatch strength; good for multi-branch plumbing groups modernizing off legacy software.",
+                "electrical": "Works for service-heavy electrical operations; check job costing depth for install work.",
+                "telecom": "Telecom and low-voltage installers are a core Zuper vertical.",
+                "security": "Security system installers and monitoring companies use the work order + portal flow."
+            },
+            "website": "https://www.zuper.com/"
+        },
+        {
+            "slug": "acculynx",
+            "name": "AccuLynx",
+            "tagline": "Roofing-specific operating system for production roofers",
+            "rating": 4.5,
+            "founded": 2011,
+            "hq": "Beloit, WI",
+            "trades": [
+                "roofing",
+                "restoration"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $149–$299+/user/mo",
+                "note": "No published pricing; per-user plans with add-ons (AccuPay, ReportsPlus, customer portal). Commonly quoted per user per month — verify on a demo call."
+            },
+            "features": [
+                "Roofing CRM & pipeline",
+                "Measurement integrations (EagleView, Hover, Roofle)",
+                "Material ordering & supplier catalogs",
+                "Production management",
+                "AccuPay payments & AccuFi financing",
+                "Customer portal",
+                "Insurance restoration workflows",
+                "Document automation"
+            ],
+            "pros": [
+                "Deepest roofing-specific feature set in the category",
+                "Insurance restoration and retail roofing in one system",
+                "Strong supplier and measurement integrations",
+                "Multi-brand/portfolio solutions for PE-backed roofers"
+            ],
+            "cons": [
+                "Quote-only pricing",
+                "Per-user cost adds up for big crews",
+                "Overkill for service-only roofers",
+                "Roofing only — no other trades"
+            ],
+            "bestFor": "Production roofing companies, especially insurance-restoration-heavy shops",
+            "verdict": "AccuLynx is the most roofing-complete platform: measurement to material order to payment in one loop. Service-only roofers can run on Jobber; production and restoration shops outgrow it fast.",
+            "affiliate": {
+                "program": "partner program (apply)",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://acculynx.com/"
+            },
+            "tradeNotes": {
+                "roofing": "EagleView/Hover measurements feed estimates, material ordering hits supplier catalogs, and AccuFi handles customer financing. Insurance-restoration shops get claim documentation workflows Jobber can't touch.",
+                "restoration": "Roofing-native but used for storm restoration: takeoffs, material orders, and production tracking. Best when restoration is roofing work."
+            },
+            "website": "https://www.acculynx.com/"
+        },
+        {
+            "slug": "jobnimbus",
+            "name": "JobNimbus",
+            "tagline": "Roofing and exterior CRM that grew into a full job system",
+            "rating": 4.4,
+            "founded": 2011,
+            "hq": "Albuquerque, NM",
+            "trades": [
+                "roofing",
+                "remodeling",
+                "restoration"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 79,
+                "range": "$79–$249+/user/mo",
+                "note": "Basic, Teams, and Strong tiers (per user, billed annually). Add-ons: SumoQuote proposals, EagleView measurements, marketing suite."
+            },
+            "features": [
+                "Visual CRM pipeline",
+                "SumoQuote proposals",
+                "EagleView / measurement integrations",
+                "Material ordering",
+                "Billing & payments",
+                "Customer financing",
+                "Subcontractor management",
+                "Referral program"
+            ],
+            "pros": [
+                "Lower per-user entry than AccuLynx",
+                "8,000+ contractor community and events",
+                "Covers roofing plus fencing, siding, and gutters",
+                "Built-in referral program"
+            ],
+            "cons": [
+                "Per-user pricing climbs with crew size",
+                "Production depth trails AccuLynx",
+                "Support quality mixed at lower tiers"
+            ],
+            "bestFor": "Roofing and exterior contractors (roof, fence, siding, gutters) up to ~20 users",
+            "verdict": "JobNimbus is the value pick in roofing CRMs. You give up some production depth versus AccuLynx, but at a lower per-user price with a bigger community.",
+            "affiliate": {
+                "program": "referral / partner program",
+                "commission": "referral rewards",
+                "cookie": "—",
+                "url": "https://www.jobnimbus.com/referrals"
+            },
+            "tradeNotes": {
+                "roofing": "Covers the full roofing sales loop — measure, quote, order, bill — at a lower per-user cost than AccuLynx. Production-heavy restoration shops should compare both.",
+                "remodeling": "Exterior trades (siding, gutters, fencing, decks) run on the same pipeline; progress billing and selections are lighter than Buildertrend but enough for job-based exterior work.",
+                "restoration": "Storm-restoration roots show: job tracking from claim to completion with photo documentation. Cheaper than ServiceTitan for mid-size restoration shops."
+            },
+            "website": "https://www.jobnimbus.com/"
+        },
+        {
+            "slug": "servicetrade",
+            "name": "ServiceTrade",
+            "tagline": "Commercial fire & mechanical service, compliance-first",
+            "rating": 4.4,
+            "founded": 2010,
+            "hq": "Durham, NC",
+            "trades": [
+                "fire-protection",
+                "hvac",
+                "plumbing"
+            ],
+            "pricing": {
+                "model": "quote only",
+                "starting": null,
+                "range": "typically $100–$200+/tech/mo",
+                "note": "Per-technician pricing, quote only, annual contract. Commonly cited $75–$200 per tech per month depending on modules — verify on a demo call."
+            },
+            "features": [
+                "Commercial equipment/asset tracking",
+                "Fire code compliance reporting (NFPA)",
+                "Video service reports",
+                "Progress billing & AIA invoicing",
+                "Technician app with offline mode",
+                "QuickBooks integration",
+                "Proposal & contract management",
+                "Asset-based scheduling"
+            ],
+            "pros": [
+                "Best-in-class commercial fire protection compliance",
+                "Video reports sell renewals",
+                "Deep asset/equipment database",
+                "Built for commercial contract service, not residential"
+            ],
+            "cons": [
+                "Quote-only pricing",
+                "Not built for residential service",
+                "Per-tech cost stings for small shops"
+            ],
+            "bestFor": "Commercial fire protection, sprinkler, and mechanical service contractors",
+            "verdict": "ServiceTrade owns the commercial fire/mechanical niche Jobber and Housecall Pro don't play in. If you service sprinklers, fire pumps, or commercial boilers on contract, it's the specialist.",
+            "affiliate": {
+                "program": "referral program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://servicetrade.com/"
+            },
+            "tradeNotes": {
+                "fire-protection": "NFPA compliance reporting, asset tracking, and video documentation are the core loop. The standard for sprinkler and fire-pump contractors doing commercial contracts.",
+                "hvac": "Commercial mechanical/HVAC service on contract — progress billing and equipment databases fit chiller/boiler work, not residential swaps.",
+                "plumbing": "Commercial plumbing service and backflow testing fit the asset-based model; residential plumbing should look at Jobber-class tools."
+            },
+            "website": "https://www.servicetrade.com/"
+        },
+        {
+            "slug": "fieldpulse",
+            "name": "FieldPulse",
+            "tagline": "Scheduling, invoicing and payments for growing home-service shops",
+            "rating": 4.3,
+            "founded": 2015,
+            "hq": "Chicago, IL",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "cleaning",
+                "handyman",
+                "junk-removal",
+                "pressure-washing",
+                "restoration",
+                "garage-doors"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 149,
+                "range": "$149–$449+/mo",
+                "note": "Tiered by user count and features (Basic/Pro/Elite ranges commonly cited). Payment processing fees apply. Verify current tiers."
+            },
+            "features": [
+                "Scheduling & dispatch",
+                "Quoting & invoicing",
+                "Payments (FieldPay)",
+                "CRM & lead tracking",
+                "QuickBooks sync",
+                "Mobile app",
+                "Recurring jobs",
+                "Customer notifications"
+            ],
+            "pros": [
+                "Clean middle ground between Jobber and ServiceTitan",
+                "Payments built in",
+                "Scales past 10 techs without enterprise pricing"
+            ],
+            "cons": [
+                "Less polished mobile app than Jobber",
+                "Fewer marketing automations",
+                "Smaller ecosystem and integrations"
+            ],
+            "bestFor": "Home-service companies of 5–30 techs outgrowing Jobber but not ready for ServiceTitan",
+            "verdict": "FieldPulse is the awkward-growth-stage pick: more dispatch depth than Jobber, a fraction of ServiceTitan's cost. The app and ecosystem are the trade-offs.",
+            "affiliate": {
+                "program": "affiliate program (apply)",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.fieldpulse.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Handles residential and commercial HVAC service plus light install; membership plans and recurring maintenance fit the model.",
+                "plumbing": "Dispatch board and invoicing cover plumbing service shops; flat-rate price books are workable, not deep.",
+                "electrical": "Good for service-and-install electrical; job costing is lighter than Simpro.",
+                "cleaning": "Recurring schedules work; cleaning-only shops may prefer Launch27's cheaper vertical fit.",
+                "handyman": "The Jobber upgrade path: more reporting and inventory depth when small jobs turn into a real operation.",
+                "junk-removal": "Job costing and inventory tracking suit shops that also sell materials (pallets, dump runs).",
+                "pressure-washing": "Quoting plus equipment tracking — pressure washers, trailers, and surface cleaners get logged against jobs.",
+                "restoration": "Job costing and documentation handle restoration paperwork better than the entry-level tools.",
+                "garage-doors": "Parts inventory and job costing for shops doing installs alongside repairs."
+            },
+            "website": "https://www.fieldpulse.com/"
+        },
+        {
+            "slug": "dripjobs",
+            "name": "DripJobs",
+            "tagline": "Contractor-built CRM with drip marketing baked in",
+            "rating": 4.2,
+            "founded": 2020,
+            "hq": "USA (contractor-founded)",
+            "trades": [
+                "hvac",
+                "plumbing",
+                "electrical",
+                "cleaning",
+                "landscaping",
+                "handyman",
+                "junk-removal",
+                "pressure-washing"
+            ],
+            "pricing": {
+                "model": "flat monthly tiers",
+                "starting": 97,
+                "range": "$97–$297+/mo",
+                "note": "Starter/Pro/Ultimate-style tiers commonly cited; lower tiers price per account, not per user. Verify current tiers."
+            },
+            "features": [
+                "CRM with drip/follow-up automation",
+                "Good-Better-Best proposals",
+                "Invoicing & payments",
+                "Scheduling",
+                "Review automation",
+                "QuickBooks sync",
+                "Mobile app",
+                "Membership/recurring billing"
+            ],
+            "pros": [
+                "Drip marketing built in — close rates improve",
+                "Good-Better-Best proposal tooling",
+                "Contractor-founded, so workflows match the trades",
+                "Cheaper entry than most"
+            ],
+            "cons": [
+                "Younger company, smaller support org",
+                "Dispatch depth trails Jobber and FieldPulse",
+                "Fewer integrations"
+            ],
+            "bestFor": "Owner-operators and small teams who lose jobs to slow follow-up",
+            "verdict": "DripJobs is the follow-up machine. If your close rate dies because quotes sit unanswered, its drip automation pays for itself; if dispatch is your bottleneck, look elsewhere.",
+            "affiliate": {
+                "program": "affiliate program (apply)",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.dripjobs.com/"
+            },
+            "tradeNotes": {
+                "hvac": "Good-Better-Best presentations and drip follow-up suit residential HVAC replacement sales; membership billing covers maintenance plans.",
+                "plumbing": "Quote follow-up automation is the win; dispatch is fine under 10 techs.",
+                "electrical": "Service-and-install shops benefit from the proposal tooling; heavy commercial bidding wants more.",
+                "cleaning": "Recurring schedules plus review automation fit cleaning companies.",
+                "landscaping": "Drip follow-up on estimates works for lawn care and landscape bids.",
+                "handyman": "Quote follow-up automation is the whole pitch: drip sequences on every estimate. Good for handymen who quote more than they close.",
+                "junk-removal": "Volume-based quote templates and automated follow-up on haul-off estimates. Cheaper than Jobber at the low end.",
+                "pressure-washing": "Package-deal quoting with drip follow-up on seasonal quotes. A budget pick if Jobber feels heavy."
+            },
+            "website": "https://www.dripjobs.com/"
+        },
+        {
+            "slug": "buildertrend",
+            "name": "Buildertrend",
+            "tagline": "Project management for remodelers and custom builders",
+            "rating": 4.4,
+            "founded": 2006,
+            "hq": "Omaha, NE",
+            "trades": [
+                "remodeling"
+            ],
+            "pricing": {
+                "model": "flat monthly",
+                "starting": 399,
+                "range": "$399–$599+/mo",
+                "note": "Core/Accelerate-style tiers commonly cited; base pricing is per company, not per user. Verify current pricing."
+            },
+            "features": [
+                "Project scheduling & task management",
+                "Client portal & selections",
+                "Change orders",
+                "Financial center & billing",
+                "Subcontractor scheduling",
+                "Document management",
+                "Lead CRM",
+                "Mobile app"
+            ],
+            "pros": [
+                "Category standard for remodel and custom builders",
+                "Client portal and selections are excellent",
+                "Mature change-order workflow",
+                "Scales from solo remodeler to production builder"
+            ],
+            "cons": [
+                "Expensive entry (~$400/mo)",
+                "Not a field-service tool — no dispatch or routing",
+                "Overkill for service-only trades"
+            ],
+            "bestFor": "Remodelers, custom home builders, and exterior production shops running projects, not service calls",
+            "verdict": "Buildertrend isn't competing with Jobber — it's a different category. If you sell projects (kitchen remodel, custom build) rather than service calls, this is the standard.",
+            "affiliate": {
+                "program": "partner program",
+                "commission": "varies",
+                "cookie": "—",
+                "url": "https://www.buildertrend.com/"
+            },
+            "tradeNotes": {
+                "remodeling": "Selections, change orders, and the client portal are the core loop. Service-only trades should look at Jobber-class FSM tools instead."
+            },
+            "website": "https://www.buildertrend.com/"
+        },
+        {
+            "slug": "jobber-alternative-note",
+            "name": "Zapier",
+            "skip": true
+        }
+    ],
+    "trades": [
+        {
+            "slug": "hvac",
+            "name": "HVAC",
+            "blurb": "Residential service, replacement sales, memberships, and commercial PM contracts — HVAC software needs vary more by business model than any other trade."
+        },
+        {
+            "slug": "plumbing",
+            "name": "Plumbing",
+            "blurb": "Emergency calls, flat-rate price books, supply-heavy inventory, and service agreements define plumbing operations software."
+        },
+        {
+            "slug": "electrical",
+            "name": "Electrical",
+            "blurb": "Service calls, install projects, material tracking, and compliance documentation — electrical contractors need job costing more than dispatch."
+        },
+        {
+            "slug": "roofing",
+            "name": "Roofing",
+            "blurb": "Production roofing runs on takeoffs, progress billing, and crew scheduling — different software than roofing repair."
+        },
+        {
+            "slug": "landscaping",
+            "name": "Landscaping & Lawn Care",
+            "blurb": "Recurring routes, property maps, and seasonal contracts — lawn care is a subscription business that needs subscription software."
+        },
+        {
+            "slug": "cleaning",
+            "name": "Cleaning",
+            "blurb": "Recurring residential and commercial cleans, checklists, and self-booking — the simplest workflow in the trades, and the tools show it."
+        },
+        {
+            "slug": "pest-control",
+            "name": "Pest Control",
+            "blurb": "Routes, compliance reporting, and recurring treatments — the most software-mature vertical in home services."
+        },
+        {
+            "slug": "fire-protection",
+            "name": "Fire & Security",
+            "blurb": "Inspection-driven contracts, compliance forms, and asset tracking for commercial fire and security contractors."
+        },
+        {
+            "slug": "remodeling",
+            "name": "Remodeling & Custom Homes",
+            "blurb": "Project-based work: selections, change orders, and client communication matter more than dispatch boards."
+        },
+        {
+            "slug": "handyman",
+            "name": "Handyman & Small Repairs",
+            "blurb": "Small jobs, fast quotes, and same-day pay — handyman software lives or dies on how fast it moves from visit to invoice."
+        },
+        {
+            "slug": "junk-removal",
+            "name": "Junk Removal",
+            "blurb": "Volume-based pricing, dump fees, and same-day hauling — junk removal runs on fast quotes and faster invoicing."
+        },
+        {
+            "slug": "pressure-washing",
+            "name": "Pressure Washing",
+            "blurb": "Per-square-foot quotes, package deals, and seasonal demand — pressure washing needs quoting speed, not dispatch depth."
+        },
+        {
+            "slug": "restoration",
+            "name": "Restoration & Recovery",
+            "blurb": "Insurance claims, documentation photos, and progress billing — restoration software is claims software with a job site attached."
+        },
+        {
+            "slug": "garage-doors",
+            "name": "Garage Door Service",
+            "blurb": "Repair-and-install mix, parts inventory, and warranty tracking — garage door shops win on tight quotes for standard jobs."
+        },
+        {
+            "slug": "appliance-repair",
+            "name": "Appliance Repair",
+            "blurb": "Parts lookup, warranty checks, and second-trip prevention — appliance repair is won and lost on first-time-fix rate."
+        },
+        {
+            "slug": "pool-service",
+            "name": "Pool & Spa Service",
+            "blurb": "Weekly routes, chemical schedules, and seasonal openings — pool service is a recurring-route business that needs recurring-route software."
+        },
+        {
+            "slug": "window-cleaning",
+            "name": "Window Cleaning",
+            "blurb": "Recurring residential routes, high-rise scheduling, and pure-booking simplicity — window cleaning is subscription software territory."
+        }
+    ]
 }
