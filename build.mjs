@@ -25,6 +25,11 @@ mkdirSync(OUT, { recursive: true });
 for (const asset of ["og-image.png", "google983acc9b39358e4f.html", "favicon.svg", "favicon-32.png", "favicon-180.png"]) {
   if (existsSync(join(ROOT, asset))) copyFileSync(join(ROOT, asset), join(OUT, asset));
 }
+// IndexNow key file: root indexnow-key.txt holds the key; publish as docs/<key>.txt
+if (existsSync(join(ROOT, "indexnow-key.txt"))) {
+  const key = readFileSync(join(ROOT, "indexnow-key.txt"), "utf8").trim();
+  writeFileSync(join(OUT, key + ".txt"), key);
+}
 
 // ---------- helpers ----------
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
