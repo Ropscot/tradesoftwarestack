@@ -156,6 +156,7 @@ ${ld}
 </div></header>
 ${bc}
 ${body}
+<div class="wrap">${emailBox()}</div>
 <footer class="site"><div class="wrap">
 <div class="cols">
 <div><h4>TradeSoftwareStack</h4><p>Independent comparisons of field service software for trades. Pricing verified against vendor sites; some links are affiliate links (<a href="${SITE}/disclosure.html">disclosure</a>).</p></div>
@@ -227,7 +228,6 @@ ${top.slice(0, 4).map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.s
 <section><div class="wrap">
 <h2>How We Compare</h2>
 <p class="lede">Four rules: pricing pulled from vendor sites (not sales calls), every platform tested against the workflow it claims to serve, trade-specific notes instead of generic feature lists, and affiliate disclosure on every page. <a href="${SITE}/about.html">More about the methodology →</a></p>
-${emailBox()}
 </div></section>`;
   emit("index.html", page({
     title: "TradeSoftwareStack — Field Service Software Compared for Trades",
@@ -561,7 +561,6 @@ ${related.length ? `<h2 style="margin-top:34px">Related reviews</h2>
 <div class="grid c2" style="margin-top:14px">
 ${related.map(v => `<div class="card"><h3><a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)} Review</a></h3><p>${esc(v.tagline)}</p><p class="price" style="margin-top:6px">${esc(v.pricing.range)}</p></div>`).join("")}
 </div>` : ""}
-${emailBox()}
 <p class="note" style="margin-top:26px">Some links are affiliate links — see our <a href="${SITE}/disclosure.html">disclosure</a>. Commissions never change rankings.</p>
 </div></section>`;
     emit(`guides/${g.slug}.html`, page({
