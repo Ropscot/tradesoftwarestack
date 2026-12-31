@@ -181,6 +181,7 @@ ${body}
 <div><h4>Tools</h4><ul><li><a href="${SITE}/calculator.html">Cost Calculator</a></li><li><a href="${SITE}/vendors/">All Software</a></li><li><a href="${SITE}/alternatives/">Alternatives</a></li><li><a href="${SITE}/pricing/">Pricing Guides</a></li><li><a href="${SITE}/integrations/">Integrations</a></li><li><a href="${SITE}/about.html">About</a></li></ul></div>
 </div>
 <p style="margin-top:24px">© 2026 TradeSoftwareStack. Prices approximate — confirm on vendor sites.</p>
+<p style="margin-top:12px"><a href="https://indielaunch.dev/?ref=badge" target="_blank" rel="noopener"><img src="https://indielaunch.dev/badges/indielaunch-light.svg" alt="Featured on IndieLaunch" width="200" height="54" /></a></p>
 </div></footer>
 </body>
 </html>`;
