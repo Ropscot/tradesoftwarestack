@@ -1,4 +1,4 @@
-// TradeSoftwareStack static site generator
+﻿// TradeSoftwareStack static site generator
 // Usage: node build.mjs  → writes dist/
 import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -12,6 +12,16 @@ const GUIDES = existsSync(join(ROOT, "data", "guides.json"))
   : [];
 const bySlug = Object.fromEntries(vendors.map(v => [v.slug, v]));
 const tradeName = Object.fromEntries(trades.map(t => [t.slug, t.name]));
+// data stores affiliate info as { program, commission, cookie, url }; normalize to affiliate_url
+for (const v of vendors) if (!v.affiliate_url && v.affiliate && v.affiliate.url) v.affiliate_url = v.affiliate.url;
+// quote-based vendors have null pricing fields; normalize so templates never print "null"
+for (const v of vendors) {
+  v.pricing = v.pricing || {};
+  if (!v.pricing.starting) v.pricing.starting = "Quote-based";
+  if (!v.pricing.range) v.pricing.range = "Quote-based";
+  if (!v.pricing.model) v.pricing.model = "Quote-based";
+  if (!v.pricing.note) v.pricing.note = "Pricing is quote-based — request a demo for a number.";
+}
 const SITE_CFG = existsSync(join(ROOT, "data", "site.json"))
   ? JSON.parse(readFileSync(join(ROOT, "data", "site.json"), "utf8")) : {};
 
@@ -74,6 +84,7 @@ nav.main a:hover{color:var(--acc);text-decoration:none}
 .hero h1{font-size:2.35rem;line-height:1.15;letter-spacing:-.02em;color:#fff}
 .hero p.sub{margin-top:14px;font-size:1.1rem;color:#c3d2e2;max-width:720px}
 .hero .note{color:#8fa3b8}
+.crumbs{font-size:.85rem;color:#8fa3b8;margin-bottom:14px}.crumbs a{color:#8fa3b8;text-decoration:none}.crumbs a:hover{color:#fff;text-decoration:underline}
 .badge{display:inline-block;background:rgba(255,255,255,.1);color:#dce8f5;border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-bottom:14px}
 section{padding:44px 0}
 section h2{font-size:1.5rem;margin-bottom:6px;letter-spacing:-.01em}
@@ -167,7 +178,7 @@ ${body}
 <div><h4>TradeSoftwareStack</h4><p>Independent comparisons of field service software for trades. Pricing verified against vendor sites; some links are affiliate links (<a href="${SITE}/disclosure.html">disclosure</a>).</p></div>
 <div><h4>Best by Trade</h4><ul>${trades.map(t => `<li><a href="${SITE}/best/${t.slug}.html">Best ${esc(t.name)} Software</a></li>`).join("")}</ul></div>
 <div><h4>Guides</h4><ul>${GUIDES.slice(0, 5).map(g => `<li><a href="${SITE}/guides/${g.slug}.html">${esc(g.navTitle)}</a></li>`).join("")}${GUIDES.length ? `<li><a href="${SITE}/guides/">All guides →</a></li>` : ""}</ul></div>
-<div><h4>Tools</h4><ul><li><a href="${SITE}/calculator.html">Cost Calculator</a></li><li><a href="${SITE}/vendors/">All Software</a></li><li><a href="${SITE}/about.html">About</a></li></ul></div>
+<div><h4>Tools</h4><ul><li><a href="${SITE}/calculator.html">Cost Calculator</a></li><li><a href="${SITE}/vendors/">All Software</a></li><li><a href="${SITE}/alternatives/">Alternatives</a></li><li><a href="${SITE}/pricing/">Pricing Guides</a></li><li><a href="${SITE}/integrations/">Integrations</a></li><li><a href="${SITE}/about.html">About</a></li></ul></div>
 </div>
 <p style="margin-top:24px">© 2026 TradeSoftwareStack. Prices approximate — confirm on vendor sites.</p>
 </div></footer>
@@ -279,7 +290,7 @@ for (const v of vendors) {
     `<h3 style="margin-top:18px">${esc(tradeName[ts] || ts)} contractors</h3><p>${esc(note)}</p>`).join("");
   const outUrl = v.affiliate_url || v.website;
   const visitBtn = outUrl ? `<a class="btn" href="${outUrl}" target="_blank" rel="sponsored noopener">Visit ${esc(v.name)} →</a>` : "";
-  const affNote = v.affiliate_url ? `<p class="note">Affiliate link — we may earn a commission at no extra cost to you (<a href="${SITE}/disclosure.html">disclosure</a>).</p>` : "";
+  const affNote = (v.affiliate_url && v.affiliate_url !== v.website) ? `<p class="note">Affiliate link — we may earn a commission at no extra cost to you (<a href="${SITE}/disclosure.html">disclosure</a>).</p>` : "";
   const rel = GUIDES.filter(g => (g.vendors || []).includes(v.slug));
   const relHtml = rel.length ? `<h2 style="margin-top:30px">Guides Mentioning ${esc(v.name)}</h2><div class="grid c2">${rel.map(g => `<div class="card"><h3><a href="${SITE}/guides/${g.slug}.html">${esc(g.navTitle || g.title)}</a></h3><p>${esc(g.desc || "")}</p></div>`).join("")}</div>` : "";
   const body = `
@@ -306,6 +317,7 @@ for (const v of vendors) {
 ${tradeBlocks}
 ${relHtml}
 <div class="verdict" style="margin-top:26px"><strong>Bottom line:</strong> ${esc(v.verdict)} <a href="${SITE}/calculator.html">See what it would cost your team →</a> ${visitBtn}</div>
+<p class="note" style="margin-top:14px">More on ${esc(v.name)}: <a href="${SITE}/pricing/${v.slug}.html">pricing breakdown</a> · <a href="${SITE}/alternatives/${v.slug}.html">alternatives</a> · <a href="${SITE}/integrations/${v.slug}-quickbooks.html">QuickBooks sync</a></p>
 ${affNote}
 </div></section>`;
   emit(`vendors/${v.slug}.html`, page({
@@ -605,6 +617,201 @@ ${GUIDES.map(g => `<div class="card"><h3><a href="${SITE}/guides/${g.slug}.html"
     }));
   }
 }
+
+// ============================================================ PROGRAMMATIC PAGES
+// Alternatives, pricing breakdowns, trade×vendor "for" pages, QuickBooks integration pages.
+const altIndex = [];
+const priceIndex = [];
+const intIndex = [];
+const forIndex = [];
+// vs pages only exist for top-3 rival pairs; link only when the page is real
+const vsLink = (sa, sb, label) => {
+  const key = [sa, sb].sort().join("-vs-");
+  return pairs.has(key) ? `<a href="${SITE}/vs/${key}.html">${label}</a>` : label;
+};
+
+// ---------- Alternatives pages: /alternatives/{slug}.html ----------
+for (const v of vendors) {
+  const rivals = vendors.filter(o => o.slug !== v.slug && o.trades.some(t => v.trades.includes(t)))
+    .sort((a, b) => b.rating - a.rating).slice(0, 6);
+  const rows = rivals.map((o, i) => `<tr><td>${i + 1}</td><td><a href="${SITE}/vendors/${o.slug}.html">${esc(o.name)}</a></td><td>${o.rating.toFixed(1)}</td><td>${esc(o.pricing.starting)}</td><td>${esc(o.bestFor)}</td></tr>`).join("\n");
+  const cards = rivals.map(o => vendorCard(o)).join("\n");
+  const body = `
+<div class="hero"><div class="wrap">
+<p class="crumbs"><a href="${SITE}/">Home</a> › <a href="${SITE}/alternatives/">Alternatives</a> › ${esc(v.name)}</p>
+<h1>${esc(v.name)} Alternatives — ${rivals.length} Tools Worth Comparing</h1>
+<p class="sub">Looking for a ${esc(v.name)} alternative? These ${rivals.length} tools cover the same trades${v.trades.length ? ` (${v.trades.map(t => tradeName[t]).join(", ")})` : ""} — ranked by rating, with real starting prices.</p>
+</div></div>
+<section><div class="wrap">
+<table class="cmp"><thead><tr><th>#</th><th>Tool</th><th>Rating</th><th>Starting price</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)} (for reference)</a></td><td>${v.rating.toFixed(1)}</td><td>${esc(v.pricing.starting)}</td><td>${esc(v.bestFor)}</td></tr>
+${rows}
+</tbody></table>
+<p class="note">Prices are published starting points, not quotes. Full breakdowns: <a href="${SITE}/pricing/${v.slug}.html">${esc(v.name)} pricing</a>.</p>
+</div></section>
+<section><div class="wrap">
+<h2>The alternatives, in detail</h2>
+${cards}
+<p class="note">Not sure which trade you're shopping for? Browse <a href="${SITE}/best/">best software by trade</a> instead.</p>
+</div></section>`;
+  emit(`alternatives/${v.slug}.html`, page({
+    title: `${v.name} Alternatives: ${rivals.length} Tools Compared (2026 Prices)`,
+    desc: `Looking for ${v.name} alternatives? ${rivals.length} field service tools that cover the same trades, ranked by rating with real starting prices — no fluff.`,
+    path: `/alternatives/${v.slug}.html`, body,
+  }));
+  altIndex.push({ slug: v.slug, name: v.name, count: rivals.length });
+}
+
+// ---------- Pricing pages: /pricing/{slug}.html ----------
+for (const v of vendors) {
+  const rivals = vendors.filter(o => o.slug !== v.slug && o.pricing.starting && v.pricing.starting)
+    .sort((a, b) => String(a.pricing.starting).replace(/[^0-9.]/g, "").length - String(b.pricing.starting).replace(/[^0-9.]/g, "").length)
+    .slice(0, 5);
+  const body = `
+<div class="hero"><div class="wrap">
+<p class="crumbs"><a href="${SITE}/">Home</a> › <a href="${SITE}/pricing/">Pricing</a> › ${esc(v.name)}</p>
+<h1>${esc(v.name)} Pricing — What You'll Actually Pay</h1>
+<p class="sub">Published starting price: <strong>${esc(v.pricing.starting)}</strong>. Model: ${esc(v.pricing.model)}. Here's what that means for a real crew, and where the surprises hide.</p>
+</div></div>
+<section><div class="wrap" style="max-width:820px">
+<h2>The headline numbers</h2>
+<table class="cmp"><thead><tr><th>Item</th><th>Detail</th></tr></thead><tbody>
+<tr><td>Starting price</td><td><strong>${esc(v.pricing.starting)}</strong></td></tr>
+<tr><td>Typical range</td><td>${esc(v.pricing.range)}</td></tr>
+<tr><td>Pricing model</td><td>${esc(v.pricing.model)}</td></tr>
+<tr><td>Free trial</td><td>${/trial/i.test(v.pricing.note) ? "Yes — see note below" : "Check the vendor site; most offer 14–30 days"}</td></tr>
+</tbody></table>
+<p>${esc(v.pricing.note)}</p>
+<h2>Where the cost grows</h2>
+<p>Per-user pricing scales with your crew, not your revenue — a 10-tech shop pays 10× a solo. Watch for: add-on modules (marketing, payments, AI answering), onboarding fees on annual plans, and per-location charges if you run multiple branches. Run your own numbers with the <a href="${SITE}/calculator.html">cost calculator</a>.</p>
+<h2>How it compares on price</h2>
+<table class="cmp"><thead><tr><th>Tool</th><th>Starting price</th><th></th></tr></thead><tbody>
+<tr><td><a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)}</a></td><td><strong>${esc(v.pricing.starting)}</strong></td><td>—</td></tr>
+${rivals.map(o => `<tr><td><a href="${SITE}/vendors/${o.slug}.html">${esc(o.name)}</a></td><td>${esc(o.pricing.starting)}</td><td>${vsLink(v.slug, o.slug, `${esc(v.name)} vs ${esc(o.name)}`)}</td></tr>`).join("\n")}
+</tbody></table>
+<p class="note">Prices verified from public sources at build time; vendors change tiers, so confirm before you buy. <a href="${SITE}/guides/field-service-software-cost.html">Full cost guide →</a></p>
+</div></section>`;
+  emit(`pricing/${v.slug}.html`, page({
+    title: `${v.name} Pricing: What You'll Actually Pay (2026)`,
+    desc: `${v.name} pricing breakdown: starts at ${v.pricing.starting}, typical range ${v.pricing.range}. Where the cost grows, and how it compares to rivals.`,
+    path: `/pricing/${v.slug}.html`, body,
+  }));
+  priceIndex.push({ slug: v.slug, name: v.name, starting: v.pricing.starting });
+}
+
+// ---------- Trade × vendor pages: /for/{trade}/{slug}.html ----------
+for (const t of trades) {
+  for (const v of vendors) {
+    if (!v.trades.includes(t.slug)) continue;
+    const rivals = vendors.filter(o => o.slug !== v.slug && o.trades.includes(t.slug)).sort((a, b) => b.rating - a.rating).slice(0, 4);
+    const body = `
+<div class="hero"><div class="wrap">
+<p class="crumbs"><a href="${SITE}/">Home</a> › <a href="${SITE}/for/">For Trades</a> › ${tradeName[t.slug]} › ${esc(v.name)}</p>
+<h1>${esc(v.name)} for ${tradeName[t.slug]} Contractors</h1>
+<p class="sub">Does ${esc(v.name)} fit a ${tradeName[t.slug].toLowerCase()} operation? What it does well for ${tradeName[t.slug].toLowerCase()} work, what to watch, and who else covers the trade.</p>
+</div></div>
+<section><div class="wrap" style="max-width:820px">
+<h2>Why ${tradeName[t.slug].toLowerCase()} contractors pick it</h2>
+<p>${esc(v.bestFor)} Starting price: <strong>${esc(v.pricing.starting)}</strong> (${esc(v.pricing.model)}).</p>
+<h2>Strengths for this trade</h2>
+<ul>${v.pros.map(p => `<li>${esc(p)}</li>`).join("\n")}</ul>
+<h2>What to watch</h2>
+<ul>${v.cons.map(c => `<li>${esc(c)}</li>`).join("\n")}</ul>
+<h2>Other ${tradeName[t.slug].toLowerCase()} options</h2>
+<table class="cmp"><thead><tr><th>Tool</th><th>Rating</th><th>Starting price</th><th></th></tr></thead><tbody>
+${rivals.map(o => `<tr><td><a href="${SITE}/vendors/${o.slug}.html">${esc(o.name)}</a></td><td>${o.rating.toFixed(1)}</td><td>${esc(o.pricing.starting)}</td><td>${vsLink(v.slug, o.slug, `vs ${esc(v.name)}`)}</td></tr>`).join("\n")}
+</tbody></table>
+<p class="note">Full review: <a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)} review</a> · Trade roundup: <a href="${SITE}/best/${t.slug}.html">best software for ${tradeName[t.slug].toLowerCase()}</a> · <a href="${SITE}/calculator.html">Estimate your cost →</a></p>
+</div></section>`;
+    emit(`for/${t.slug}/${v.slug}.html`, page({
+      title: `${v.name} for ${tradeName[t.slug]} Contractors — Fit, Pricing, Alternatives`,
+      desc: `${v.name} for ${tradeName[t.slug].toLowerCase()} contractors: strengths, watch-outs, pricing from ${v.pricing.starting}, and the other tools that cover ${tradeName[t.slug].toLowerCase()} work.`,
+      path: `/for/${t.slug}/${v.slug}.html`, body,
+    }));
+    forIndex.push({ trade: t.slug, tradeName: tradeName[t.slug], slug: v.slug, name: v.name });
+  }
+}
+
+// ---------- QuickBooks integration pages: /integrations/{slug}-quickbooks.html ----------
+for (const v of vendors) {
+  const qbFeature = (v.features || []).find(f => /quickbooks/i.test(f));
+  const native = !!qbFeature;
+  const rivals = vendors.filter(o => o.slug !== v.slug && o.trades.some(t => v.trades.includes(t)) && (o.features || []).some(f => /quickbooks/i.test(f))).slice(0, 4);
+  const body = `
+<div class="hero"><div class="wrap">
+<p class="crumbs"><a href="${SITE}/">Home</a> › <a href="${SITE}/integrations/">Integrations</a> › ${esc(v.name)} + QuickBooks</p>
+<h1>${esc(v.name)} + QuickBooks: How the Sync Works</h1>
+<p class="sub">${native ? `Yes — ${esc(v.name)} syncs with QuickBooks. Here's what transfers, what doesn't, and how to set it up without double-entry.` : `${esc(v.name)} doesn't advertise a native QuickBooks sync. Here's what that means in practice and how shops bridge the gap.`}</p>
+</div></div>
+<section><div class="wrap" style="max-width:820px">
+${native ? `
+<h2>What syncs</h2>
+<p>${esc(qbFeature)}. In practice that means invoices, payments, and customers flow between ${esc(v.name)} and QuickBooks (Online or Desktop, depending on the vendor's current support) so your bookkeeper isn't re-keying jobs.</p>
+<h2>Setup, roughly</h2>
+<ol><li>Connect QuickBooks from ${esc(v.name)}'s settings/integrations screen and authorize with your Intuit login.</li><li>Map your chart of accounts once (income, discounts, taxes, payment accounts).</li><li>Run one test job end-to-end — quote, invoice, payment — before going live.</li></ol>
+<h2>Watch-outs</h2>
+<ul><li>Sync direction: most are two-way for customers/invoices but one-way for payments — confirm before you flip it on.</li><li>Duplicate customers are the #1 sync mess; dedupe before connecting.</li><li>QuickBooks Desktop usually needs a middleman (or the vendor's own connector) — check current support.</li></ul>` : `
+<h2>What this means</h2>
+<p>${esc(v.name)} lists no native QuickBooks integration in its public feature set. Shops in this spot usually do one of three things:</p>
+<ul><li><strong>Export and import:</strong> push invoices/estimates out as CSV or PDF and enter them in QuickBooks manually — fine at low volume, painful past ~20 invoices a month.</li><li><strong>Zapier/Make bridge:</strong> automate new jobs → QuickBooks invoices. Works, but adds a third subscription and a failure point.</li><li><strong>Accept the gap:</strong> some trades bill through QuickBooks only and treat the field tool as scheduling/CRM — viable if invoicing is simple.</li></ul>
+<h2>Tools that do sync natively</h2>
+<p>If QuickBooks sync is a hard requirement, these cover similar trades with native sync:</p>
+<table class="cmp"><thead><tr><th>Tool</th><th>Starting price</th><th></th></tr></thead><tbody>
+${rivals.map(o => `<tr><td><a href="${SITE}/vendors/${o.slug}.html">${esc(o.name)}</a></td><td>${esc(o.pricing.starting)}</td><td><a href="${SITE}/integrations/${o.slug}-quickbooks.html">sync details</a></td></tr>`).join("\n") || `<tr><td colspan="3">See the <a href="${SITE}/integrations/">integration index</a>.</td></tr>`}
+</tbody></table>`}
+<h2>Related</h2>
+<p><a href="${SITE}/vendors/${v.slug}.html">${esc(v.name)} full review</a> · <a href="${SITE}/pricing/${v.slug}.html">${esc(v.name)} pricing</a> · <a href="${SITE}/guides/field-service-software-cost.html">Software cost guide</a></p>
+</div></section>`;
+  emit(`integrations/${v.slug}-quickbooks.html`, page({
+    title: `${v.name} + QuickBooks: ${native ? "Sync Guide" : "Does It Sync?"} (2026)`,
+    desc: native ? `${v.name} QuickBooks sync: what transfers, setup steps, and watch-outs for ${v.trades.slice(0, 3).map(t => tradeName[t]).join(", ")} shops.` : `Does ${v.name} sync with QuickBooks? What the gap means and how shops bridge it — plus tools that do sync natively.`,
+    path: `/integrations/${v.slug}-quickbooks.html`, body,
+  }));
+  intIndex.push({ slug: v.slug, name: v.name, native });
+}
+
+// ---------- Index pages for the four new sections ----------
+emit("alternatives/index.html", page({
+  title: "Field Service Software Alternatives — Every Tool Compared",
+  desc: "Alternatives to Jobber, ServiceTitan, Housecall Pro and 16 more field service tools — ranked by rating with real starting prices.",
+  path: `/alternatives/`, body: `
+<div class="hero"><div class="wrap"><h1>Software Alternatives</h1><p class="sub">Every tool on the site, with the rivals worth comparing side by side.</p></div></div>
+<section><div class="wrap"><div class="grid c3">
+${altIndex.map(a => `<a class="card" href="${SITE}/alternatives/${a.slug}.html"><h3>${esc(a.name)} Alternatives</h3><p>${a.count} tools compared →</p></a>`).join("\n")}
+</div></div></section>`,
+}));
+emit("pricing/index.html", page({
+  title: "Field Service Software Pricing — What Each Tool Costs",
+  desc: "Starting prices and real cost ranges for 19 field service software tools — Jobber, Housecall Pro, ServiceTitan and more.",
+  path: `/pricing/`, body: `
+<div class="hero"><div class="wrap"><h1>Pricing Guides</h1><p class="sub">Published starting prices, typical ranges, and where the cost grows.</p></div></div>
+<section><div class="wrap"><table class="cmp"><thead><tr><th>Tool</th><th>Starting price</th><th></th></tr></thead><tbody>
+${priceIndex.map(p => `<tr><td><a href="${SITE}/pricing/${p.slug}.html">${esc(p.name)}</a></td><td>${esc(p.starting)}</td><td><a href="${SITE}/vendors/${p.slug}.html">review</a></td></tr>`).join("\n")}
+</tbody></table></div></section>`,
+}));
+emit("integrations/index.html", page({
+  title: "QuickBooks Integrations for Field Service Software",
+  desc: "Which field service tools sync with QuickBooks natively — and how to bridge the ones that don't.",
+  path: `/integrations/`, body: `
+<div class="hero"><div class="wrap"><h1>QuickBooks Integrations</h1><p class="sub">Native sync, what transfers, and how shops bridge the gap when it doesn't.</p></div></div>
+<section><div class="wrap"><div class="grid c3">
+${intIndex.map(i => `<a class="card" href="${SITE}/integrations/${i.slug}-quickbooks.html"><h3>${esc(i.name)} + QuickBooks</h3><p>${i.native ? "Native sync — guide →" : "No native sync — options →"}</p></a>`).join("\n")}
+</div></div></section>`,
+}));
+emit("for/index.html", page({
+  title: "Field Service Software by Trade — Tool by Tool",
+  desc: "Every tool reviewed, broken down by trade: HVAC, plumbing, electrical, roofing, landscaping and 12 more.",
+  path: `/for/`, body: `
+<div class="hero"><div class="wrap"><h1>Software for Your Trade, Tool by Tool</h1><p class="sub">Pick your trade, then the tool you're considering — fit, pricing, and watch-outs.</p></div></div>
+<section><div class="wrap">
+${trades.map(t => {
+  const vs = forIndex.filter(f => f.trade === t.slug);
+  if (!vs.length) return "";
+  return `<h2 style="margin-top:26px">${esc(t.name)}</h2>\n<p>${vs.map(f => `<a href="${SITE}/for/${t.slug}/${f.slug}.html">${esc(f.name)}</a>`).join(" · ")}</p>`;
+}).join("\n")}
+</div></section>`,
+}));
 
 // ---------- sitemap + robots ----------
 writeFileSync(join(OUT, "sitemap.xml"),

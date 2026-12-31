@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/favicon-180.png">
+<title>FieldPulse + QuickBooks: Sync Guide (2026)</title>
+<meta name="description" content="FieldPulse QuickBooks sync: what transfers, setup steps, and watch-outs for HVAC, Plumbing, Electrical shops.">
+<link rel="canonical" href="https://tradesoftwarestack.com/integrations/fieldpulse-quickbooks.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tradesoftwarestack.com/integrations/fieldpulse-quickbooks.html">
+<meta property="og:title" content="FieldPulse + QuickBooks: Sync Guide (2026)">
+<meta property="og:description" content="FieldPulse QuickBooks sync: what transfers, setup steps, and watch-outs for HVAC, Plumbing, Electrical shops.">
+<meta property="og:image" content="https://tradesoftwarestack.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FieldPulse + QuickBooks: Sync Guide (2026)">
+<meta name="twitter:description" content="FieldPulse QuickBooks sync: what transfers, setup steps, and watch-outs for HVAC, Plumbing, Electrical shops.">
+<meta name="twitter:image" content="https://tradesoftwarestack.com/og-image.png">
+
+<style>
+:root{--ink:#16202e;--mut:#5b6b7f;--line:#e2e8f0;--bg:#fff;--soft:#f4f7fb;--acc:#0d5aa7;--acc2:#0a4577;--gold:#f0a32b;--ok:#178a4c;--navy:#0f1b2a;--navy2:#1c3550}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.94);backdrop-filter:blur(8px);position:sticky;top:0;z-index:10}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:-.02em}.logo span{color:var(--acc)}
+nav.main a{margin-left:18px;color:var(--mut);font-size:.92rem;font-weight:500}
+nav.main a:hover{color:var(--acc);text-decoration:none}
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:60px 0 46px}
+.hero h1{font-size:2.35rem;line-height:1.15;letter-spacing:-.02em;color:#fff}
+.hero p.sub{margin-top:14px;font-size:1.1rem;color:#c3d2e2;max-width:720px}
+.hero .note{color:#8fa3b8}
+.crumbs{font-size:.85rem;color:#8fa3b8;margin-bottom:14px}.crumbs a{color:#8fa3b8;text-decoration:none}.crumbs a:hover{color:#fff;text-decoration:underline}
+.badge{display:inline-block;background:rgba(255,255,255,.1);color:#dce8f5;border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-bottom:14px}
+section{padding:44px 0}
+section h2{font-size:1.5rem;margin-bottom:6px;letter-spacing:-.01em}
+section p.lede{color:var(--mut);margin-bottom:22px;max-width:760px}
+.grid{display:grid;gap:16px}
+.grid.c2{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.grid.c3{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff;transition:box-shadow .15s,transform .15s,border-color .15s}
+.card:hover{box-shadow:0 8px 24px rgba(15,27,42,.1);transform:translateY(-2px);border-color:#c9d8e8}
+.card h3{font-size:1.08rem;margin-bottom:4px}
+.card .meta{font-size:.85rem;color:var(--mut);margin-bottom:10px}
+.card p{font-size:.93rem}
+.card .price{font-weight:700;color:var(--ok);font-size:.95rem}
+.stars{color:var(--gold);letter-spacing:1px}
+table.cmp{width:100%;border-collapse:collapse;font-size:.93rem;margin:18px 0;border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(15,27,42,.06)}
+table.cmp th,table.cmp td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}
+table.cmp th{background:var(--navy);color:#fff;font-weight:600;border-color:var(--navy)}
+table.cmp tr:nth-child(even) td{background:#f8fafc}
+.pill{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:1px 10px;font-size:.78rem;margin:2px 3px 2px 0;color:var(--mut)}
+.pill.on{background:#e8f1fa;color:var(--acc2);border-color:#c9dff2}
+.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:8px;padding:10px 20px;font-weight:600;font-size:.95rem;box-shadow:0 2px 6px rgba(13,90,167,.25)}
+.btn:hover{background:var(--acc2);text-decoration:none}
+.btn.ghost{background:#fff;color:var(--acc);border:1px solid var(--acc);box-shadow:none}
+.verdict{background:#fdf8ee;border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:16px 20px;margin:18px 0;font-size:.98rem}
+.proscons{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.proscons ul{list-style:none}
+.proscons li{padding:5px 0 5px 24px;position:relative;font-size:.93rem}
+.proscons .pros li:before{content:"✓";position:absolute;left:2px;color:var(--ok);font-weight:700}
+.proscons .cons li:before{content:"✕";position:absolute;left:2px;color:#c0392b;font-weight:700}
+.proscons h4{font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin-bottom:6px}
+.breadcrumb{font-size:.85rem;color:var(--mut);padding:14px 0 0}
+.breadcrumb a{color:var(--mut)}
+footer.site{background:var(--navy);color:#93a7bc;padding:40px 0;margin-top:40px;font-size:.9rem}
+footer.site a{color:#c3d2e2}footer.site a:hover{color:#fff}
+footer.site .cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px}
+footer.site h4{color:#fff;margin-bottom:8px;font-size:.95rem}
+footer.site li{list-style:none;padding:2px 0}
+.calc{max-width:640px;margin:0 auto}
+.calc .field{margin-bottom:18px}
+.calc label{display:block;font-weight:600;margin-bottom:6px;font-size:.95rem}
+.calc select,.calc input[type=number]{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:1rem;background:#fff}
+.calc .checks{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.calc .checks label{font-weight:400;display:flex;gap:8px;align-items:center;font-size:.93rem}
+.calc .result{border:2px solid var(--acc);border-radius:12px;padding:22px;margin-top:24px;background:var(--soft);display:none}
+.calc .result h3{margin-bottom:6px}
+.calc .result .cost{font-size:1.6rem;font-weight:800;color:var(--ok)}
+.note{font-size:.82rem;color:var(--mut);margin-top:10px}
+@media(max-width:720px){.hero h1{font-size:1.7rem}.proscons{grid-template-columns:1fr}nav.main a{margin-left:12px;font-size:.85rem}}
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="https://tradesoftwarestack.com/">TradeSoftware<span>Stack</span></a>
+<nav class="main"><a href="https://tradesoftwarestack.com/">Home</a><a href="https://tradesoftwarestack.com/best/">Best by Trade</a><a href="https://tradesoftwarestack.com/guides/">Guides</a><a href="https://tradesoftwarestack.com/calculator.html">Cost Calculator</a><a href="https://tradesoftwarestack.com/vendors/">All Software</a></nav>
+</div></header>
+
+
+<div class="hero"><div class="wrap">
+<p class="crumbs"><a href="https://tradesoftwarestack.com/">Home</a> › <a href="https://tradesoftwarestack.com/integrations/">Integrations</a> › FieldPulse + QuickBooks</p>
+<h1>FieldPulse + QuickBooks: How the Sync Works</h1>
+<p class="sub">Yes — FieldPulse syncs with QuickBooks. Here's what transfers, what doesn't, and how to set it up without double-entry.</p>
+</div></div>
+<section><div class="wrap" style="max-width:820px">
+
+<h2>What syncs</h2>
+<p>QuickBooks sync. In practice that means invoices, payments, and customers flow between FieldPulse and QuickBooks (Online or Desktop, depending on the vendor's current support) so your bookkeeper isn't re-keying jobs.</p>
+<h2>Setup, roughly</h2>
+<ol><li>Connect QuickBooks from FieldPulse's settings/integrations screen and authorize with your Intuit login.</li><li>Map your chart of accounts once (income, discounts, taxes, payment accounts).</li><li>Run one test job end-to-end — quote, invoice, payment — before going live.</li></ol>
+<h2>Watch-outs</h2>
+<ul><li>Sync direction: most are two-way for customers/invoices but one-way for payments — confirm before you flip it on.</li><li>Duplicate customers are the #1 sync mess; dedupe before connecting.</li><li>QuickBooks Desktop usually needs a middleman (or the vendor's own connector) — check current support.</li></ul>
+<h2>Related</h2>
+<p><a href="https://tradesoftwarestack.com/vendors/fieldpulse.html">FieldPulse full review</a> · <a href="https://tradesoftwarestack.com/pricing/fieldpulse.html">FieldPulse pricing</a> · <a href="https://tradesoftwarestack.com/guides/field-service-software-cost.html">Software cost guide</a></p>
+</div></section>
+<div class="wrap"><div style="margin:44px 0 0;padding:26px;border:1px solid var(--line);border-radius:14px;background:var(--soft)">
+<h3 style="margin:0 0 6px">Field Service Software Price Watch</h3>
+<p style="margin:0 0 14px">One email a month: price changes, new plans, and the deals trades owners actually use. No spam, unsubscribe anytime.</p>
+<form action="https://app.kit.com/forms/10403121/subscriptions" method="post" style="display:flex;gap:10px;flex-wrap:wrap">
+<input type="email" name="email_address" placeholder="you@yourbusiness.com" required style="flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:1rem">
+<button type="submit" class="btn" style="border:0;cursor:pointer">Get Price Alerts</button>
+</form></div></div>
+<footer class="site"><div class="wrap">
+<div class="cols">
+<div><h4>TradeSoftwareStack</h4><p>Independent comparisons of field service software for trades. Pricing verified against vendor sites; some links are affiliate links (<a href="https://tradesoftwarestack.com/disclosure.html">disclosure</a>).</p></div>
+<div><h4>Best by Trade</h4><ul><li><a href="https://tradesoftwarestack.com/best/hvac.html">Best HVAC Software</a></li><li><a href="https://tradesoftwarestack.com/best/plumbing.html">Best Plumbing Software</a></li><li><a href="https://tradesoftwarestack.com/best/electrical.html">Best Electrical Software</a></li><li><a href="https://tradesoftwarestack.com/best/roofing.html">Best Roofing Software</a></li><li><a href="https://tradesoftwarestack.com/best/landscaping.html">Best Landscaping &amp; Lawn Care Software</a></li><li><a href="https://tradesoftwarestack.com/best/cleaning.html">Best Cleaning Software</a></li><li><a href="https://tradesoftwarestack.com/best/pest-control.html">Best Pest Control Software</a></li><li><a href="https://tradesoftwarestack.com/best/fire-protection.html">Best Fire &amp; Security Software</a></li><li><a href="https://tradesoftwarestack.com/best/remodeling.html">Best Remodeling &amp; Custom Homes Software</a></li><li><a href="https://tradesoftwarestack.com/best/handyman.html">Best Handyman &amp; Small Repairs Software</a></li><li><a href="https://tradesoftwarestack.com/best/junk-removal.html">Best Junk Removal Software</a></li><li><a href="https://tradesoftwarestack.com/best/pressure-washing.html">Best Pressure Washing Software</a></li><li><a href="https://tradesoftwarestack.com/best/restoration.html">Best Restoration &amp; Recovery Software</a></li><li><a href="https://tradesoftwarestack.com/best/garage-doors.html">Best Garage Door Service Software</a></li><li><a href="https://tradesoftwarestack.com/best/appliance-repair.html">Best Appliance Repair Software</a></li><li><a href="https://tradesoftwarestack.com/best/pool-service.html">Best Pool &amp; Spa Service Software</a></li><li><a href="https://tradesoftwarestack.com/best/window-cleaning.html">Best Window Cleaning Software</a></li></ul></div>
+<div><h4>Guides</h4><ul><li><a href="https://tradesoftwarestack.com/guides/field-service-software-cost.html">Cost guide</a></li><li><a href="https://tradesoftwarestack.com/guides/solo-tradesperson-software.html">Software for Solo Operators</a></li><li><a href="https://tradesoftwarestack.com/guides/jobber-pricing-explained.html">Jobber Pricing Explained</a></li><li><a href="https://tradesoftwarestack.com/guides/spreadsheets-to-software.html">Moving Off Spreadsheets</a></li><li><a href="https://tradesoftwarestack.com/guides/">All guides →</a></li></ul></div>
+<div><h4>Tools</h4><ul><li><a href="https://tradesoftwarestack.com/calculator.html">Cost Calculator</a></li><li><a href="https://tradesoftwarestack.com/vendors/">All Software</a></li><li><a href="https://tradesoftwarestack.com/alternatives/">Alternatives</a></li><li><a href="https://tradesoftwarestack.com/pricing/">Pricing Guides</a></li><li><a href="https://tradesoftwarestack.com/integrations/">Integrations</a></li><li><a href="https://tradesoftwarestack.com/about.html">About</a></li></ul></div>
+</div>
+<p style="margin-top:24px">© 2026 TradeSoftwareStack. Prices approximate — confirm on vendor sites.</p>
+</div></footer>
+</body>
+</html>
